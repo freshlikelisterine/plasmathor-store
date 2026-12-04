@@ -61,7 +61,7 @@ export function SiteFooter({ footer, locale }: { footer: FooterContent; locale: 
           closed 20 July 2025). */}
       <div className={s.legal}>
         <a href={footer.sal.href} target="_blank" rel="noopener noreferrer" className={s.sal}>
-          <Image src="/legal/anpc-sal.png" alt={footer.sal.alt} width={201} height={50} unoptimized />
+          <Image src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/legal/anpc-sal.png`} alt={footer.sal.alt} width={201} height={50} unoptimized />
         </a>
       </div>
 
