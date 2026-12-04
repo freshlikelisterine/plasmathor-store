@@ -595,6 +595,8 @@
 
 /* The Akasha Core app, on white right after the dark band (layout in components/AppLight). */
 .app {
+  overflow-x: clip; /* the rainbow glow is a turning oval wider than the coil: cut it at the screen edge, or it
+                       widens the page on phones and every fixed element (mark, cart) shifts with it */
   padding: 4.5rem var(--gutter);
   background: var(--white);
   color: var(--ink);

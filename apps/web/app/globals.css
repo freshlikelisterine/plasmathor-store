@@ -35,6 +35,15 @@ html {
   -webkit-text-size-adjust: 100%;
 }
 
+/* Nothing may stick out sideways. On phones, any overflow widens the layout viewport (the page can be
+   zoomed out to the right), and every position: fixed element (the mark, the cart) then sits against that
+   wider box: off centre, off screen, shifting as the overflow comes and goes. Needs both elements: on
+   html alone it reaches the viewport as "hidden", which phones ignore. clip, not hidden, keeps sticky working. */
+html,
+body {
+  overflow-x: clip;
+}
+
 body {
   margin: 0;
   background: var(--white);
