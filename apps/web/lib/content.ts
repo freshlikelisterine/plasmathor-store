@@ -122,3 +122,17 @@ const footer: Record<Locale, () => Promise<{ default: FooterContent }>> = {
 export async function getFooter(locale: Locale): Promise<FooterContent> {
   return (await footer[locale]()).default;
 }
+
+// The 404 page, in every language at once: it picks one from the address in the browser.
+export type NotFoundContent = { title: string; text: string; cta: string };
+
+const notFoundText: Record<Locale, () => Promise<{ default: NotFoundContent }>> = {
+  ro: () => import("@/content/ro/not-found.json"),
+  en: () => import("@/content/en/not-found.json"),
+  it: () => import("@/content/it/not-found.json"),
+};
+
+export async function getNotFound(): Promise<Record<Locale, NotFoundContent>> {
+  const [ro, en, it] = await Promise.all([notFoundText.ro(), notFoundText.en(), notFoundText.it()]);
+  return { ro: ro.default, en: en.default, it: it.default };
+}

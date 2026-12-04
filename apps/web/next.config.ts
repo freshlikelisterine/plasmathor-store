@@ -8,6 +8,8 @@ const basePath = pages ? "/plasmathor-store" : "";
 const config: NextConfig = {
   poweredByHeader: false,
   env: { NEXT_PUBLIC_BASE_PATH: basePath },
+  // app/global-not-found.tsx: one 404 page for every unknown address (the root layout sits under [locale]).
+  experimental: { globalNotFound: true },
   ...(pages
     ? {
         output: "export",

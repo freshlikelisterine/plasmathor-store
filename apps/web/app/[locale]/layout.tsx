@@ -1,14 +1,11 @@
 import type { ReactNode } from "react";
 import { notFound } from "next/navigation";
-import { Inter_Tight } from "next/font/google";
 import { locales, isLocale } from "@/lib/i18n";
 import { getFooter, getNav } from "@/lib/content";
 import { SiteNav } from "@/components/SiteNav";
 import { SiteFooter } from "@/components/SiteFooter";
+import { sans } from "@/lib/fonts";
 import "../globals.css";
-
-// Placeholder typeface; final pair still to be chosen.
-const sans = Inter_Tight({ subsets: ["latin", "latin-ext"], weight: ["300", "400", "500"], variable: "--font-sans" });
 
 export const dynamicParams = false;
 

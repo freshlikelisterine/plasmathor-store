@@ -8,8 +8,8 @@ import { buildChips, chipMaterials } from './chips.js';
 import { buildWires } from './wires.js';
 import { buildBase } from './base.js';
 
-// The Rodin Coil T6 on its own, for the store: the showcase's hero (05_website-showcase/src/main.js) without the
-// scroll story, desk photos or exploded view. The other files in this folder are copies of 05_website-showcase/src/coil.
+// The Rodin Coil T6 on its own, for the store: the showcase page's hero without the
+// scroll story, desk photos or exploded view. The other files in this folder are copies of the showcase's coil code.
 // The light cycles through the programs (onAccent reports its colour, for the page glow). Nobody drives it: the coil
 // swings slowly a little to each side and tilts, never so far that the name plate on the base leaves the front.
 const ORDER = ['violet', 'magenta', 'cyan', 'green', 'red', 'rainbow'];
