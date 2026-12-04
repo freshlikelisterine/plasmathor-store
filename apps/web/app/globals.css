@@ -1,0 +1,106 @@
+:root {
+  --black: #0b0a0c;
+  --bone: #f4efe9;
+  --white: #fff; /* section backgrounds: white, alternating with --tint (user) */
+  --tint: #f9fbfd; /* cool blue-grey second section tone, sampled from stripe.com (user) */
+  --ink: #1c1a1d;
+  --muted-dark: #a59ea6;
+  --muted-light: #6a6268;
+  /* Accent: the deep violet from the logo gradient (pink, violet, turquoise, green), not copper (user, 2026-12-03).
+     --accent on light (about 8:1 on white), --accent-light on the dark menu and band. */
+  --accent: #5b34b0;
+  --accent-light: #b9a5f2;
+  --rose: #dcaea7;
+  /* Buttons: ink on light (16:1 with white text), white on the dark band. The accent is for links and
+     small marks, never a button fill. */
+  --button: var(--ink);
+  --button-text: #fff;
+  --button-hover: #3a353c;
+  --button-on-dark: #fff;
+  --button-on-dark-text: var(--ink);
+  --button-on-dark-hover: #e6e9ef;
+  /* One page grid: nav, hero and sections all start and end on the same lines. */
+  --pad: clamp(1.25rem, 5vw, 4.5rem);
+  --gutter: max(var(--pad), calc((100% - 76rem) / 2));
+  --font: var(--font-sans), "Helvetica Neue", Arial, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--white);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* Scroll glow: the section you are reading gets a faint wash of the nav pill's colours on its empty side edges and top,
+   drifting slowly; it fades out as you scroll on. Toggled by components/ScrollGlow. */
+[data-glow] {
+  position: relative;
+  isolation: isolate;
+}
+
+[data-glow]::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg, rgb(192 38 122 / 0.15), rgb(106 60 194 / 0.15), rgb(18 128 142 / 0.15), rgb(63 138 28 / 0.15)) 0 0 / 400% 100%;
+  /* pools on the left and right edges (where the page is empty) and a softer one along the top */
+  -webkit-mask-image: radial-gradient(45% 95% at 0 35%, #000, transparent), radial-gradient(45% 95% at 100% 65%, #000, transparent), radial-gradient(70% 60% at 50% 0, rgb(0 0 0 / 0.8), transparent);
+  mask-image: radial-gradient(45% 95% at 0 35%, #000, transparent), radial-gradient(45% 95% at 100% 65%, #000, transparent), radial-gradient(70% 60% at 50% 0, rgb(0 0 0 / 0.8), transparent);
+  opacity: 0;
+  transition: opacity 0.9s ease;
+  animation: glowDrift 9s ease-in-out infinite alternate paused;
+  pointer-events: none;
+}
+
+[data-glow][data-active]::before {
+  opacity: 1;
+  animation-play-state: running;
+}
+
+@keyframes glowDrift {
+  to {
+    background-position: 100% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-glow]::before {
+    animation: none;
+  }
+}

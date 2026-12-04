@@ -1,0 +1,237 @@
+{
+  "meta": {
+    "title": "PlasmaThor",
+    "description": "Obiecte din cupru, cristal și lumină pentru relaxare, meditație și echilibru."
+  },
+  "hero": {
+    "title": "Cupru și cristal care îți umplu spațiul de lumină.",
+    "titleRest": "Pentru relaxare, meditație și echilibru.",
+    "cta": "Vezi toate produsele",
+    "href": "/ro/collections/all",
+    "photo": {
+      "src": "/photos/t6-pendants.webp",
+      "alt": "Rodin Coil T6 luminată în roz și verde, cu trei pandantive în roz, violet și turcoaz",
+      "width": 1112,
+      "height": 1500
+    },
+    "rangeLabel": "Categorii de produse",
+    "categories": [
+      {
+        "label": "Bobine Rodin",
+        "href": "/ro/collections/bobine-rodin-coil",
+        "image": "/photos/range/rodin-coils.jpg"
+      },
+      {
+        "label": "Piramide plasmatice",
+        "href": "/ro/collections/piramide-terapeutice",
+        "image": "/photos/range/plasma-pyramids.jpg"
+      },
+      {
+        "label": "Pandantive",
+        "href": "/ro/collections/pandative-plasmatice",
+        "image": "/photos/range/pendants.jpg"
+      },
+      {
+        "label": "Brățări",
+        "href": "/ro/collections/bratari-plasmatice",
+        "image": "/photos/range/bracelets.jpg"
+      },
+      {
+        "label": "Generatoare",
+        "href": "/ro/collections/generatoare",
+        "image": "/photos/range/generators.jpg"
+      },
+      {
+        "label": "Împământare",
+        "href": "/ro/collections/produse-impamantare",
+        "image": "/photos/range/grounding.jpg"
+      },
+      {
+        "label": "Fiole",
+        "href": "/ro/collections/fiole-plasmatice",
+        "image": "/photos/range/vials.jpg"
+      },
+      {
+        "label": "Statuete",
+        "href": "/ro/collections/statuete-armonizatoare",
+        "image": "/photos/range/statuettes.jpg"
+      },
+      {
+        "label": "Tablouri",
+        "href": "/ro/collections/tablouri-plasmatice",
+        "image": "/photos/range/paintings.jpg"
+      }
+    ]
+  },
+  "made": {
+    "title": "Cupru, cristale și lumină",
+    "items": [
+      {
+        "title": "Cupru",
+        "text": "Sârmă de cupru înfășurată după modelul Rodin, pe toată suprafața torului.",
+        "image": "/photos/made/copper.webp",
+        "alt": "Prim-plan cu sârma de cupru care trece peste celule de ametist și lapis lazuli"
+      },
+      {
+        "title": "Cristale",
+        "text": "Fiecare celulă conține fragmente brute de ametist și lapis lazuli, prinse în rășină.",
+        "image": "/photos/made/crystals.webp",
+        "alt": "Prim-plan cu fragmente brute de ametist și lapis lazuli în rășină transparentă"
+      },
+      {
+        "title": "Lumină",
+        "text": "LED-urile integrate luminează cristalele din interior, în orice culoare alegi din aplicație.",
+        "image": "/photos/made/light.webp",
+        "alt": "Bobina luminată din interior în violet și albastru"
+      }
+    ]
+  },
+  "feature": {
+    "model": "Model 3D al bobinei Rodin Coil T6, luminată de LED-uri.",
+    "title": "Bobina Rodin T6, Akasha Core",
+    "text": "Sârmă de cupru înfășurată după modelul Rodin, peste celule cu ametist și lapis lazuli brut. LED-urile integrate luminează cristalele în orice culoare, iar aplicația Akasha Core are 370 de programe pentru relaxare, somn, meditație și cromoterapie.",
+    "facts": [
+      {
+        "label": "Diametru",
+        "value": "20 cm"
+      },
+      {
+        "label": "Cristale",
+        "value": "Ametist și lapis lazuli"
+      },
+      {
+        "label": "Lumină",
+        "value": "LED-uri, orice culoare"
+      },
+      {
+        "label": "Aplicație",
+        "value": "Akasha Core, 370 de programe"
+      },
+      {
+        "label": "Spațiu acoperit",
+        "value": "Până la aproximativ 70 m²"
+      }
+    ],
+    "price": 13000,
+    "cta": "Vezi T6",
+    "href": "/ro/products/rodin-coil-t6-akasha-core",
+    "photo": {
+      "src": "/photos/t6-pink-green.webp",
+      "alt": "Bobina Rodin T6 luminată roz și verde, sârmă de cupru peste ametist și lapis lazuli",
+      "width": 897,
+      "height": 1400
+    }
+  },
+  "rows": [
+    {
+      "title": "Pandantive Rodin",
+      "viewAll": "Vezi toate",
+      "href": "/ro/collections/plasma-pendants",
+      "products": [
+        "pendant-magenta",
+        "pendant-blue-magenta",
+        "pendant-blue-hawaii",
+        "pendant-yellow"
+      ]
+    },
+    {
+      "title": "Piramide plasmatice",
+      "viewAll": "Vezi toate",
+      "href": "/ro/collections/plasma-pyramids",
+      "products": [
+        "pyramid-home",
+        "pyramid-pro",
+        "pyramid-a-new-earth",
+        "pyramid-thor-amethyst"
+      ]
+    }
+  ],
+  "service": {
+    "title": "Înainte să comanzi",
+    "items": [
+      {
+        "icon": "globe",
+        "title": "Livrare în toată lumea",
+        "text": "Trimitem în toată România și în străinătate."
+      },
+      {
+        "icon": "return",
+        "title": "Retur în 14 zile",
+        "text": "Te-ai răzgândit? Poți trimite produsul înapoi în 14 zile."
+      },
+      {
+        "icon": "card",
+        "title": "Plată la livrare sau cu cardul",
+        "text": "Numerar la curier sau online, cu cardul."
+      },
+      {
+        "icon": "chat",
+        "title": "Sfaturi înainte să cumperi",
+        "text": "Sună-ne sau scrie-ne pe WhatsApp, de luni până vineri, între 8:00 și 16:00.",
+        "link": {
+          "label": "Scrie-ne pe WhatsApp",
+          "href": "https://wa.me/40766320211"
+        }
+      }
+    ]
+  },
+  "app": {
+    "title": "Aplicația Akasha Core",
+    "text": "T6 se controlează de pe telefon sau tabletă. Alegi unul dintre cele 370 de programe, setezi intensitatea și durata și alegi culoarea luminii.",
+    "groupsLabel": "Tipuri de programe",
+    "groups": [
+      "Relaxare",
+      "Somn",
+      "Meditație",
+      "Concentrare și inspirație",
+      "Cromoterapie"
+    ],
+    "lightLabel": "Culoarea luminii",
+    "image": {
+      "src": "/photos/t6-pink-green.webp",
+      "alt": "Rodin Coil T6 luminată în roz și verde",
+      "width": 897,
+      "height": 1400
+    },
+    "lights": [
+      {
+        "key": "green",
+        "label": "Verde"
+      },
+      {
+        "key": "red",
+        "label": "Roșu"
+      },
+      {
+        "key": "blue",
+        "label": "Albastru"
+      },
+      {
+        "key": "cyan",
+        "label": "Cyan"
+      },
+      {
+        "key": "magenta",
+        "label": "Magenta"
+      },
+      {
+        "key": "rainbow",
+        "label": "Curcubeu"
+      }
+    ]
+  },
+  "showroom": {
+    "title": "Vezi-le aprinse, în București",
+    "text": "Showroomul nostru din București te primește cu programare. Sună-ne sau scrie-ne ca să stabilim o vizită, de luni până vineri, între 8:00 și 16:00.",
+    "call": "Sună la +40 766 320 211",
+    "callHref": "tel:+40766320211",
+    "write": "Scrie-ne pe WhatsApp",
+    "writeHref": "https://wa.me/40766320211",
+    "image": {
+      "src": "/photos/t6-rainbow-slate.webp",
+      "alt": "Rodin Coil T6 luminată în culorile curcubeului, pe o placă de ardezie",
+      "width": 1376,
+      "height": 768
+    }
+  }
+}

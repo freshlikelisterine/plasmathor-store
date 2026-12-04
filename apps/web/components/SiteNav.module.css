@@ -1,0 +1,542 @@
+/* ---------- Bar (both sizes) ---------- */
+.bar {
+  position: absolute;
+  inset: 0 0 auto 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  height: 4.75rem;
+  padding: 0 clamp(1.25rem, 5vw, 4.5rem);
+  color: var(--ink);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-shrink: 0;
+  font-size: 1.125rem;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  text-decoration: none;
+}
+
+/* On mobile the mark is the menu button, so the brand shows only the name. */
+.brandMark {
+  display: none;
+  width: 42px;
+  height: 42px;
+}
+
+.desktopNav,
+.barLanguages {
+  display: none;
+}
+
+/* Cart: on mobile it floats top-right, just left of where the mark docks. */
+.cart {
+  position: fixed;
+  z-index: 30;
+  top: calc((4.75rem - 44px) / 2);
+  right: calc(clamp(1rem, 5vw, 4.5rem) + 44px + 0.5rem);
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  color: var(--ink);
+  background: rgb(255 255 255 / 0.8);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  transition: color 0.2s;
+}
+
+.cart:hover {
+  color: var(--accent);
+}
+
+/* ---------- Mobile: the mark as menu button ---------- */
+.toggle {
+  --size: 44px;
+  --right: clamp(1rem, 5vw, 4.5rem);
+  position: fixed;
+  z-index: 30;
+  top: calc((4.75rem - var(--size)) / 2);
+  right: var(--right);
+  width: var(--size);
+  height: var(--size);
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+  transform: translate(calc(-50vw + var(--right) + var(--size) / 2), 2.9rem) scale(2);
+  transition: transform 0.7s cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+.docked {
+  transform: none;
+}
+
+.menu {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  overflow-y: auto;
+  padding: 6.5rem clamp(1.25rem, 5vw, 4.5rem) 7.5rem; /* room under the list for the pinned WhatsApp button */
+  background: var(--black);
+  color: var(--bone);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.35s ease, visibility 0s linear 0.35s;
+}
+
+.menuOpen {
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 0.35s ease;
+}
+
+.list {
+  display: grid;
+  gap: 1.4rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.item {
+  opacity: 0;
+  transform: translateY(0.75rem);
+  transition: opacity 0.4s ease, transform 0.5s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.menuOpen .item {
+  opacity: 1;
+  transform: none;
+  transition-delay: calc(0.08s + var(--i) * 0.04s);
+}
+
+.itemRow {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.link {
+  font-size: clamp(1.75rem, 7vw, 2.75rem);
+  font-weight: 300;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+  text-decoration: none;
+}
+
+/* The fold button: lines up on the right edge for every section that has subcategories (a soft square, no ring);
+   open = the nav pill's colours behind a chevron that turns over. */
+.expand {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  margin-left: auto;
+  padding: 0;
+  border: 0;
+  border-radius: 12px;
+  background: rgb(244 239 233 / 0.07);
+  color: var(--bone);
+  font-size: 1.05rem;
+  cursor: pointer;
+  transition: background-color 0.25s ease, color 0.2s;
+}
+
+.expand:hover {
+  background-color: rgb(244 239 233 / 0.13);
+}
+
+.expand[aria-expanded="true"] {
+  background: linear-gradient(135deg, rgb(192 38 122 / 0.55), rgb(106 60 194 / 0.55) 50%, rgb(18 128 142 / 0.55));
+  color: #fff;
+}
+
+.expandIcon {
+  transition: transform 0.35s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.expand[aria-expanded="true"] .expandIcon {
+  transform: rotate(180deg);
+}
+
+/* grid rows 0fr -> 1fr: the list grows to its own height */
+.subWrap {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition: grid-template-rows 0.4s cubic-bezier(0.2, 0.7, 0.2, 1), opacity 0.3s ease;
+}
+
+.subOpen {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.subClip {
+  min-height: 0;
+  overflow: hidden;
+}
+
+.sub {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.25rem;
+  margin: 0.75rem 0 0.25rem;
+  padding: 0 0 0 1rem;
+  border-left: 1px solid var(--accent-light);
+  list-style: none;
+}
+
+.subLink {
+  display: inline-block;
+  padding: 0.3rem 0;
+  font-size: 1rem;
+  color: var(--muted-dark);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.link:hover,
+.subLink:hover {
+  color: var(--accent-light);
+}
+
+.languages {
+  display: flex;
+  gap: 1.5rem;
+  margin: 3.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.language {
+  display: inline-block;
+  padding: 0.4rem 0;
+  font-size: 1rem;
+  color: var(--muted-dark);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+
+.language[aria-current="true"] {
+  color: var(--bone);
+  border-bottom-color: var(--accent-light);
+}
+
+.language:hover {
+  color: var(--accent-light);
+}
+
+/* WhatsApp: full-width pill pinned to the bottom of the open menu, in WhatsApp green so it is recognised at a glance. */
+.whatsapp {
+  position: fixed;
+  left: clamp(1.25rem, 5vw, 4.5rem);
+  right: clamp(1.25rem, 5vw, 4.5rem);
+  bottom: max(1.25rem, env(safe-area-inset-bottom));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  min-height: 3.25rem;
+  border-radius: 999px;
+  background: #25d366;
+  color: #08210f;
+  font-size: 1rem;
+  font-weight: 500;
+  text-decoration: none;
+  box-shadow: 0 -1.5rem 2rem var(--black); /* the list fades out behind it instead of being cut */
+  opacity: 0;
+  transform: translateY(0.75rem);
+  transition: opacity 0.4s ease 0.2s, transform 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) 0.2s, background-color 0.2s;
+}
+
+.menuOpen .whatsapp {
+  opacity: 1;
+  transform: none;
+}
+
+.whatsapp:hover {
+  background: #3ee07a;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .whatsapp,
+  .toggle,
+  .item,
+  .subWrap,
+  .expandIcon {
+    transition: none;
+  }
+}
+
+/* ---------- Desktop: a plain navigation bar ---------- */
+@media (min-width: 1200px) {
+  .bar {
+    position: sticky;
+    top: 0;
+    padding: 0 var(--gutter);
+    background: rgb(255 255 255 / 0.72);
+    -webkit-backdrop-filter: blur(14px);
+    backdrop-filter: blur(14px);
+  }
+
+  .brandMark {
+    display: block;
+  }
+
+  .toggle,
+  .menu {
+    display: none;
+  }
+
+  .desktopNav {
+    position: relative; /* the pill is placed against it */
+    display: block;
+    flex: 1;
+  }
+
+  .barList {
+    display: flex;
+    justify-content: center;
+    gap: 0.25rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .barItem {
+    position: relative;
+  }
+
+  /* Follows the pointer from section to section (placed by SiteNav). */
+  .pill {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    height: 2.25rem;
+    margin-top: -1.125rem;
+    border-radius: 999px;
+    /* the hero headline's colours (pink, violet, turquoise, green), faint enough that the text stays dark,
+       drifting a little faster (9 s); paused while the pill is hidden */
+    background: linear-gradient(
+        90deg,
+        rgb(192 38 122 / 0.17),
+        rgb(106 60 194 / 0.17),
+        rgb(18 128 142 / 0.17),
+        rgb(63 138 28 / 0.17)
+      )
+      0 0 / 400% 100%;
+    animation: pillDrift 9s ease-in-out infinite alternate paused;
+    opacity: 0;
+    pointer-events: none;
+    transition: transform 0.32s cubic-bezier(0.2, 0.7, 0.2, 1), width 0.32s cubic-bezier(0.2, 0.7, 0.2, 1),
+      opacity 0.2s ease;
+  }
+
+  .pill[data-on="true"] {
+    opacity: 1;
+    animation-play-state: running;
+  }
+
+  @keyframes pillDrift {
+    to {
+      background-position: 100% 0;
+    }
+  }
+
+  .pill[data-snap="true"] {
+    transition: opacity 0.2s ease;
+  }
+
+  .barLink {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    padding: 1.6rem 0.7rem;
+    font-size: 0.875rem;
+    white-space: nowrap;
+    text-decoration: none;
+    color: var(--muted-light);
+    transition: color 0.2s;
+  }
+
+  .barLink:focus-visible {
+    outline-offset: -0.9rem;
+    border-radius: 999px;
+  }
+
+  .barItem:hover > .barLink,
+  .barItem:focus-within > .barLink {
+    color: var(--ink);
+  }
+
+  .chevron {
+    font-size: 0.75rem;
+    opacity: 0.7;
+    transition: transform 0.3s cubic-bezier(0.2, 0.7, 0.2, 1), opacity 0.2s;
+  }
+
+  .barItem:hover .chevron,
+  .barItem:focus-within .chevron {
+    opacity: 1;
+    transform: rotate(180deg);
+  }
+
+  /* The panel hangs a little below the bar; its top padding is the bridge the pointer crosses, and it waits a
+     moment before closing so a diagonal move does not drop it. */
+  .dropdown {
+    position: absolute;
+    top: calc(100% - 0.6rem);
+    left: 50%;
+    display: grid;
+    min-width: 14rem;
+    margin: 0;
+    padding: 0.5rem;
+    list-style: none;
+    background: var(--white);
+    border: 1px solid rgb(28 26 29 / 0.07);
+    border-radius: 14px;
+    box-shadow: 0 24px 48px -12px rgb(28 26 29 / 0.18), 0 4px 12px -4px rgb(28 26 29 / 0.06);
+    opacity: 0;
+    visibility: hidden;
+    transform: translate(-50%, 8px) scale(0.98);
+    transform-origin: 50% 0;
+    transition: opacity 0.18s ease 0.12s, transform 0.22s ease 0.12s, visibility 0s linear 0.34s;
+  }
+
+  .dropdown::before {
+    content: "";
+    position: absolute;
+    inset: -0.9rem 0 auto;
+    height: 0.9rem;
+  }
+
+  .dropdownWide {
+    grid-template-columns: 1fr 1fr;
+    column-gap: 0.25rem;
+    min-width: 26rem;
+  }
+
+  .barItem:hover > .dropdown,
+  .barItem:focus-within > .dropdown {
+    opacity: 1;
+    visibility: visible;
+    transform: translate(-50%, 0);
+    transition: opacity 0.2s ease, transform 0.3s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+
+  /* links drift in one after another */
+  .dropdown li {
+    opacity: 0;
+    transform: translateY(4px);
+    transition: opacity 0.15s ease, transform 0.15s ease;
+  }
+
+  .barItem:hover > .dropdown li,
+  .barItem:focus-within > .dropdown li {
+    opacity: 1;
+    transform: none;
+    transition: opacity 0.25s ease, transform 0.35s cubic-bezier(0.2, 0.7, 0.2, 1);
+    transition-delay: calc(0.04s + var(--j) * 0.025s);
+  }
+
+  .dropdownLink {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.55rem 0.8rem;
+    border-radius: 8px;
+    font-size: 0.875rem;
+    white-space: nowrap;
+    text-decoration: none;
+    color: var(--muted-light);
+    transition: background 0.15s, color 0.15s;
+  }
+
+  /* only shows on the hovered row */
+  .dropArrow {
+    color: var(--muted-light);
+    opacity: 0;
+    transition: opacity 0.2s ease;
+  }
+
+  .dropdownLink:hover,
+  .dropdownLink:focus-visible {
+    background: var(--tint);
+    color: var(--ink);
+  }
+
+  .dropdownLink:hover .dropArrow,
+  .dropdownLink:focus-visible .dropArrow {
+    opacity: 1;
+  }
+
+  .dropdownLink:focus-visible {
+    outline-offset: -2px;
+  }
+
+  .barLanguages {
+    display: flex;
+    gap: 0.75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .barLanguage {
+    font-size: 0.8125rem;
+    text-decoration: none;
+    color: var(--muted-light);
+    border-bottom: 1px solid transparent;
+  }
+
+  .barLanguage[aria-current="true"] {
+    color: var(--ink);
+    border-bottom-color: var(--accent);
+  }
+
+  .barLanguage:hover {
+    color: var(--accent);
+  }
+
+  .barLanguage {
+    transition: color 0.2s;
+  }
+
+  .cart {
+    position: static;
+    background: none;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    transition: color 0.2s, background 0.2s;
+  }
+
+  .cart:hover {
+    background: rgb(28 26 29 / 0.055);
+  }
+}
+
+@media (min-width: 1200px) and (prefers-reduced-motion: reduce) {
+  .pill,
+  .chevron,
+  .dropdown,
+  .dropdown li,
+  .dropArrow {
+    transition: none !important;
+  }
+
+  .pill {
+    animation: none;
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "meta": {
+    "title": "PlasmaThor",
+    "description": "Objects of copper, crystal and light for relaxation, meditation and balance."
+  },
+  "hero": {
+    "title": "Copper and crystal that fill your space with light.",
+    "titleRest": "For relaxation, meditation and balance.",
+    "cta": "Shop all products",
+    "href": "/en/collections/all",
+    "photo": {
+      "src": "/photos/t6-pendants.webp",
+      "alt": "The Rodin Coil T6 lit pink and green, with three pendants in pink, violet and turquoise",
+      "width": 1112,
+      "height": 1500
+    },
+    "rangeLabel": "Product categories",
+    "categories": [
+      {
+        "label": "Rodin coils",
+        "href": "/en/collections/rodin-coils",
+        "image": "/photos/range/rodin-coils.jpg"
+      },
+      {
+        "label": "Plasma pyramids",
+        "href": "/en/collections/plasma-pyramids",
+        "image": "/photos/range/plasma-pyramids.jpg"
+      },
+      {
+        "label": "Pendants",
+        "href": "/en/collections/plasma-pendants",
+        "image": "/photos/range/pendants.jpg"
+      },
+      {
+        "label": "Bracelets",
+        "href": "/en/collections/plasma-bracelets",
+        "image": "/photos/range/bracelets.jpg"
+      },
+      {
+        "label": "Generators",
+        "href": "/en/collections/generators",
+        "image": "/photos/range/generators.jpg"
+      },
+      {
+        "label": "Grounding",
+        "href": "/en/collections/grounding",
+        "image": "/photos/range/grounding.jpg"
+      },
+      {
+        "label": "Vials",
+        "href": "/en/collections/plasma-vials",
+        "image": "/photos/range/vials.jpg"
+      },
+      {
+        "label": "Statuettes",
+        "href": "/en/collections/plasma-statuettes",
+        "image": "/photos/range/statuettes.jpg"
+      },
+      {
+        "label": "Paintings",
+        "href": "/en/collections/plasma-paintings",
+        "image": "/photos/range/paintings.jpg"
+      }
+    ]
+  },
+  "made": {
+    "title": "Copper, crystal and light",
+    "items": [
+      {
+        "title": "Copper",
+        "text": "Copper wire wound in the Rodin pattern, all the way around the torus.",
+        "image": "/photos/made/copper.webp",
+        "alt": "Close-up of copper wire crossing over cells of amethyst and lapis lazuli"
+      },
+      {
+        "title": "Crystals",
+        "text": "Every cell holds raw amethyst and lapis lazuli chips, set in resin.",
+        "image": "/photos/made/crystals.webp",
+        "alt": "Close-up of raw amethyst and lapis lazuli chips set in clear resin"
+      },
+      {
+        "title": "Light",
+        "text": "Built-in LEDs light the crystals from inside, in any colour you pick in the app.",
+        "image": "/photos/made/light.webp",
+        "alt": "The coil lit violet and blue from inside"
+      }
+    ]
+  },
+  "feature": {
+    "model": "3D model of the Rodin Coil T6, lit by its LEDs.",
+    "title": "Rodin Coil T6, Akasha Core",
+    "text": "Copper wire wound in the Rodin pattern over cells of raw amethyst and lapis lazuli. Built-in LEDs light the crystals in any colour, and the Akasha Core app holds 370 programs for relaxation, sleep, meditation and chromotherapy.",
+    "facts": [
+      {
+        "label": "Diameter",
+        "value": "20 cm"
+      },
+      {
+        "label": "Crystals",
+        "value": "Amethyst and lapis lazuli"
+      },
+      {
+        "label": "Light",
+        "value": "LEDs, any colour"
+      },
+      {
+        "label": "App",
+        "value": "Akasha Core, 370 programs"
+      },
+      {
+        "label": "Ambient range",
+        "value": "Up to about 70 m²"
+      }
+    ],
+    "price": 13000,
+    "cta": "See the T6",
+    "href": "/en/products/rodin-coil-t6-akasha-core",
+    "photo": {
+      "src": "/photos/t6-pink-green.webp",
+      "alt": "The Rodin Coil T6 lit pink and green, copper wire over amethyst and lapis lazuli",
+      "width": 897,
+      "height": 1400
+    }
+  },
+  "rows": [
+    {
+      "title": "Rodin pendants",
+      "viewAll": "View all",
+      "href": "/en/collections/plasma-pendants",
+      "products": [
+        "pendant-magenta",
+        "pendant-blue-magenta",
+        "pendant-blue-hawaii",
+        "pendant-yellow"
+      ]
+    },
+    {
+      "title": "Plasma pyramids",
+      "viewAll": "View all",
+      "href": "/en/collections/plasma-pyramids",
+      "products": [
+        "pyramid-home",
+        "pyramid-pro",
+        "pyramid-a-new-earth",
+        "pyramid-thor-amethyst"
+      ]
+    }
+  ],
+  "service": {
+    "title": "Before you order",
+    "items": [
+      {
+        "icon": "globe",
+        "title": "Delivery worldwide",
+        "text": "We ship across Romania and abroad."
+      },
+      {
+        "icon": "return",
+        "title": "14-day returns",
+        "text": "Changed your mind? You can send it back within 14 days."
+      },
+      {
+        "icon": "card",
+        "title": "Pay on delivery or by card",
+        "text": "Cash to the courier, or online by card."
+      },
+      {
+        "icon": "chat",
+        "title": "Advice before you buy",
+        "text": "Call us or write on WhatsApp, Monday to Friday, 8:00 to 16:00.",
+        "link": {
+          "label": "Message us on WhatsApp",
+          "href": "https://wa.me/40766320211"
+        }
+      }
+    ]
+  },
+  "app": {
+    "title": "The Akasha Core app",
+    "text": "The T6 runs from your phone or tablet. Choose one of 370 programs, set the intensity and how long it runs, and pick the colour of the light.",
+    "groupsLabel": "Kinds of program",
+    "groups": [
+      "Relaxation",
+      "Sleep",
+      "Meditation",
+      "Focus and inspiration",
+      "Chromotherapy"
+    ],
+    "lightLabel": "Colour of the light",
+    "image": {
+      "src": "/photos/t6-pink-green.webp",
+      "alt": "Rodin Coil T6 lit pink and green",
+      "width": 897,
+      "height": 1400
+    },
+    "lights": [
+      {
+        "key": "green",
+        "label": "Green"
+      },
+      {
+        "key": "red",
+        "label": "Red"
+      },
+      {
+        "key": "blue",
+        "label": "Blue"
+      },
+      {
+        "key": "cyan",
+        "label": "Cyan"
+      },
+      {
+        "key": "magenta",
+        "label": "Magenta"
+      },
+      {
+        "key": "rainbow",
+        "label": "Rainbow"
+      }
+    ]
+  },
+  "showroom": {
+    "title": "See them lit, in Bucharest",
+    "text": "Our showroom in Bucharest takes visits by appointment. Call or write to us to book one, Monday to Friday, 8:00 to 16:00.",
+    "call": "Call +40 766 320 211",
+    "callHref": "tel:+40766320211",
+    "write": "Write on WhatsApp",
+    "writeHref": "https://wa.me/40766320211",
+    "image": {
+      "src": "/photos/t6-rainbow-slate.webp",
+      "alt": "Rodin Coil T6 lit in rainbow colours on a slate base",
+      "width": 1376,
+      "height": 768
+    }
+  }
+}

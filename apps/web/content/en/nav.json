@@ -1,0 +1,106 @@
+{
+  "home": "PlasmaThor home",
+  "open": "Open menu",
+  "close": "Close menu",
+  "cart": "Cart",
+  "language": "Language",
+  "main": "Main navigation",
+  "whatsapp": { "label": "Message us on WhatsApp", "href": "https://wa.me/40766320211" },
+  "sub": "Subcategories",
+  "items": [
+    {
+      "label": "Plasma products",
+      "href": "/en/collections/plasma-products",
+      "children": [
+        {
+          "label": "Rodin coils",
+          "href": "/en/collections/rodin-coils"
+        },
+        {
+          "label": "Plasma pyramids",
+          "href": "/en/collections/plasma-pyramids"
+        },
+        {
+          "label": "Pendants",
+          "href": "/en/collections/plasma-pendants"
+        },
+        {
+          "label": "Bracelets",
+          "href": "/en/collections/plasma-bracelets"
+        },
+        {
+          "label": "Vials",
+          "href": "/en/collections/plasma-vials"
+        },
+        {
+          "label": "Statuettes",
+          "href": "/en/collections/plasma-statuettes"
+        },
+        {
+          "label": "Compresses",
+          "href": "/en/collections/plasma-compresses"
+        },
+        {
+          "label": "Paintings",
+          "href": "/en/collections/plasma-paintings"
+        },
+        {
+          "label": "Textiles",
+          "href": "/en/collections/textiles"
+        }
+      ]
+    },
+    {
+      "label": "Grounding",
+      "href": "/en/collections/grounding"
+    },
+    {
+      "label": "Generators",
+      "href": "/en/collections/generators",
+      "children": [
+        {
+          "label": "Hydrogen",
+          "href": "/en/collections/hydrogen-generators"
+        },
+        {
+          "label": "Ozone",
+          "href": "/en/collections/ozone-generators"
+        }
+      ]
+    },
+    {
+      "label": "Aromatherapy",
+      "href": "/en/collections/aromatherapy",
+      "children": [
+        {
+          "label": "Smudging",
+          "href": "/en/collections/smudging"
+        },
+        {
+          "label": "Essential oils",
+          "href": "/en/collections/essential-oils"
+        },
+        {
+          "label": "Diffusers",
+          "href": "/en/collections/diffusers"
+        }
+      ]
+    },
+    {
+      "label": "Semi-precious jewellery",
+      "href": "/en/collections/jewellery"
+    },
+    {
+      "label": "About us",
+      "href": "/en/about"
+    },
+    {
+      "label": "Videos & podcasts",
+      "href": "/en/videos"
+    },
+    {
+      "label": "Contact",
+      "href": "/en/contact"
+    }
+  ]
+}

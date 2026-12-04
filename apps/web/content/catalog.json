@@ -1,0 +1,93 @@
+{
+  "_note": "Prices in lei from plasmathor.ro/products.json on 2026-12-01. Placeholder until products come from the CMS.",
+  "products": {
+    "pyramid-home": {
+      "price": 9000,
+      "image": "/photos/products/pyramid-home.webp",
+      "size": 600,
+      "source": "https://plasmathor.ro/products/piramida-plasmatica-plasmathor-home",
+      "name": {
+        "en": "PlasmaThor Home pyramid",
+        "ro": "Piramida PlasmaThor Home",
+        "it": "Piramide PlasmaThor Home"
+      }
+    },
+    "pyramid-pro": {
+      "price": 11000,
+      "image": "/photos/products/pyramid-pro.webp",
+      "size": 600,
+      "source": "https://plasmathor.ro/products/piramida-plasmatica-plasmathor-pro",
+      "name": {
+        "en": "PlasmaThor PRO pyramid",
+        "ro": "Piramida PlasmaThor PRO",
+        "it": "Piramide PlasmaThor PRO"
+      }
+    },
+    "pyramid-a-new-earth": {
+      "price": 3900,
+      "image": "/photos/products/pyramid-a-new-earth.webp",
+      "size": 1000,
+      "source": "https://plasmathor.ro/products/piramida-plasmathor-a-new-earth",
+      "name": {
+        "en": "A New Earth 5D pyramid",
+        "ro": "Piramida A New Earth 5D",
+        "it": "Piramide A New Earth 5D"
+      }
+    },
+    "pyramid-thor-amethyst": {
+      "price": 400,
+      "image": "/photos/products/pyramid-thor-amethyst.webp",
+      "size": 1000,
+      "source": "https://plasmathor.ro/products/piramida-plasmatica-orgonica-thor-ametist",
+      "name": {
+        "en": "Thor pyramid, amethyst",
+        "ro": "Piramida Thor cu ametist",
+        "it": "Piramide Thor con ametista"
+      }
+    },
+    "pendant-magenta": {
+      "price": 250,
+      "image": "/photos/products/pendant-magenta.webp",
+      "size": 1000,
+      "source": "https://plasmathor.ro/products/pandantiv-plasmathor-rodin-coils-galben-copy",
+      "name": {
+        "en": "Rodin pendant, Magenta",
+        "ro": "Pandantiv Rodin, Magenta",
+        "it": "Ciondolo Rodin, Magenta"
+      }
+    },
+    "pendant-blue-magenta": {
+      "price": 250,
+      "image": "/photos/products/pendant-blue-magenta.webp",
+      "size": 1000,
+      "source": "https://plasmathor.ro/products/pandantiv-plasmathor-rodin-coils-verde-crud-copy",
+      "name": {
+        "en": "Rodin pendant, Blue Magenta",
+        "ro": "Pandantiv Rodin, Blue Magenta",
+        "it": "Ciondolo Rodin, Blue Magenta"
+      }
+    },
+    "pendant-blue-hawaii": {
+      "price": 250,
+      "image": "/photos/products/pendant-blue-hawaii.webp",
+      "size": 1000,
+      "source": "https://plasmathor.ro/products/pandantiv-plasmathor-rodin-coils-velvet-eclipse-copy",
+      "name": {
+        "en": "Rodin pendant, Blue Hawaii",
+        "ro": "Pandantiv Rodin, Blue Hawaii",
+        "it": "Ciondolo Rodin, Blue Hawaii"
+      }
+    },
+    "pendant-yellow": {
+      "price": 250,
+      "image": "/photos/products/pendant-yellow.webp",
+      "size": 1000,
+      "source": "https://plasmathor.ro/products/pandantiv-plasmathor-rodin-coils-blue-magenta-copy",
+      "name": {
+        "en": "Rodin pendant, Yellow",
+        "ro": "Pandantiv Rodin, Galben",
+        "it": "Ciondolo Rodin, Giallo"
+      }
+    }
+  }
+}

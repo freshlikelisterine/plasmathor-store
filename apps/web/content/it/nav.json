@@ -1,0 +1,106 @@
+{
+  "home": "PlasmaThor, pagina iniziale",
+  "open": "Apri il menu",
+  "close": "Chiudi il menu",
+  "cart": "Carrello",
+  "language": "Lingua",
+  "main": "Navigazione principale",
+  "whatsapp": { "label": "Scrivici su WhatsApp", "href": "https://wa.me/40766320211" },
+  "sub": "Sottocategorie",
+  "items": [
+    {
+      "label": "Prodotti al plasma",
+      "href": "/it/collections/prodotti-al-plasma",
+      "children": [
+        {
+          "label": "Bobine Rodin",
+          "href": "/it/collections/bobine-rodin"
+        },
+        {
+          "label": "Piramidi al plasma",
+          "href": "/it/collections/piramidi-al-plasma"
+        },
+        {
+          "label": "Ciondoli",
+          "href": "/it/collections/ciondoli"
+        },
+        {
+          "label": "Bracciali",
+          "href": "/it/collections/bracciali"
+        },
+        {
+          "label": "Fiale",
+          "href": "/it/collections/fiale"
+        },
+        {
+          "label": "Statuette",
+          "href": "/it/collections/statuette"
+        },
+        {
+          "label": "Impacchi",
+          "href": "/it/collections/impacchi"
+        },
+        {
+          "label": "Quadri",
+          "href": "/it/collections/quadri"
+        },
+        {
+          "label": "Tessuti",
+          "href": "/it/collections/tessuti"
+        }
+      ]
+    },
+    {
+      "label": "Grounding",
+      "href": "/it/collections/grounding"
+    },
+    {
+      "label": "Generatori",
+      "href": "/it/collections/generatori",
+      "children": [
+        {
+          "label": "Idrogeno",
+          "href": "/it/collections/generatori-idrogeno"
+        },
+        {
+          "label": "Ozono",
+          "href": "/it/collections/generatori-ozono"
+        }
+      ]
+    },
+    {
+      "label": "Aromaterapia",
+      "href": "/it/collections/aromaterapia",
+      "children": [
+        {
+          "label": "Fumigazione",
+          "href": "/it/collections/fumigazione"
+        },
+        {
+          "label": "Oli essenziali",
+          "href": "/it/collections/oli-essenziali"
+        },
+        {
+          "label": "Diffusori",
+          "href": "/it/collections/diffusori"
+        }
+      ]
+    },
+    {
+      "label": "Gioielli in pietre semipreziose",
+      "href": "/it/collections/gioielli"
+    },
+    {
+      "label": "Chi siamo",
+      "href": "/it/chi-siamo"
+    },
+    {
+      "label": "Video e podcast",
+      "href": "/it/video"
+    },
+    {
+      "label": "Contatti",
+      "href": "/it/contatti"
+    }
+  ]
+}

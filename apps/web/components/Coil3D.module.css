@@ -1,0 +1,52 @@
+/* The photo fills the box; the canvas is 1.5x the box (FRAME in Coil3D.tsx), centred on it, and fades to nothing at
+   its edges, so the coil and its light never meet a hard edge. It fades in over the photo once it has drawn. */
+.wrap {
+  --led: #8b5cff;
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: min(60svh, 26rem);
+}
+
+/* The program colour spills onto the dark band behind the coil. */
+.glow {
+  position: absolute;
+  inset: 0 -10%;
+  background: radial-gradient(45% 42% at 50% 45%, color-mix(in srgb, var(--led) 30%, transparent), transparent 72%);
+  filter: blur(14px);
+  transition: background 1.2s ease;
+  pointer-events: none;
+}
+
+.photo {
+  position: relative;
+  width: auto;
+  height: 100%;
+  transition: opacity 0.8s ease;
+}
+
+.canvas {
+  position: absolute;
+  inset: -25%;
+  width: 150%;
+  height: 150%;
+  opacity: 0;
+  pointer-events: none;
+  mask-image: radial-gradient(closest-side, #000 68%, transparent 100%);
+  transition: opacity 0.8s ease;
+}
+
+.wrap[data-ready] .photo {
+  opacity: 0;
+}
+
+.wrap[data-ready] .canvas {
+  opacity: 1;
+}
+
+@media (min-width: 900px) {
+  .wrap {
+    height: min(78svh, 38rem);
+  }
+}
