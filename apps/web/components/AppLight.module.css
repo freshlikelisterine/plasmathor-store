@@ -125,6 +125,35 @@
   height: min(60svh, 30rem);
 }
 
+/* Phones: a smaller coil with room around it, and a glow that spreads past it to the screen edges
+   (the section clips it there), so the light reads as light and not as a thin rim. */
+@media (max-width: 899px) {
+  .visual {
+    padding: 2.5rem 0;
+  }
+
+  .visual img {
+    height: min(44svh, 21rem);
+  }
+
+  /* the colour twice over: full strength close to the coil, fading out towards the edges */
+  .glow {
+    inset: 0 calc(-1 * var(--gutter));
+    background:
+      radial-gradient(closest-side, var(--glow) 35%, transparent 80%),
+      radial-gradient(closest-side, var(--glow), transparent);
+    filter: blur(6px);
+  }
+
+  .wrap[data-light="rainbow"] .glow {
+    inset: -10% calc(-1 * var(--gutter));
+    background: conic-gradient(from 0deg, rgb(235 60 60 / 0.6), rgb(240 194 60 / 0.6), rgb(90 210 90 / 0.6),
+        rgb(40 200 220 / 0.6), rgb(60 100 240 / 0.6), rgb(225 50 180 / 0.6), rgb(235 60 60 / 0.6));
+    -webkit-mask-image: radial-gradient(closest-side, #000 45%, transparent);
+    mask-image: radial-gradient(closest-side, #000 45%, transparent);
+  }
+}
+
 @media (min-width: 900px) {
   .wrap {
     grid-template-columns: 1fr 1fr;
