@@ -104,8 +104,7 @@ void main() {
 }`;
 
 export class Post {
-  // levels: bloom blur steps; samples: MSAA on the scene render (phones use fewer of both).
-  constructor(renderer, { levels = 6, samples = 4 } = {}) {
+  constructor(renderer, levels = 6) {
     this.renderer = renderer;
     this.levels = levels;
     this.strength = 0;     // bloom amount, driven by the LED level
@@ -115,7 +114,7 @@ export class Post {
     this.scatter = 0.85;
 
     const rtOpts = { type: THREE.HalfFloatType, format: THREE.RGBAFormat, minFilter: THREE.LinearFilter, magFilter: THREE.LinearFilter, depthBuffer: false };
-    this.scene = new THREE.WebGLRenderTarget(4, 4, { ...rtOpts, depthBuffer: true, samples });
+    this.scene = new THREE.WebGLRenderTarget(4, 4, { ...rtOpts, depthBuffer: true, samples: 4 });
     this.mips = Array.from({ length: levels }, () => new THREE.WebGLRenderTarget(4, 4, rtOpts));
 
     const mk = (frag, uniforms, extra = {}) => new THREE.RawShaderMaterial({

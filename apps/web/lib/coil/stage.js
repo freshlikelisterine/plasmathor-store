@@ -20,12 +20,8 @@ const TARGET_Y = (P.ringY + P.R + P.A + 0.1) / 2;
 
 // frame: how much bigger the canvas is than the box the coil should fill (the canvas overflows it so the light can
 // fade out softly instead of stopping at an edge).
-// lite (phones and tablets): lower resolution, 2x MSAA, 5 bloom steps, a smaller shadow map and 30 fps. The swing is
-// so slow that 30 fps looks the same. If even the lowest setting cannot hold ~20 fps, onGiveUp is called and the page
-// shows the photo instead.
-export function createCoilStage(canvas, { reduceMotion = false, frame: frameScale = 1, lite = false, onFirstFrame, onAccent, onGiveUp } = {}) {
-  // antialias off on the canvas itself: the scene is drawn into Post's own MSAA target, the canvas only gets the composite
-  const renderer = new THREE.WebGLRenderer({ canvas, antialias: false, alpha: true, powerPreference: 'high-performance' });
+export function createCoilStage(canvas, { reduceMotion = false, frame: frameScale = 1, onFirstFrame, onAccent } = {}) {
+  const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' });
   renderer.setClearColor(0x000000, 0);
   renderer.outputColorSpace = THREE.SRGBColorSpace;
   renderer.toneMapping = THREE.NeutralToneMapping; // true product colours (ACES turns the copper pink)
@@ -35,7 +31,7 @@ export function createCoilStage(canvas, { reduceMotion = false, frame: frameScal
   const scene = new THREE.Scene();
   scene.environment = makeStudioEnvironment(renderer);
   const camera = new THREE.PerspectiveCamera(28, 1, 0.1, 100);
-  const post = new Post(renderer, lite ? { levels: 5, samples: 2 } : {});
+  const post = new Post(renderer);
 
   const coil = new THREE.Group();
   const ring = new THREE.Group();
@@ -49,10 +45,7 @@ export function createCoilStage(canvas, { reduceMotion = false, frame: frameScal
   key.position.set(-6.5, 4.6, 8.5); // front-left and low, so every face of the base reads
   key.target.position.copy(target);
   key.castShadow = true;
-  key.shadow.mapSize.set(lite ? 1024 : 2048, lite ? 1024 : 2048);
-  // nothing in the scene moves (only the camera swings), so the shadow is drawn once, not every frame
-  key.shadow.autoUpdate = false;
-  key.shadow.needsUpdate = true;
+  key.shadow.mapSize.set(2048, 2048);
   key.shadow.radius = 3;
   Object.assign(key.shadow.camera, { left: -4, right: 4, top: 4, bottom: -4, near: 1, far: 34 });
   key.shadow.bias = -0.0004;
@@ -66,7 +59,7 @@ export function createCoilStage(canvas, { reduceMotion = false, frame: frameScal
   scene.add(key, key.target, fill, fill.target, glow);
 
   /* size: keep the whole coil in view whatever the box shape */
-  let pixelRatio = Math.min(window.devicePixelRatio || 1, lite ? 1.5 : 2);
+  let pixelRatio = Math.min(window.devicePixelRatio || 1, 2);
   let fitDist = 9;
   function fit() {
     const W = canvas.clientWidth || 1, H = canvas.clientHeight || 1;
@@ -91,27 +84,14 @@ export function createCoilStage(canvas, { reduceMotion = false, frame: frameScal
 
   /* loop: only runs while the band is on screen */
   const sph = new THREE.Spherical();
-  // budget: ms between drawn frames (lite = 30 fps); "too slow" = averaging well over it
-  const budget = lite ? 1000 / 30 : 1000 / 60;
-  const tooSlow = lite ? 45 : 26;
-  let raf = 0, running = false, lastNow = 0, startedAt = 0, slow = budget, slowFrames = 0, first = true, lastAccent = '';
+  let raf = 0, running = false, lastNow = 0, slow = 16, slowFrames = 0, first = true, lastAccent = '';
 
   function frame(now) {
-    raf = requestAnimationFrame(frame);
-    // lite: skip screen refreshes until a 30 fps frame is due (the margin keeps 60 Hz screens at every 2nd refresh)
-    if (lite && !first && now - lastNow < budget - 5) return;
     const dt = Math.min(0.1, (now - lastNow) / 1000);
-    slow = slow * 0.9 + Math.min(150, now - lastNow) * 0.1;
+    slow = slow * 0.95 + Math.min(100, now - lastNow) * 0.05;
     lastNow = now;
-    // slow device: lower the resolution a step at a time; at the floor and still slow for ~2 s, hand back to the photo.
-    // Not in the first 1.5 s after (re)starting: shader compiles and the page still loading would read as slow.
-    const atFloor = pixelRatio <= 1;
-    if (now - startedAt < 1500) slowFrames = 0;
-    else if (slow > tooSlow && ++slowFrames > (atFloor ? 45 : lite ? 12 : 20)) {
-      slowFrames = 0;
-      if (!atFloor) { pixelRatio = Math.max(1, pixelRatio - 0.25); slow = budget; fit(); }
-      else if (lite && onGiveUp) { cancelAnimationFrame(raf); running = false; onGiveUp(); return; }
-    } else if (slow <= tooSlow) slowFrames = 0;
+    // slow machine: lower the resolution a step at a time
+    if (slow > 26 && pixelRatio > 1 && ++slowFrames > 20) { pixelRatio = Math.max(1, pixelRatio - 0.25); slow = 16; slowFrames = 0; fit(); }
 
     if (!reduceMotion && now > nextChange) {
       program = (program + 1) % ORDER.length;
@@ -144,13 +124,14 @@ export function createCoilStage(canvas, { reduceMotion = false, frame: frameScal
     const hex = lighting.accent.getHexString();
     if (hex !== lastAccent) { lastAccent = hex; onAccent?.('#' + hex); }
     if (first) { first = false; onFirstFrame?.(); }
+    raf = requestAnimationFrame(frame);
   }
 
   return {
     setActive(on) {
       if (on === running) return;
       running = on;
-      if (on) { lastNow = startedAt = performance.now(); slow = budget; slowFrames = 0; raf = requestAnimationFrame(frame); }
+      if (on) { lastNow = performance.now(); raf = requestAnimationFrame(frame); }
       else cancelAnimationFrame(raf);
     },
     dispose() {

@@ -15,10 +15,10 @@
      small marks, never a button fill. */
   --button: var(--ink);
   --button-text: #fff;
-  --button-hover: #3a353c;
+  --button-hover: var(--black); /* deepens on hover, never lightens (user) */
   --button-on-dark: #fff;
   --button-on-dark-text: var(--ink);
-  --button-on-dark-hover: #e6e9ef;
+  --button-on-dark-hover: #fff;
   /* One page grid: nav, hero and sections all start and end on the same lines. */
   --pad: clamp(1.25rem, 5vw, 4.5rem);
   --gutter: max(var(--pad), calc((100% - 76rem) / 2));
