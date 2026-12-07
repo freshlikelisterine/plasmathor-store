@@ -1,0 +1,44 @@
+/* A product card, on the home rows and the category pages. */
+.card {
+  display: grid;
+  gap: 0.35rem;
+  text-decoration: none;
+}
+
+.img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  margin-bottom: 0.5rem;
+  border-radius: 12px;
+  background: #fff;
+  outline: 1px solid rgb(0 0 0 / 0.06);
+  outline-offset: -1px;
+  transition: transform 0.4s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.card:hover .img {
+  transform: scale(1.02);
+}
+
+.name {
+  font-size: 0.9375rem;
+  line-height: 1.35;
+  color: var(--ink);
+  transition: color 0.2s;
+}
+
+.card:hover .name {
+  color: var(--accent);
+}
+
+.price {
+  font-size: 0.9375rem;
+  color: var(--muted-light);
+}
+
+.soldOut {
+  color: var(--muted-light);
+}

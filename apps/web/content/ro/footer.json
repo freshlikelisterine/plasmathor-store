@@ -14,31 +14,31 @@
       "links": [
         {
           "label": "Bobine Rodin",
-          "href": "/ro/collections/rodin-coils"
+          "href": "/ro/collections/bobine-rodin-coil"
         },
         {
           "label": "Piramide plasmatice",
-          "href": "/ro/collections/plasma-pyramids"
+          "href": "/ro/collections/piramide-terapeutice"
         },
         {
           "label": "Pandantive",
-          "href": "/ro/collections/plasma-pendants"
+          "href": "/ro/collections/pandative-plasmatice"
         },
         {
           "label": "Brățări",
-          "href": "/ro/collections/plasma-bracelets"
+          "href": "/ro/collections/bratari-plasmatice"
         },
         {
           "label": "Generatoare",
-          "href": "/ro/collections/generators"
+          "href": "/ro/collections/generatoare"
         },
         {
-          "label": "Aromaterapie",
-          "href": "/ro/collections/aromatherapy"
+          "label": "Împământare",
+          "href": "/ro/collections/produse-impamantare"
         },
         {
-          "label": "Bijuterii semiprețioase",
-          "href": "/ro/collections/jewellery"
+          "label": "Toate produsele",
+          "href": "/ro/collections/all"
         }
       ]
     },

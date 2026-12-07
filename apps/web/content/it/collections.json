@@ -1,0 +1,24 @@
+{
+  "count": { "one": "{n} prodotto", "other": "{n} prodotti" },
+  "sort": { "label": "Ordina", "featured": "In evidenza", "priceAsc": "Prezzo crescente", "priceDesc": "Prezzo decrescente" },
+  "from": "da {price}",
+  "soldOut": "Esaurito",
+  "everything": "Tutti",
+  "more": "Altre categorie",
+  "collections": {
+    "all": { "title": "Tutti i prodotti", "text": "Tutta la gamma PlasmaThor: bobine Rodin, piramidi, gioielli, statuette, quadri, tessuti per il grounding e generatori." },
+    "plasma": { "title": "Prodotti al plasma", "text": "Bobine Rodin, piramidi, ciondoli, bracciali, fiale, statuette e quadri PlasmaThor." },
+    "rodin-coils": { "title": "Bobine Rodin", "text": "Le bobine PlasmaThor in rame avvolto secondo lo schema Rodin e i loro accessori: Plasma Core Vial, treppiede e valigia." },
+    "pyramids": { "title": "Piramidi al plasma", "text": "Dalle piccole piramidi Thor, con ametista, citrino o tormalina, alle grandi piramidi Home e PRO." },
+    "pendants": { "title": "Ciondoli", "text": "Due serie: i ciondoli Rodin, in molti colori, e i ciondoli con i simboli: Seme della Vita, Fiore della Vita e Albero della Vita." },
+    "bracelets": { "title": "Bracciali", "text": "Bracciali al plasma in molti colori, sulla misura del tuo polso." },
+    "vials": { "title": "Fiale", "text": "La fiala PlasmaThor si mette nel bicchiere o nella caraffa, oppure si aggancia al tappo di una bottiglia con un magnete." },
+    "statuettes": { "title": "Statuette", "text": "Statuette al plasma da 23 a 43 cm: arcangeli, la Vergine Maria, Gesù Cristo e divinità del mondo antico." },
+    "compresses": { "title": "Impacchi", "text": "La compressa al plasma PlasmaThor, singola o in coppia." },
+    "paintings": { "title": "Quadri", "text": "Quadri da 58 cm in shungite e plasma, con il Triskelion, il Seme della Vita o l'Albero della Vita." },
+    "grounding": { "title": "Grounding", "text": "Tessuti conduttivi e accessori per il grounding: lenzuolo, federa, tappetino yoga, calze e guanti con argento, e un tester." },
+    "generators": { "title": "Generatori", "text": "Generatori di acqua all'idrogeno e generatori di ozono." },
+    "hydrogen": { "title": "Generatori di idrogeno", "text": "Bicchieri e caraffe che producono acqua all'idrogeno, inalatori a idrogeno e i loro filtri." },
+    "ozone": { "title": "Generatori di ozono", "text": "Il generatore di ozono Imuno3." }
+  }
+}

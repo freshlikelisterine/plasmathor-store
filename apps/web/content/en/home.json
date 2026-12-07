@@ -63,29 +63,6 @@
       }
     ]
   },
-  "made": {
-    "title": "Copper, crystal and light",
-    "items": [
-      {
-        "title": "Copper",
-        "text": "Copper wire wound in the Rodin pattern, all the way around the torus.",
-        "image": "/photos/made/copper.webp",
-        "alt": "Close-up of copper wire crossing over cells of amethyst and lapis lazuli"
-      },
-      {
-        "title": "Crystals",
-        "text": "Every cell holds raw amethyst and lapis lazuli chips, set in resin.",
-        "image": "/photos/made/crystals.webp",
-        "alt": "Close-up of raw amethyst and lapis lazuli chips set in clear resin"
-      },
-      {
-        "title": "Light",
-        "text": "Built-in LEDs light the crystals from inside, in any colour you pick in the app.",
-        "image": "/photos/made/light.webp",
-        "alt": "The coil lit violet and blue from inside"
-      }
-    ]
-  },
   "feature": {
     "model": "3D model of the Rodin Coil T6, lit by its LEDs.",
     "title": "Rodin Coil T6, Akasha Core",
@@ -122,6 +99,36 @@
       "height": 1400
     }
   },
+  "handmade": {
+    "title": "Made by hand",
+    "text": "Every PlasmaThor piece is made by hand. This is how a T6 coil comes together, from the first crystal to the base.",
+    "items": [
+      {
+        "title": "The tiles",
+        "text": "Amethyst and lapis lazuli chips are set into small moulds, then covered in clear resin.",
+        "image": "/photos/handmade/tiles.webp",
+        "alt": "Hands placing amethyst chips with tweezers into a mould of diamond-shaped tiles"
+      },
+      {
+        "title": "The copper",
+        "text": "The bands of copper wire are fitted one by one between the tiles, in the spiral of the Rodin pattern.",
+        "image": "/photos/handmade/wire.webp",
+        "alt": "Close-up of fingers pressing a band of copper wire between the crystal tiles"
+      },
+      {
+        "title": "The base",
+        "text": "Finally, the coil is set into its base, whose LEDs light it from within.",
+        "image": "/photos/handmade/finished.webp",
+        "alt": "The finished Rodin Coil T6 set into its base on a wooden workbench"
+      }
+    ],
+    "image": {
+      "src": "/photos/handmade/workshop.webp",
+      "width": 2000,
+      "height": 1116,
+      "alt": "The workshop bench with finished pyramids, the Rodin Coil T6 and pendants"
+    }
+  },
   "rows": [
     {
       "title": "Rodin pendants",
@@ -135,6 +142,28 @@
       ]
     },
     {
+      "title": "Bracelets",
+      "viewAll": "View all",
+      "href": "/en/collections/plasma-bracelets",
+      "products": [
+        "bracelet-purple",
+        "bracelet-black",
+        "bracelet-cyclamen",
+        "bracelet-light-blue"
+      ]
+    },
+    {
+      "title": "Rodin coils",
+      "viewAll": "View all",
+      "href": "/en/collections/rodin-coils",
+      "products": [
+        "rodin-coil-t6-akasha-core",
+        "rodin-coil-t5-aurum",
+        "plasma-core-vial",
+        "rodin-case"
+      ]
+    },
+    {
       "title": "Plasma pyramids",
       "viewAll": "View all",
       "href": "/en/collections/plasma-pyramids",
@@ -143,6 +172,39 @@
         "pyramid-pro",
         "pyramid-a-new-earth",
         "pyramid-thor-amethyst"
+      ]
+    },
+    {
+      "title": "Hydrogen generators",
+      "viewAll": "View all",
+      "href": "/en/collections/hydrogen-generators",
+      "products": [
+        "hydrogen-inhaler-1500",
+        "hydrogen-inhaler-900",
+        "hydrogen-jug-h600",
+        "hydrogen-cup-h800"
+      ]
+    },
+    {
+      "title": "Statuettes",
+      "viewAll": "View all",
+      "href": "/en/collections/plasma-statuettes",
+      "products": [
+        "statuette-archangel-michael",
+        "statuette-zeus",
+        "statuette-anubis",
+        "statuette-ra"
+      ]
+    },
+    {
+      "title": "Grounding",
+      "viewAll": "View all",
+      "href": "/en/collections/grounding",
+      "products": [
+        "yoga-mat",
+        "bed-sheet",
+        "pillowcase",
+        "desk-pad"
       ]
     }
   ],

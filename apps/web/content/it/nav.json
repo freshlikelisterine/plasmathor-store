@@ -5,7 +5,10 @@
   "cart": "Carrello",
   "language": "Lingua",
   "main": "Navigazione principale",
-  "whatsapp": { "label": "Scrivici su WhatsApp", "href": "https://wa.me/40766320211" },
+  "whatsapp": {
+    "label": "Scrivici su WhatsApp",
+    "href": "https://wa.me/40766320211"
+  },
   "sub": "Sottocategorie",
   "items": [
     {
@@ -43,10 +46,6 @@
         {
           "label": "Quadri",
           "href": "/it/collections/quadri"
-        },
-        {
-          "label": "Tessuti",
-          "href": "/it/collections/tessuti"
         }
       ]
     },
@@ -67,28 +66,6 @@
           "href": "/it/collections/generatori-ozono"
         }
       ]
-    },
-    {
-      "label": "Aromaterapia",
-      "href": "/it/collections/aromaterapia",
-      "children": [
-        {
-          "label": "Fumigazione",
-          "href": "/it/collections/fumigazione"
-        },
-        {
-          "label": "Oli essenziali",
-          "href": "/it/collections/oli-essenziali"
-        },
-        {
-          "label": "Diffusori",
-          "href": "/it/collections/diffusori"
-        }
-      ]
-    },
-    {
-      "label": "Gioielli in pietre semipreziose",
-      "href": "/it/collections/gioielli"
     },
     {
       "label": "Chi siamo",

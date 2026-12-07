@@ -1,0 +1,24 @@
+{
+  "count": { "one": "{n} produs", "few": "{n} produse", "other": "{n} de produse" },
+  "sort": { "label": "Ordonează", "featured": "Recomandate", "priceAsc": "Preț crescător", "priceDesc": "Preț descrescător" },
+  "from": "de la {price}",
+  "soldOut": "Stoc epuizat",
+  "everything": "Toate",
+  "more": "Alte categorii",
+  "collections": {
+    "all": { "title": "Toate produsele", "text": "Toată gama PlasmaThor: bobine Rodin, piramide, bijuterii, statuete, tablouri, textile pentru împământare și generatoare." },
+    "plasma": { "title": "Produse plasmatice", "text": "Bobine Rodin, piramide, pandantive, brățări, fiole, statuete și tablouri PlasmaThor." },
+    "rodin-coils": { "title": "Bobine Rodin", "text": "Bobinele PlasmaThor din cupru înfășurat după modelul Rodin și accesoriile lor: Plasma Core Vial, trepied și valiză." },
+    "pyramids": { "title": "Piramide plasmatice", "text": "De la piramidele mici Thor, cu ametist, citrin sau turmalină, până la piramidele mari Home și PRO." },
+    "pendants": { "title": "Pandantive", "text": "Două serii: pandantivele Rodin, în multe culori, și pandantivele cu simboluri: Sămânța Vieții, Floarea Vieții și Copacul Vieții." },
+    "bracelets": { "title": "Brățări", "text": "Brățări cu plasmă în multe culori, pe mărimea încheieturii tale." },
+    "vials": { "title": "Fiole", "text": "Fiola PlasmaThor se pune în pahar sau în carafă, ori se prinde de capacul unei sticle cu un magnet." },
+    "statuettes": { "title": "Statuete", "text": "Statuete cu plasmă între 23 și 43 cm: arhangheli, Fecioara Maria, Isus Hristos și zei ai lumii antice." },
+    "compresses": { "title": "Comprese", "text": "Compresa plasmatică PlasmaThor, la bucată sau câte două." },
+    "paintings": { "title": "Tablouri", "text": "Tablouri de 58 cm cu shungit și plasmă, cu Triskelion, Sămânța Vieții sau Copacul Vieții." },
+    "grounding": { "title": "Împământare", "text": "Textile conductive și accesorii pentru împământare: cearșaf, față de pernă, saltea de yoga, șosete și mănuși cu argint, plus un tester." },
+    "generators": { "title": "Generatoare", "text": "Generatoare de apă cu hidrogen și generatoare de ozon." },
+    "hydrogen": { "title": "Generatoare cu hidrogen", "text": "Pahare și căni care fac apă cu hidrogen, inhalatoare cu hidrogen și filtrele lor." },
+    "ozone": { "title": "Generatoare de ozon", "text": "Generatorul de ozon Imuno3." }
+  }
+}

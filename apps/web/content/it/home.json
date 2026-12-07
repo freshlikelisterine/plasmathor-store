@@ -63,29 +63,6 @@
       }
     ]
   },
-  "made": {
-    "title": "Rame, cristalli e luce",
-    "items": [
-      {
-        "title": "Rame",
-        "text": "Filo di rame avvolto secondo lo schema Rodin, su tutta la superficie del toro.",
-        "image": "/photos/made/copper.webp",
-        "alt": "Primo piano del filo di rame che passa sopra celle di ametista e lapislazzuli"
-      },
-      {
-        "title": "Cristalli",
-        "text": "Ogni cella contiene frammenti grezzi di ametista e lapislazzuli, fissati nella resina.",
-        "image": "/photos/made/crystals.webp",
-        "alt": "Primo piano di frammenti grezzi di ametista e lapislazzuli nella resina trasparente"
-      },
-      {
-        "title": "Luce",
-        "text": "I LED integrati illuminano i cristalli dall'interno, del colore che scegli nell'app.",
-        "image": "/photos/made/light.webp",
-        "alt": "La bobina illuminata dall'interno di viola e blu"
-      }
-    ]
-  },
   "feature": {
     "model": "Modello 3D della Rodin Coil T6, illuminata dai suoi LED.",
     "title": "Bobina Rodin T6, Akasha Core",
@@ -122,11 +99,41 @@
       "height": 1400
     }
   },
+  "handmade": {
+    "title": "Fatta a mano",
+    "text": "Ogni pezzo PlasmaThor è fatto a mano. Ecco come nasce una bobina T6, dal primo cristallo alla base.",
+    "items": [
+      {
+        "title": "Le tessere",
+        "text": "I frammenti di ametista e lapislazzuli vengono posati in piccoli stampi e coperti di resina trasparente.",
+        "image": "/photos/handmade/tiles.webp",
+        "alt": "Mani che posano con la pinzetta frammenti di ametista in uno stampo di tessere a rombo"
+      },
+      {
+        "title": "Il rame",
+        "text": "Le fasce di filo di rame vengono inserite una alla volta tra le tessere, nella spirale dello schema Rodin.",
+        "image": "/photos/handmade/wire.webp",
+        "alt": "Primo piano delle dita che fissano una fascia di filo di rame tra le tessere di cristallo"
+      },
+      {
+        "title": "La base",
+        "text": "Alla fine la bobina viene fissata nella sua base, i cui LED la illuminano dall'interno.",
+        "image": "/photos/handmade/finished.webp",
+        "alt": "La Rodin Coil T6 finita, fissata nella sua base su un banco di lavoro in legno"
+      }
+    ],
+    "image": {
+      "src": "/photos/handmade/workshop.webp",
+      "width": 2000,
+      "height": 1116,
+      "alt": "Il banco del laboratorio con piramidi, la Rodin Coil T6 e ciondoli finiti"
+    }
+  },
   "rows": [
     {
       "title": "Ciondoli Rodin",
       "viewAll": "Vedi tutti",
-      "href": "/it/collections/plasma-pendants",
+      "href": "/it/collections/ciondoli",
       "products": [
         "pendant-magenta",
         "pendant-blue-magenta",
@@ -135,14 +142,69 @@
       ]
     },
     {
+      "title": "Bracciali",
+      "viewAll": "Vedi tutti",
+      "href": "/it/collections/bracciali",
+      "products": [
+        "bracelet-purple",
+        "bracelet-black",
+        "bracelet-cyclamen",
+        "bracelet-light-blue"
+      ]
+    },
+    {
+      "title": "Bobine Rodin",
+      "viewAll": "Vedi tutti",
+      "href": "/it/collections/bobine-rodin",
+      "products": [
+        "rodin-coil-t6-akasha-core",
+        "rodin-coil-t5-aurum",
+        "plasma-core-vial",
+        "rodin-case"
+      ]
+    },
+    {
       "title": "Piramidi al plasma",
       "viewAll": "Vedi tutti",
-      "href": "/it/collections/plasma-pyramids",
+      "href": "/it/collections/piramidi-al-plasma",
       "products": [
         "pyramid-home",
         "pyramid-pro",
         "pyramid-a-new-earth",
         "pyramid-thor-amethyst"
+      ]
+    },
+    {
+      "title": "Generatori di idrogeno",
+      "viewAll": "Vedi tutti",
+      "href": "/it/collections/generatori-idrogeno",
+      "products": [
+        "hydrogen-inhaler-1500",
+        "hydrogen-inhaler-900",
+        "hydrogen-jug-h600",
+        "hydrogen-cup-h800"
+      ]
+    },
+    {
+      "title": "Statuette",
+      "viewAll": "Vedi tutti",
+      "href": "/it/collections/statuette",
+      "products": [
+        "statuette-archangel-michael",
+        "statuette-zeus",
+        "statuette-anubis",
+        "statuette-ra"
+      ]
+    },
+    {
+      "title": "Grounding",
+      "viewAll": "Vedi tutti",
+      "href": "/it/collections/grounding",
+      "products": [
+        "yoga-mat",
+        "bed-sheet",
+        "pillowcase",
+        "desk-pad"
       ]
     }
   ],

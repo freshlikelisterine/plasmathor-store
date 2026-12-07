@@ -1,92 +1,965 @@
 {
-  "_note": "Prices in lei from plasmathor.ro/products.json on 2026-12-01. Placeholder until products come from the CMS.",
+  "_note": "Live products (active + published) from the store export and plasmathor.ro/products.json on 2026-12-07; names rewritten without claims; sold-out and draft products left out. Placeholder until the CMS.",
   "products": {
-    "pyramid-home": {
-      "price": 9000,
-      "image": "/photos/products/pyramid-home.webp",
-      "size": 600,
-      "source": "https://plasmathor.ro/products/piramida-plasmatica-plasmathor-home",
+    "rodin-coil-t6-akasha-core": {
+      "price": 13000,
+      "category": "rodin-coils",
+      "image": "/photos/products/rodin-coil-t6-akasha-core.webp",
+      "size": 1000,
+      "source": "https://plasmathor.ro/products/bobina-rodin-coil-t5-akasha-core-370-terapii-copy-1",
       "name": {
-        "en": "PlasmaThor Home pyramid",
-        "ro": "Piramida PlasmaThor Home",
-        "it": "Piramide PlasmaThor Home"
+        "ro": "Bobina Rodin Coil T6, Akasha Core",
+        "en": "Rodin Coil T6, Akasha Core",
+        "it": "Bobina Rodin Coil T6, Akasha Core"
+      }
+    },
+    "rodin-coil-t5-aurum": {
+      "price": 7500,
+      "category": "rodin-coils",
+      "image": "/photos/products/rodin-coil-t5-aurum.webp",
+      "size": 1000,
+      "source": "https://plasmathor.ro/products/bobina-rodin-coil",
+      "name": {
+        "ro": "Bobina Rodin Coil T5, Aurum 24K",
+        "en": "Rodin Coil T5, Aurum 24K",
+        "it": "Bobina Rodin Coil T5, Aurum 24K"
+      }
+    },
+    "plasma-core-vial": {
+      "price": 500,
+      "category": "rodin-coils",
+      "image": "/photos/products/plasma-core-vial.webp",
+      "size": 1000,
+      "source": "https://plasmathor.ro/products/plasma-core-vial",
+      "name": {
+        "ro": "Plasma Core Vial cu suport",
+        "en": "Plasma Core Vial with stand",
+        "it": "Plasma Core Vial con supporto"
+      }
+    },
+    "rodin-tripod": {
+      "price": 250,
+      "category": "rodin-coils",
+      "image": "/photos/products/rodin-tripod.webp",
+      "size": 720,
+      "source": "https://plasmathor.ro/products/trepied-foto-hama-star-5",
+      "name": {
+        "ro": "Trepied pentru bobina Rodin",
+        "en": "Tripod for the Rodin coil",
+        "it": "Treppiede per la bobina Rodin"
+      }
+    },
+    "rodin-case": {
+      "price": 380,
+      "category": "rodin-coils",
+      "image": "/photos/products/rodin-case.webp",
+      "size": 960,
+      "source": "https://plasmathor.ro/products/valiza-de-protectie-echipamente",
+      "name": {
+        "ro": "Valiză de protecție pentru bobina Rodin",
+        "en": "Protective case for the Rodin coil",
+        "it": "Valigia protettiva per la bobina Rodin"
       }
     },
     "pyramid-pro": {
       "price": 11000,
+      "category": "pyramids",
       "image": "/photos/products/pyramid-pro.webp",
       "size": 600,
       "source": "https://plasmathor.ro/products/piramida-plasmatica-plasmathor-pro",
       "name": {
-        "en": "PlasmaThor PRO pyramid",
         "ro": "Piramida PlasmaThor PRO",
+        "en": "PlasmaThor PRO pyramid",
         "it": "Piramide PlasmaThor PRO"
+      }
+    },
+    "pyramid-home": {
+      "price": 9000,
+      "category": "pyramids",
+      "image": "/photos/products/pyramid-home.webp",
+      "size": 600,
+      "source": "https://plasmathor.ro/products/piramida-plasmatica-plasmathor-home",
+      "name": {
+        "ro": "Piramida PlasmaThor Home",
+        "en": "PlasmaThor Home pyramid",
+        "it": "Piramide PlasmaThor Home"
+      }
+    },
+    "pyramid-home-silver": {
+      "price": 9000,
+      "category": "pyramids",
+      "image": "/photos/products/pyramid-home-silver.webp",
+      "size": 1000,
+      "source": "https://plasmathor.ro/products/piramida-plasmatica-plasmathor-home-gold",
+      "name": {
+        "ro": "Piramida PlasmaThor Home Silver",
+        "en": "PlasmaThor Home Silver pyramid",
+        "it": "Piramide PlasmaThor Home Silver"
       }
     },
     "pyramid-a-new-earth": {
       "price": 3900,
+      "category": "pyramids",
       "image": "/photos/products/pyramid-a-new-earth.webp",
       "size": 1000,
       "source": "https://plasmathor.ro/products/piramida-plasmathor-a-new-earth",
       "name": {
-        "en": "A New Earth 5D pyramid",
         "ro": "Piramida A New Earth 5D",
+        "en": "A New Earth 5D pyramid",
         "it": "Piramide A New Earth 5D"
       }
     },
     "pyramid-thor-amethyst": {
       "price": 400,
+      "category": "pyramids",
       "image": "/photos/products/pyramid-thor-amethyst.webp",
       "size": 1000,
       "source": "https://plasmathor.ro/products/piramida-plasmatica-orgonica-thor-ametist",
       "name": {
-        "en": "Thor pyramid, amethyst",
         "ro": "Piramida Thor cu ametist",
+        "en": "Thor pyramid, amethyst",
         "it": "Piramide Thor con ametista"
+      }
+    },
+    "pyramid-thor-black-tourmaline": {
+      "price": 400,
+      "category": "pyramids",
+      "image": "/photos/products/pyramid-thor-black-tourmaline.webp",
+      "size": 1000,
+      "source": "https://plasmathor.ro/products/piramida-plasmatica-orgonica-thor-turmalina-neagra",
+      "name": {
+        "ro": "Piramida Thor cu turmalină neagră",
+        "en": "Thor pyramid, black tourmaline",
+        "it": "Piramide Thor con tormalina nera"
+      }
+    },
+    "pyramid-thor-citrine": {
+      "price": 400,
+      "category": "pyramids",
+      "image": "/photos/products/pyramid-thor-citrine.webp",
+      "size": 1000,
+      "source": "https://plasmathor.ro/products/piramida-plasmatica-orgonica-thor-citrin",
+      "name": {
+        "ro": "Piramida Thor cu citrin",
+        "en": "Thor pyramid, citrine",
+        "it": "Piramide Thor con citrino"
+      }
+    },
+    "pyramid-thor-purple-agate": {
+      "price": 400,
+      "category": "pyramids",
+      "image": "/photos/products/pyramid-thor-purple-agate.webp",
+      "size": 1000,
+      "source": "https://plasmathor.ro/products/piramida-plasmatica-orgonica-thor-agate-mov",
+      "name": {
+        "ro": "Piramida Thor cu agat mov",
+        "en": "Thor pyramid, purple agate",
+        "it": "Piramide Thor con agata viola"
+      }
+    },
+    "pyramid-thor-tigers-eye": {
+      "price": 400,
+      "category": "pyramids",
+      "image": "/photos/products/pyramid-thor-tigers-eye.webp",
+      "size": 1000,
+      "source": "https://plasmathor.ro/products/piramida-plasmatica-orgonica-thor-ochi-de-tigru",
+      "name": {
+        "ro": "Piramida Thor cu ochi de tigru",
+        "en": "Thor pyramid, tiger's eye",
+        "it": "Piramide Thor con occhio di tigre"
+      }
+    },
+    "pyramid-thor-heart-of-atlantis": {
+      "price": 400,
+      "category": "pyramids",
+      "image": "/photos/products/pyramid-thor-heart-of-atlantis.webp",
+      "size": 1000,
+      "source": "https://plasmathor.ro/products/piramida-plasmatica-orgonica-thor-inima-atlantidei",
+      "name": {
+        "ro": "Piramida Thor Inima Atlantidei",
+        "en": "Thor pyramid, Heart of Atlantis",
+        "it": "Piramide Thor Cuore di Atlantide"
+      }
+    },
+    "pyramid-thor-matrix": {
+      "price": 380,
+      "category": "pyramids",
+      "image": "/photos/products/pyramid-thor-matrix.webp",
+      "size": 1000,
+      "source": "https://plasmathor.ro/products/piramida-plasma-thor-matrix",
+      "name": {
+        "ro": "Piramida Thor Matrix",
+        "en": "Thor Matrix pyramid",
+        "it": "Piramide Thor Matrix"
+      }
+    },
+    "pyramid-thor-pyr": {
+      "price": 400,
+      "category": "pyramids",
+      "image": "/photos/products/pyramid-thor-pyr.webp",
+      "size": 861,
+      "source": "https://plasmathor.ro/products/piramida-plasma-thor-pyr",
+      "name": {
+        "ro": "Piramida Thor PYR",
+        "en": "Thor PYR pyramid",
+        "it": "Piramide Thor PYR"
       }
     },
     "pendant-magenta": {
       "price": 250,
+      "category": "pendants",
       "image": "/photos/products/pendant-magenta.webp",
       "size": 1000,
       "source": "https://plasmathor.ro/products/pandantiv-plasmathor-rodin-coils-galben-copy",
       "name": {
-        "en": "Rodin pendant, Magenta",
         "ro": "Pandantiv Rodin, Magenta",
+        "en": "Rodin pendant, Magenta",
         "it": "Ciondolo Rodin, Magenta"
       }
     },
     "pendant-blue-magenta": {
       "price": 250,
+      "category": "pendants",
       "image": "/photos/products/pendant-blue-magenta.webp",
       "size": 1000,
       "source": "https://plasmathor.ro/products/pandantiv-plasmathor-rodin-coils-verde-crud-copy",
       "name": {
-        "en": "Rodin pendant, Blue Magenta",
         "ro": "Pandantiv Rodin, Blue Magenta",
+        "en": "Rodin pendant, Blue Magenta",
         "it": "Ciondolo Rodin, Blue Magenta"
       }
     },
     "pendant-blue-hawaii": {
       "price": 250,
+      "category": "pendants",
       "image": "/photos/products/pendant-blue-hawaii.webp",
       "size": 1000,
       "source": "https://plasmathor.ro/products/pandantiv-plasmathor-rodin-coils-velvet-eclipse-copy",
       "name": {
-        "en": "Rodin pendant, Blue Hawaii",
         "ro": "Pandantiv Rodin, Blue Hawaii",
+        "en": "Rodin pendant, Blue Hawaii",
         "it": "Ciondolo Rodin, Blue Hawaii"
       }
     },
     "pendant-yellow": {
       "price": 250,
+      "category": "pendants",
       "image": "/photos/products/pendant-yellow.webp",
       "size": 1000,
       "source": "https://plasmathor.ro/products/pandantiv-plasmathor-rodin-coils-blue-magenta-copy",
       "name": {
-        "en": "Rodin pendant, Yellow",
-        "ro": "Pandantiv Rodin, Galben",
-        "it": "Ciondolo Rodin, Giallo"
+        "ro": "Pandantiv Rodin, galben",
+        "en": "Rodin pendant, yellow",
+        "it": "Ciondolo Rodin, giallo"
+      }
+    },
+    "pendant-velvet-eclipse": {
+      "price": 250,
+      "category": "pendants",
+      "image": "/photos/products/pendant-velvet-eclipse.webp",
+      "size": 1000,
+      "source": "https://plasmathor.ro/products/pandantiv-plasmathor-rodin-coils-magenta-copy",
+      "name": {
+        "ro": "Pandantiv Rodin, Velvet Eclipse",
+        "en": "Rodin pendant, Velvet Eclipse",
+        "it": "Ciondolo Rodin, Velvet Eclipse"
+      }
+    },
+    "pendant-rose-gold": {
+      "price": 250,
+      "category": "pendants",
+      "image": "/photos/products/pendant-rose-gold.webp",
+      "size": 1000,
+      "source": "https://plasmathor.ro/products/pandantiv-plasmathor-rodin-coils-negru-copy",
+      "name": {
+        "ro": "Pandantiv Rodin, roz-auriu",
+        "en": "Rodin pendant, rose gold",
+        "it": "Ciondolo Rodin, oro rosa"
+      }
+    },
+    "pendant-cyan": {
+      "price": 250,
+      "category": "pendants",
+      "image": "/photos/products/pendant-cyan.webp",
+      "size": 1000,
+      "source": "https://plasmathor.ro/products/pandantiv-plasmathor-rodin-coils-verde-crud",
+      "name": {
+        "ro": "Pandantiv Rodin, cyan",
+        "en": "Rodin pendant, cyan",
+        "it": "Ciondolo Rodin, ciano"
+      }
+    },
+    "pendant-lime": {
+      "price": 250,
+      "category": "pendants",
+      "image": "/photos/products/pendant-lime.webp",
+      "size": 1000,
+      "source": "https://plasmathor.ro/products/pandantiv-plasmathor-rodin-coils-cyan-copy",
+      "name": {
+        "ro": "Pandantiv Rodin, verde crud",
+        "en": "Rodin pendant, lime green",
+        "it": "Ciondolo Rodin, verde lime"
+      }
+    },
+    "pendant-white": {
+      "price": 250,
+      "category": "pendants",
+      "image": "/photos/products/pendant-white.webp",
+      "size": 1000,
+      "source": "https://plasmathor.ro/products/pandantiv-plasmathor-rodin-coils-galben-copy-1",
+      "name": {
+        "ro": "Pandantiv Rodin, alb",
+        "en": "Rodin pendant, white",
+        "it": "Ciondolo Rodin, bianco"
+      }
+    },
+    "pendant-black": {
+      "price": 250,
+      "category": "pendants",
+      "image": "/photos/products/pendant-black.webp",
+      "size": 1000,
+      "source": "https://plasmathor.ro/products/pandantiv-plasmathor-rodin-coils-verde-crud-copy-1",
+      "name": {
+        "ro": "Pandantiv Rodin, negru",
+        "en": "Rodin pendant, black",
+        "it": "Ciondolo Rodin, nero"
+      }
+    },
+    "pendant-seed-of-life-silver": {
+      "price": 250,
+      "category": "pendants",
+      "image": "/photos/products/pendant-seed-of-life-silver.webp",
+      "size": 1000,
+      "source": "https://plasmathor.ro/products/pandantiv-plasmatic-plasmathor-5g-emf-samanta-vietii-copy-1",
+      "name": {
+        "ro": "Pandantiv Sămânța Vieții, argintiu",
+        "en": "Seed of Life pendant, silver",
+        "it": "Ciondolo Seme della Vita, argento"
+      }
+    },
+    "pendant-seed-of-life-rose-gold": {
+      "price": 250,
+      "category": "pendants",
+      "image": "/photos/products/pendant-seed-of-life-rose-gold.webp",
+      "size": 1000,
+      "source": "https://plasmathor.ro/products/pandantiv-plasmatic-plasmathor-5g-emf-samanta-vietii-copy",
+      "name": {
+        "ro": "Pandantiv Sămânța Vieții, aur roz",
+        "en": "Seed of Life pendant, rose gold",
+        "it": "Ciondolo Seme della Vita, oro rosa"
+      }
+    },
+    "pendant-seed-of-life-black": {
+      "price": 250,
+      "category": "pendants",
+      "image": "/photos/products/pendant-seed-of-life-black.webp",
+      "size": 1000,
+      "source": "https://plasmathor.ro/products/pandantiv-plasmatic-plasmathor-5g-emf-copacul-vietii-verde-copy",
+      "name": {
+        "ro": "Pandantiv Sămânța Vieții, negru",
+        "en": "Seed of Life pendant, black",
+        "it": "Ciondolo Seme della Vita, nero"
+      }
+    },
+    "pendant-flower-of-life": {
+      "price": 250,
+      "category": "pendants",
+      "image": "/photos/products/pendant-flower-of-life.webp",
+      "size": 1000,
+      "source": "https://plasmathor.ro/products/pandantiv-plasmatic-plasmathor-5g-emf-floarea-vietii-mov-copy-1",
+      "name": {
+        "ro": "Pandantiv Floarea Vieții, verde",
+        "en": "Flower of Life pendant, green",
+        "it": "Ciondolo Fiore della Vita, verde"
+      }
+    },
+    "pendant-tree-of-life": {
+      "price": 250,
+      "category": "pendants",
+      "image": "/photos/products/pendant-tree-of-life.webp",
+      "size": 1000,
+      "source": "https://plasmathor.ro/products/pandantiv-plasmatic-plasmathor-5g-emf-copacul-vietii-verde-1",
+      "name": {
+        "ro": "Pandantiv Copacul Vieții",
+        "en": "Tree of Life pendant",
+        "it": "Ciondolo Albero della Vita"
+      }
+    },
+    "bracelet-red": {
+      "price": 99,
+      "category": "bracelets",
+      "image": "/photos/products/bracelet-red.webp",
+      "size": 500,
+      "source": "https://plasmathor.ro/products/bratara-terapeutica-cu-plasma-rosu",
+      "name": {
+        "ro": "Brățară cu plasmă, roșu",
+        "en": "Plasma bracelet, red",
+        "it": "Bracciale al plasma, rosso"
+      }
+    },
+    "bracelet-anthracite": {
+      "price": 110,
+      "category": "bracelets",
+      "image": "/photos/products/bracelet-anthracite.webp",
+      "size": 500,
+      "source": "https://plasmathor.ro/products/bratara-terapeutica-cu-plasma-antracit",
+      "name": {
+        "ro": "Brățară cu plasmă, antracit",
+        "en": "Plasma bracelet, anthracite",
+        "it": "Bracciale al plasma, antracite"
+      }
+    },
+    "bracelet-navy": {
+      "price": 110,
+      "category": "bracelets",
+      "image": "/photos/products/bracelet-navy.webp",
+      "size": 500,
+      "source": "https://plasmathor.ro/products/bratara-terapeutica-cu-plasma-bleumarin",
+      "name": {
+        "ro": "Brățară cu plasmă, bleumarin",
+        "en": "Plasma bracelet, navy",
+        "it": "Bracciale al plasma, blu navy"
+      }
+    },
+    "bracelet-light-navy": {
+      "price": 110,
+      "category": "bracelets",
+      "image": "/photos/products/bracelet-light-navy.webp",
+      "size": 500,
+      "source": "https://plasmathor.ro/products/bratara-terapeutica-cu-plasma-bleumarin-deschis",
+      "name": {
+        "ro": "Brățară cu plasmă, bleumarin deschis",
+        "en": "Plasma bracelet, light navy",
+        "it": "Bracciale al plasma, blu navy chiaro"
+      }
+    },
+    "bracelet-cream": {
+      "price": 110,
+      "category": "bracelets",
+      "image": "/photos/products/bracelet-cream.webp",
+      "size": 500,
+      "source": "https://plasmathor.ro/products/bratara-terapeutica-cu-plasma-crem",
+      "name": {
+        "ro": "Brățară cu plasmă, crem",
+        "en": "Plasma bracelet, cream",
+        "it": "Bracciale al plasma, crema"
+      }
+    },
+    "bracelet-cream-white": {
+      "price": 110,
+      "category": "bracelets",
+      "image": "/photos/products/bracelet-cream-white.webp",
+      "size": 500,
+      "source": "https://plasmathor.ro/products/bratara-terapeutica-cu-plasma-crem-cu-alb",
+      "name": {
+        "ro": "Brățară cu plasmă, crem cu alb",
+        "en": "Plasma bracelet, cream and white",
+        "it": "Bracciale al plasma, crema e bianco"
+      }
+    },
+    "bracelet-yellow": {
+      "price": 110,
+      "category": "bracelets",
+      "image": "/photos/products/bracelet-yellow.webp",
+      "size": 500,
+      "source": "https://plasmathor.ro/products/bratara-terapeutica-cu-plasma-galben",
+      "name": {
+        "ro": "Brățară cu plasmă, galben",
+        "en": "Plasma bracelet, yellow",
+        "it": "Bracciale al plasma, giallo"
+      }
+    },
+    "bracelet-grey": {
+      "price": 110,
+      "category": "bracelets",
+      "image": "/photos/products/bracelet-grey.webp",
+      "size": 500,
+      "source": "https://plasmathor.ro/products/bratara-terapeutica-cu-plasma-gri",
+      "name": {
+        "ro": "Brățară cu plasmă, gri",
+        "en": "Plasma bracelet, grey",
+        "it": "Bracciale al plasma, grigio"
+      }
+    },
+    "bracelet-purple": {
+      "price": 110,
+      "category": "bracelets",
+      "image": "/photos/products/bracelet-purple.webp",
+      "size": 500,
+      "source": "https://plasmathor.ro/products/bratara-terapeutica-cu-plasma-mov",
+      "name": {
+        "ro": "Brățară cu plasmă, mov",
+        "en": "Plasma bracelet, purple",
+        "it": "Bracciale al plasma, viola"
+      }
+    },
+    "bracelet-atomic-green": {
+      "price": 110,
+      "category": "bracelets",
+      "image": "/photos/products/bracelet-atomic-green.webp",
+      "size": 500,
+      "source": "https://plasmathor.ro/products/bratara-terapeutica-cu-plasma-verde-atomic",
+      "name": {
+        "ro": "Brățară cu plasmă, verde atomic",
+        "en": "Plasma bracelet, atomic green",
+        "it": "Bracciale al plasma, verde atomico"
+      }
+    },
+    "bracelet-cyclamen": {
+      "price": 110,
+      "category": "bracelets",
+      "image": "/photos/products/bracelet-cyclamen.webp",
+      "size": 500,
+      "source": "https://plasmathor.ro/products/bratara-terapeutica-cu-plasma-ciclam",
+      "name": {
+        "ro": "Brățară cu plasmă, ciclam",
+        "en": "Plasma bracelet, cyclamen",
+        "it": "Bracciale al plasma, ciclamino"
+      }
+    },
+    "bracelet-light-blue": {
+      "price": 110,
+      "category": "bracelets",
+      "image": "/photos/products/bracelet-light-blue.webp",
+      "size": 500,
+      "source": "https://plasmathor.ro/products/bratara-terapeutica-cu-plasma-bleu",
+      "name": {
+        "ro": "Brățară cu plasmă, bleu",
+        "en": "Plasma bracelet, light blue",
+        "it": "Bracciale al plasma, azzurro"
+      }
+    },
+    "bracelet-white": {
+      "price": 110,
+      "category": "bracelets",
+      "image": "/photos/products/bracelet-white.webp",
+      "size": 500,
+      "source": "https://plasmathor.ro/products/bratara-terapeutica-cu-plasma-alb",
+      "name": {
+        "ro": "Brățară cu plasmă, alb",
+        "en": "Plasma bracelet, white",
+        "it": "Bracciale al plasma, bianco"
+      }
+    },
+    "bracelet-black": {
+      "price": 110,
+      "category": "bracelets",
+      "image": "/photos/products/bracelet-black.webp",
+      "size": 500,
+      "source": "https://plasmathor.ro/products/bratara-terapeutica-cu-plasma-neagra",
+      "name": {
+        "ro": "Brățară cu plasmă, negru",
+        "en": "Plasma bracelet, black",
+        "it": "Bracciale al plasma, nero"
+      }
+    },
+    "bracelet-orange": {
+      "price": 110,
+      "category": "bracelets",
+      "image": "/photos/products/bracelet-orange.webp",
+      "size": 500,
+      "source": "https://plasmathor.ro/products/bratara-terapeutica-cu-plasma-portocaliu",
+      "name": {
+        "ro": "Brățară cu plasmă, portocaliu",
+        "en": "Plasma bracelet, orange",
+        "it": "Bracciale al plasma, arancione"
+      }
+    },
+    "bracelet-pink": {
+      "price": 110,
+      "category": "bracelets",
+      "image": "/photos/products/bracelet-pink.webp",
+      "size": 500,
+      "source": "https://plasmathor.ro/products/bratara-terapeutica-cu-plasma-roz",
+      "name": {
+        "ro": "Brățară cu plasmă, roz",
+        "en": "Plasma bracelet, pink",
+        "it": "Bracciale al plasma, rosa"
+      }
+    },
+    "plasma-vial": {
+      "price": 200,
+      "category": "vials",
+      "image": "/photos/products/plasma-vial.webp",
+      "size": 1000,
+      "source": "https://plasmathor.ro/products/fiola-plasmatica-plasmathor",
+      "name": {
+        "ro": "Fiolă plasmatică PlasmaThor",
+        "en": "PlasmaThor plasma vial",
+        "it": "Fiala al plasma PlasmaThor"
+      }
+    },
+    "statuette-archangel-michael": {
+      "price": 490,
+      "category": "statuettes",
+      "image": "/photos/products/statuette-archangel-michael.webp",
+      "size": 1000,
+      "source": "https://plasmathor.ro/products/statueta-armonizator-cu-plasma-arhanghelul-mihail-43-cm",
+      "name": {
+        "ro": "Statuetă cu plasmă Arhanghelul Mihail, 43 cm",
+        "en": "Archangel Michael plasma statuette, 43 cm",
+        "it": "Statuetta al plasma Arcangelo Michele, 43 cm"
+      }
+    },
+    "statuette-zeus": {
+      "price": 500,
+      "category": "statuettes",
+      "image": "/photos/products/statuette-zeus.webp",
+      "size": 1000,
+      "source": "https://plasmathor.ro/products/statueta-armonizator-cu-plasma-zeus-40-cm-plasmathor",
+      "name": {
+        "ro": "Statuetă cu plasmă Zeus, 40 cm",
+        "en": "Zeus plasma statuette, 40 cm",
+        "it": "Statuetta al plasma Zeus, 40 cm"
+      }
+    },
+    "statuette-anubis": {
+      "price": 529,
+      "category": "statuettes",
+      "image": "/photos/products/statuette-anubis.webp",
+      "size": 1000,
+      "source": "https://plasmathor.ro/products/statueta-armonizator-cu-plasma-zeul-anubis-30-cm",
+      "name": {
+        "ro": "Statuetă cu plasmă Anubis, 30 cm",
+        "en": "Anubis plasma statuette, 30 cm",
+        "it": "Statuetta al plasma Anubi, 30 cm"
+      }
+    },
+    "statuette-ra": {
+      "price": 440,
+      "category": "statuettes",
+      "image": "/photos/products/statuette-ra.webp",
+      "size": 1000,
+      "source": "https://plasmathor.ro/products/statueta-armonizator-cu-plasma-zeul-ra-27-cm",
+      "name": {
+        "ro": "Statuetă cu plasmă Ra, 27 cm",
+        "en": "Ra plasma statuette, 27 cm",
+        "it": "Statuetta al plasma Ra, 27 cm"
+      }
+    },
+    "statuette-virgin-mary": {
+      "price": 390,
+      "category": "statuettes",
+      "image": "/photos/products/statuette-virgin-mary.webp",
+      "size": 1000,
+      "source": "https://plasmathor.ro/products/statueta-armonizator-cu-plasma-fecioara-maria-25-cm",
+      "name": {
+        "ro": "Statuetă cu plasmă Fecioara Maria, 25 cm",
+        "en": "Virgin Mary plasma statuette, 25 cm",
+        "it": "Statuetta al plasma Vergine Maria, 25 cm"
+      }
+    },
+    "statuette-archangel-uriel": {
+      "price": 340,
+      "category": "statuettes",
+      "image": "/photos/products/statuette-archangel-uriel.webp",
+      "size": 1000,
+      "source": "https://plasmathor.ro/products/statueta-armonizator-cu-plasma-arhanghelul-uriel-25-cm",
+      "name": {
+        "ro": "Statuetă cu plasmă Arhanghelul Uriel, 25 cm",
+        "en": "Archangel Uriel plasma statuette, 25 cm",
+        "it": "Statuetta al plasma Arcangelo Uriele, 25 cm"
+      }
+    },
+    "statuette-archangel-metatron": {
+      "price": 490,
+      "category": "statuettes",
+      "image": "/photos/products/statuette-archangel-metatron.webp",
+      "size": 1000,
+      "source": "https://plasmathor.ro/products/statueta-armonizator-cu-plasma-arhanghelul-metatron-25cm",
+      "name": {
+        "ro": "Statuetă cu plasmă Arhanghelul Metatron, 25 cm",
+        "en": "Archangel Metatron plasma statuette, 25 cm",
+        "it": "Statuetta al plasma Arcangelo Metatron, 25 cm"
+      }
+    },
+    "statuette-jesus-christ": {
+      "price": 490,
+      "category": "statuettes",
+      "image": "/photos/products/statuette-jesus-christ.webp",
+      "size": 1000,
+      "source": "https://plasmathor.ro/products/statueta-armonizator-cu-plasma-isus-hristos-24-cm",
+      "name": {
+        "ro": "Statuetă cu plasmă Isus Hristos, 24 cm",
+        "en": "Jesus Christ plasma statuette, 24 cm",
+        "it": "Statuetta al plasma Gesù Cristo, 24 cm"
+      }
+    },
+    "statuette-themis": {
+      "price": 390,
+      "category": "statuettes",
+      "image": "/photos/products/statuette-themis.webp",
+      "size": 1000,
+      "source": "https://plasmathor.ro/products/statueta-armonizator-cu-plasma-zeița-dreptații-themis-23-cm",
+      "name": {
+        "ro": "Statuetă cu plasmă Themis, 23 cm",
+        "en": "Themis plasma statuette, 23 cm",
+        "it": "Statuetta al plasma Themis, 23 cm"
+      }
+    },
+    "painting-seed-of-life-gold": {
+      "price": 800,
+      "category": "paintings",
+      "image": "/photos/products/painting-seed-of-life-gold.webp",
+      "size": 600,
+      "source": "https://plasmathor.ro/products/tablou-cu-shungit-și-plasma-plasmathor-gold-samanța-vieții-58-cm",
+      "name": {
+        "ro": "Tablou cu shungit și plasmă, Gold, Sămânța Vieții, 58 cm",
+        "en": "Shungite and plasma painting, Gold, Seed of Life, 58 cm",
+        "it": "Quadro con shungite e plasma, Gold, Seme della Vita, 58 cm"
+      }
+    },
+    "painting-triskelion-gold": {
+      "price": 800,
+      "category": "paintings",
+      "image": "/photos/products/painting-triskelion-gold.webp",
+      "size": 604,
+      "source": "https://plasmathor.ro/products/tablou-cu-shungit-și-plasma-plasmathor-gold-triskelion-58-cm",
+      "name": {
+        "ro": "Tablou cu shungit și plasmă, Gold, Triskelion, 58 cm",
+        "en": "Shungite and plasma painting, Gold, Triskelion, 58 cm",
+        "it": "Quadro con shungite e plasma, Gold, Triskelion, 58 cm"
+      }
+    },
+    "painting-seed-of-life-brown-copper": {
+      "price": 800,
+      "category": "paintings",
+      "image": "/photos/products/painting-seed-of-life-brown-copper.webp",
+      "size": 1000,
+      "source": "https://plasmathor.ro/products/tablou-cu-shungit-și-plasma-plasmathor-samanța-vieții-58-cm-mov",
+      "name": {
+        "ro": "Tablou cu shungit și plasmă, Sămânța Vieții, maro și cupru, 58 cm",
+        "en": "Shungite and plasma painting, Seed of Life, brown and copper, 58 cm",
+        "it": "Quadro con shungite e plasma, Seme della Vita, marrone e rame, 58 cm"
+      }
+    },
+    "painting-tree-of-life-green": {
+      "price": 800,
+      "category": "paintings",
+      "image": "/photos/products/painting-tree-of-life-green.webp",
+      "size": 1000,
+      "source": "https://plasmathor.ro/products/tablou-cu-shungit-și-plasma-plasmathor-triskelion-58-cm-multicolor-copy",
+      "name": {
+        "ro": "Tablou cu shungit și plasmă, Copacul Vieții, verde, 58 cm",
+        "en": "Shungite and plasma painting, Tree of Life, green, 58 cm",
+        "it": "Quadro con shungite e plasma, Albero della Vita, verde, 58 cm"
+      }
+    },
+    "painting-triskelion-purple-blue": {
+      "price": 800,
+      "category": "paintings",
+      "image": "/photos/products/painting-triskelion-purple-blue.webp",
+      "size": 1000,
+      "source": "https://plasmathor.ro/products/tablou-cu-shungit-și-plasma-plasmathor-triskelion-58-cm-mov-cu-verde-copy",
+      "name": {
+        "ro": "Tablou cu shungit și plasmă, Triskelion, mov cu albastru, 58 cm",
+        "en": "Shungite and plasma painting, Triskelion, purple and blue, 58 cm",
+        "it": "Quadro con shungite e plasma, Triskelion, viola e blu, 58 cm"
+      }
+    },
+    "painting-triskelion-purple-green": {
+      "price": 800,
+      "category": "paintings",
+      "image": "/photos/products/painting-triskelion-purple-green.webp",
+      "size": 609,
+      "source": "https://plasmathor.ro/products/tablou-cu-shungit-și-plasma-plasmathor-triskelion-58-cm-verde",
+      "name": {
+        "ro": "Tablou cu shungit și plasmă, Triskelion, mov cu verde, 58 cm",
+        "en": "Shungite and plasma painting, Triskelion, purple and green, 58 cm",
+        "it": "Quadro con shungite e plasma, Triskelion, viola e verde, 58 cm"
+      }
+    },
+    "plasma-compress": {
+      "price": 150,
+      "from": true,
+      "category": "compresses",
+      "image": "/photos/products/plasma-compress.webp",
+      "size": 1000,
+      "source": "https://plasmathor.ro/products/compresa-plasmatica-plasmathor",
+      "name": {
+        "ro": "Compresă plasmatică PlasmaThor",
+        "en": "PlasmaThor plasma compress",
+        "it": "Compressa al plasma PlasmaThor"
+      }
+    },
+    "yoga-mat": {
+      "price": 499,
+      "category": "grounding",
+      "image": "/photos/products/yoga-mat.webp",
+      "size": 410,
+      "source": "https://plasmathor.ro/products/saltea-pentru-yoga-plasmathor-conductive",
+      "name": {
+        "ro": "Saltea de yoga conductivă PlasmaThor",
+        "en": "PlasmaThor conductive yoga mat",
+        "it": "Tappetino yoga conduttivo PlasmaThor"
+      }
+    },
+    "bed-sheet": {
+      "price": 499,
+      "category": "grounding",
+      "image": "/photos/products/bed-sheet.webp",
+      "size": 1000,
+      "source": "https://plasmathor.ro/products/cearceaf-de-pat-plasmathor-conductive",
+      "name": {
+        "ro": "Cearșaf conductiv PlasmaThor, 200 × 200 cm",
+        "en": "PlasmaThor conductive bed sheet, 200 × 200 cm",
+        "it": "Lenzuolo conduttivo PlasmaThor, 200 × 200 cm"
+      }
+    },
+    "pillowcase": {
+      "price": 320,
+      "category": "grounding",
+      "image": "/photos/products/pillowcase.webp",
+      "size": 600,
+      "source": "https://plasmathor.ro/products/fata-de-perna-plasmathor-conductive",
+      "name": {
+        "ro": "Față de pernă conductivă PlasmaThor",
+        "en": "PlasmaThor conductive pillowcase",
+        "it": "Federa conduttiva PlasmaThor"
+      }
+    },
+    "desk-pad": {
+      "price": 299,
+      "category": "grounding",
+      "image": "/photos/products/desk-pad.webp",
+      "size": 1000,
+      "source": "https://plasmathor.ro/products/pad-pentru-tastatura-si-mouse-cu-impamantare",
+      "name": {
+        "ro": "Pad cu împământare pentru tastatură și mouse",
+        "en": "Grounding pad for keyboard and mouse",
+        "it": "Tappetino con messa a terra per tastiera e mouse"
+      }
+    },
+    "socks-silver-in": {
+      "price": 140,
+      "category": "grounding",
+      "image": "/photos/products/socks-silver-in.webp",
+      "size": 1000,
+      "source": "https://plasmathor.ro/products/sosete-cu-argint-pentru-impamnatare-antimicrobiene-plasmathor-silver-in-1",
+      "name": {
+        "ro": "Șosete cu argint PlasmaThor Silver IN",
+        "en": "PlasmaThor Silver IN socks with silver",
+        "it": "Calze con argento PlasmaThor Silver IN"
+      }
+    },
+    "socks-silver": {
+      "price": 110,
+      "category": "grounding",
+      "image": "/photos/products/socks-silver.webp",
+      "size": 800,
+      "source": "https://plasmathor.ro/products/sosetele-plasmathor-silver",
+      "name": {
+        "ro": "Șosete PlasmaThor Silver",
+        "en": "PlasmaThor Silver socks",
+        "it": "Calze PlasmaThor Silver"
+      }
+    },
+    "gloves-silver-in": {
+      "price": 110,
+      "category": "grounding",
+      "image": "/photos/products/gloves-silver-in.webp",
+      "size": 730,
+      "source": "https://plasmathor.ro/products/manusi-din-argint-pentru-impamantare-electrostatice-plasmathor-silver-in-1",
+      "name": {
+        "ro": "Mănuși cu argint PlasmaThor Silver IN",
+        "en": "PlasmaThor Silver IN gloves with silver",
+        "it": "Guanti con argento PlasmaThor Silver IN"
+      }
+    },
+    "cap": {
+      "price": 148,
+      "category": "grounding",
+      "image": "/photos/products/cap.webp",
+      "size": 640,
+      "source": "https://plasmathor.ro/products/sapca-plasmathor-5g",
+      "name": {
+        "ro": "Șapcă PlasmaThor",
+        "en": "PlasmaThor cap",
+        "it": "Cappellino PlasmaThor"
+      }
+    },
+    "grounding-tester": {
+      "price": 130,
+      "category": "grounding",
+      "image": "/photos/products/grounding-tester.webp",
+      "size": 1000,
+      "source": "https://plasmathor.ro/products/tester-conductiv-plasma-thor-pentru-impamantare",
+      "name": {
+        "ro": "Tester de conductivitate pentru împământare",
+        "en": "Grounding conductivity tester",
+        "it": "Tester di conduttività per il grounding"
+      }
+    },
+    "hydrogen-inhaler-1500": {
+      "price": 14000,
+      "category": "hydrogen",
+      "image": "/photos/products/hydrogen-inhaler-1500.webp",
+      "size": 610,
+      "source": "https://plasmathor.ro/products/inhalator-multifuncțional-hidrogen-molecular-oxigen-pur-h2-pure-inhaler-1500-ml",
+      "name": {
+        "ro": "Inhalator cu hidrogen H2 Pure, 1500 ml",
+        "en": "H2 Pure hydrogen inhaler, 1500 ml",
+        "it": "Inalatore a idrogeno H2 Pure, 1500 ml"
+      }
+    },
+    "hydrogen-inhaler-900": {
+      "price": 9000,
+      "category": "hydrogen",
+      "image": "/photos/products/hydrogen-inhaler-900.webp",
+      "size": 609,
+      "source": "https://plasmathor.ro/products/inhalator-multifuncțional-hidrogen-molecular-oxigen-pur-h2-pure-inhaler-900-ml",
+      "name": {
+        "ro": "Inhalator cu hidrogen H2 Pure, 900 ml",
+        "en": "H2 Pure hydrogen inhaler, 900 ml",
+        "it": "Inalatore a idrogeno H2 Pure, 900 ml"
+      }
+    },
+    "hydrogen-jug-h600": {
+      "price": 950,
+      "category": "hydrogen",
+      "image": "/photos/products/hydrogen-jug-h600.webp",
+      "size": 1000,
+      "source": "https://plasmathor.ro/products/cana-hidrogenare-ionizare-si-plasmatizare-apa-molecular-h600-orp-600-mv",
+      "name": {
+        "ro": "Cană pentru apă cu hidrogen Molecular H600",
+        "en": "Molecular H600 hydrogen water jug",
+        "it": "Caraffa per acqua all'idrogeno Molecular H600"
+      }
+    },
+    "hydrogen-cup-h800": {
+      "price": 480,
+      "category": "hydrogen",
+      "image": "/photos/products/hydrogen-cup-h800.webp",
+      "size": 800,
+      "source": "https://plasmathor.ro/products/pahar-inhalator-hidrogenare-si-ionizare-apa-life-cup-h800-orp-800-mv-3000-ppb-copy",
+      "name": {
+        "ro": "Pahar pentru apă cu hidrogen Life Cup H800",
+        "en": "Life Cup H800 hydrogen water cup",
+        "it": "Bicchiere per acqua all'idrogeno Life Cup H800"
+      }
+    },
+    "filter-h600": {
+      "price": 90,
+      "category": "hydrogen",
+      "image": "/photos/products/filter-h600.webp",
+      "size": 1000,
+      "source": "https://plasmathor.ro/products/filtru-mineral-h600",
+      "name": {
+        "ro": "Filtru mineral pentru H600",
+        "en": "Mineral filter for the H600",
+        "it": "Filtro minerale per H600"
+      }
+    },
+    "ozone-imuno3": {
+      "price": 450,
+      "category": "ozone",
+      "image": "/photos/products/ozone-imuno3.webp",
+      "size": 600,
+      "source": "https://plasmathor.ro/products/purificator-sterilizator-multifuncțional-imuno3",
+      "name": {
+        "ro": "Generator de ozon Imuno3",
+        "en": "Imuno3 ozone generator",
+        "it": "Generatore di ozono Imuno3"
       }
     }
   }

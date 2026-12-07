@@ -63,29 +63,6 @@
       }
     ]
   },
-  "made": {
-    "title": "Cupru, cristale și lumină",
-    "items": [
-      {
-        "title": "Cupru",
-        "text": "Sârmă de cupru înfășurată după modelul Rodin, pe toată suprafața torului.",
-        "image": "/photos/made/copper.webp",
-        "alt": "Prim-plan cu sârma de cupru care trece peste celule de ametist și lapis lazuli"
-      },
-      {
-        "title": "Cristale",
-        "text": "Fiecare celulă conține fragmente brute de ametist și lapis lazuli, prinse în rășină.",
-        "image": "/photos/made/crystals.webp",
-        "alt": "Prim-plan cu fragmente brute de ametist și lapis lazuli în rășină transparentă"
-      },
-      {
-        "title": "Lumină",
-        "text": "LED-urile integrate luminează cristalele din interior, în orice culoare alegi din aplicație.",
-        "image": "/photos/made/light.webp",
-        "alt": "Bobina luminată din interior în violet și albastru"
-      }
-    ]
-  },
   "feature": {
     "model": "Model 3D al bobinei Rodin Coil T6, luminată de LED-uri.",
     "title": "Bobina Rodin T6, Akasha Core",
@@ -122,11 +99,41 @@
       "height": 1400
     }
   },
+  "handmade": {
+    "title": "Lucrată de mână",
+    "text": "Fiecare piesă PlasmaThor se face manual. Așa se naște o bobină T6, de la primul cristal până la bază.",
+    "items": [
+      {
+        "title": "Plăcuțele",
+        "text": "Fragmentele de ametist și lapis lazuli se așază în forme mici, apoi se acoperă cu rășină transparentă.",
+        "image": "/photos/handmade/tiles.webp",
+        "alt": "Mâini care așază cu penseta fragmente de ametist într-o formă cu plăcuțe în formă de romb"
+      },
+      {
+        "title": "Cuprul",
+        "text": "Benzile de sârmă de cupru se potrivesc una câte una între plăcuțe, în spirala modelului Rodin.",
+        "image": "/photos/handmade/wire.webp",
+        "alt": "Prim-plan cu degetele care fixează o bandă de sârmă de cupru între plăcuțele cu cristale"
+      },
+      {
+        "title": "Baza",
+        "text": "La final, bobina se fixează în baza ei, cu LED-urile care o luminează din interior.",
+        "image": "/photos/handmade/finished.webp",
+        "alt": "Bobina Rodin T6 terminată, așezată în baza ei pe o masă de lucru din lemn"
+      }
+    ],
+    "image": {
+      "src": "/photos/handmade/workshop.webp",
+      "width": 2000,
+      "height": 1116,
+      "alt": "Masa de lucru din atelier cu piramide, bobina Rodin T6 și pandantive terminate"
+    }
+  },
   "rows": [
     {
       "title": "Pandantive Rodin",
       "viewAll": "Vezi toate",
-      "href": "/ro/collections/plasma-pendants",
+      "href": "/ro/collections/pandative-plasmatice",
       "products": [
         "pendant-magenta",
         "pendant-blue-magenta",
@@ -135,14 +142,69 @@
       ]
     },
     {
+      "title": "Brățări",
+      "viewAll": "Vezi toate",
+      "href": "/ro/collections/bratari-plasmatice",
+      "products": [
+        "bracelet-purple",
+        "bracelet-black",
+        "bracelet-cyclamen",
+        "bracelet-light-blue"
+      ]
+    },
+    {
+      "title": "Bobine Rodin",
+      "viewAll": "Vezi toate",
+      "href": "/ro/collections/bobine-rodin-coil",
+      "products": [
+        "rodin-coil-t6-akasha-core",
+        "rodin-coil-t5-aurum",
+        "plasma-core-vial",
+        "rodin-case"
+      ]
+    },
+    {
       "title": "Piramide plasmatice",
       "viewAll": "Vezi toate",
-      "href": "/ro/collections/plasma-pyramids",
+      "href": "/ro/collections/piramide-terapeutice",
       "products": [
         "pyramid-home",
         "pyramid-pro",
         "pyramid-a-new-earth",
         "pyramid-thor-amethyst"
+      ]
+    },
+    {
+      "title": "Generatoare cu hidrogen",
+      "viewAll": "Vezi toate",
+      "href": "/ro/collections/generatoare-cu-hidrogen",
+      "products": [
+        "hydrogen-inhaler-1500",
+        "hydrogen-inhaler-900",
+        "hydrogen-jug-h600",
+        "hydrogen-cup-h800"
+      ]
+    },
+    {
+      "title": "Statuete",
+      "viewAll": "Vezi toate",
+      "href": "/ro/collections/statuete-armonizatoare",
+      "products": [
+        "statuette-archangel-michael",
+        "statuette-zeus",
+        "statuette-anubis",
+        "statuette-ra"
+      ]
+    },
+    {
+      "title": "Împământare",
+      "viewAll": "Vezi toate",
+      "href": "/ro/collections/produse-impamantare",
+      "products": [
+        "yoga-mat",
+        "bed-sheet",
+        "pillowcase",
+        "desk-pad"
       ]
     }
   ],

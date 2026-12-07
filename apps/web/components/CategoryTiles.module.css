@@ -1,0 +1,115 @@
+/* Every category in one row: swipeable on phones (the cut-off tile says it goes on), all nine across on desktop.
+   Optional title above, on the page grid. */
+.band {
+  padding: 3rem 0;
+  background: var(--tint);
+  color: var(--ink);
+}
+
+/* Wavy top and bottom edges on the tint (user): the band is masked by a hand-drawn-looking wave (uneven peaks, repeats every
+   --wave-w), the bottom one shifted so the two edges never line up. Not on the white variant, where it would not show. */
+.band:not(.white) {
+  --wave-h: 28px;
+  --wave-w: 760px;
+  /* Overlap the sections above and below by the wave's height, so their own background (and glow) shows in the
+     cut-outs instead of the bare page. */
+  position: relative;
+  z-index: 1;
+  margin-block: calc(var(--wave-h) * -1);
+  padding-block: calc(3rem + var(--wave-h));
+  mask:
+    url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 28' preserveAspectRatio='none'><path d='M0 22C76 22 94 5 170 5C264 5 286 24 380 24C474 24 496 2 590 2C694 2 716 20 820 20C906 20 924 6 1010 6C1096 6 1114 23 1200 23C1258 23 1272 9 1330 9C1380 9 1390 22 1440 22V28H0Z'/></svg>") 0 0 / var(--wave-w) var(--wave-h) repeat-x,
+    linear-gradient(#000 0 0) 0 calc(var(--wave-h) - 1px) / 100% calc(100% - 2 * var(--wave-h) + 2px) no-repeat,
+    url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 28' preserveAspectRatio='none'><path transform='matrix(1 0 0 -1 0 28)' d='M0 22C76 22 94 5 170 5C264 5 286 24 380 24C474 24 496 2 590 2C694 2 716 20 820 20C906 20 924 6 1010 6C1096 6 1114 23 1200 23C1258 23 1272 9 1330 9C1380 9 1390 22 1440 22V28H0Z'/></svg>") calc(var(--wave-w) * -0.4) 100% / var(--wave-w) var(--wave-h) repeat-x;
+}
+
+@media (min-width: 900px) {
+  .band:not(.white) {
+    --wave-w: 1440px;
+  }
+}
+
+.range {
+  display: grid;
+  grid-auto-flow: column;
+  /* About 2.5 tiles on a phone: the cut-off tile tells people the row goes on. */
+  grid-auto-columns: min(10.5rem, (100vw - var(--pad) - 1.5rem) / 2.5);
+  gap: 0.75rem;
+  justify-content: safe center;
+  margin: 0;
+  padding: 0 var(--gutter) 0.5rem;
+  list-style: none;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: var(--gutter);
+  scrollbar-width: none;
+  text-align: left;
+}
+
+.range::-webkit-scrollbar {
+  display: none;
+}
+
+.range li {
+  scroll-snap-align: start;
+}
+
+.tile {
+  display: grid;
+  gap: 0.55rem;
+  text-align: center;
+  text-decoration: none;
+}
+
+.tileImg {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 10px;
+  background: #fff;
+  outline: 1px solid rgb(0 0 0 / 0.06);
+  outline-offset: -1px;
+  transition: transform 0.4s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.tile:hover .tileImg {
+  transform: scale(1.03);
+}
+
+.tileLabel {
+  font-size: 0.9rem;
+  font-weight: 500;
+  line-height: 1.3;
+  color: var(--ink);
+  transition: color 0.2s;
+}
+
+.tile:hover .tileLabel {
+  color: var(--accent);
+}
+
+/* Desktop: all nine fit on the page grid, no sideways scroll. */
+@media (min-width: 1200px) {
+  .range {
+    grid-auto-flow: row;
+    grid-template-columns: repeat(9, 1fr);
+    overflow: visible;
+  }
+}
+
+
+.white {
+  background: var(--white);
+}
+
+.title {
+  padding: 0 var(--gutter);
+  margin-bottom: 1.75rem;
+  font-size: clamp(1.6rem, 2.6vw, 2.25rem);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}

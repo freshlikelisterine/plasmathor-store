@@ -16,7 +16,6 @@ export type HomeContent = {
     rangeLabel: string;
     categories: { label: string; href: string; image: string }[];
   };
-  // Light band before the dark T6 band: three close-ups of what the coil is made of.
   // Delivery, returns, payment and help, from the current store's own pages (2026-12-03).
   service: {
     title: string;
@@ -42,7 +41,13 @@ export type HomeContent = {
     writeHref: string;
     image: { src: string; alt: string; width: number; height: number };
   };
-  made: { title: string; items: { title: string; text: string; image: string; alt: string }[] };
+  // How the T6 is made, right after the dark band: three workshop photos (placeholders until the real workshop is photographed).
+  handmade: {
+    title: string;
+    text: string;
+    image: { src: string; alt: string; width: number; height: number };
+    items: { title: string; text: string; image: string; alt: string }[];
+  };
   // The hero product on a dark band. Price is in lei, formatted per language.
   feature: {
     title: string;
@@ -68,16 +73,120 @@ export async function getHome(locale: Locale): Promise<HomeContent> {
   return (await home[locale]()).default;
 }
 
-// Products: one shared file with prices and photos, names per language. The CMS replaces it later.
-export type Product = { handle: string; name: string; price: number; image: string; size: number };
-type CatalogEntry = { price: number; image: string; size: number; name: Record<Locale, string> };
+// Products: one shared file with prices, photos and a category, names per language. The CMS replaces it later.
+// `from`: the price is the lowest of several options. `soldOut`: none of its options can be ordered.
+export type Product = {
+  handle: string;
+  name: string;
+  price: number;
+  image: string;
+  size: number;
+  from?: boolean;
+  soldOut?: boolean;
+};
+type CatalogEntry = {
+  price: number;
+  image: string;
+  size: number;
+  category: string;
+  from?: boolean;
+  soldOut?: boolean;
+  name: Record<Locale, string>;
+};
+
+async function catalog(): Promise<[string, CatalogEntry][]> {
+  const { products } = (await import("@/content/catalog.json")).default as { products: Record<string, CatalogEntry> };
+  return Object.entries(products);
+}
+
+function toProduct(locale: Locale, handle: string, p: CatalogEntry): Product {
+  return {
+    handle,
+    name: p.name[locale],
+    price: p.price,
+    image: p.image,
+    size: p.size,
+    ...(p.from ? { from: true } : {}),
+    ...(p.soldOut ? { soldOut: true } : {}),
+  };
+}
 
 export async function getProducts(locale: Locale, handles: string[]): Promise<Product[]> {
-  const { products } = (await import("@/content/catalog.json")).default as { products: Record<string, CatalogEntry> };
+  const products = Object.fromEntries(await catalog());
   return handles.flatMap((handle) => {
     const p = products[handle];
-    return p ? [{ handle, name: p.name[locale], price: p.price, image: p.image, size: p.size }] : [];
+    return p ? [toProduct(locale, handle, p)] : [];
   });
+}
+
+// Categories: one shared list (menu order, address per language, children), names and texts per language.
+type CollectionDef = { id: string; slug: Record<Locale, string>; all?: boolean; children?: string[] };
+export type CollectionsText = {
+  count: Partial<Record<Intl.LDMLPluralRule, string>> & { other: string }; // "{n} produse"
+  sort: { label: string; featured: string; priceAsc: string; priceDesc: string };
+  from: string; // "de la {price}"
+  soldOut: string;
+  everything: string; // first chip in a family: the parent category itself
+  more: string; // title of the row of other categories
+  collections: Record<string, { title: string; text: string }>;
+};
+
+const collectionsText: Record<Locale, () => Promise<{ default: CollectionsText }>> = {
+  ro: () => import("@/content/ro/collections.json"),
+  en: () => import("@/content/en/collections.json"),
+  it: () => import("@/content/it/collections.json"),
+};
+
+// Shop labels shared with other pages (the home rows use "from" and "sold out").
+export async function getShopText(locale: Locale): Promise<CollectionsText> {
+  return (await collectionsText[locale]()).default;
+}
+
+async function collectionDefs(): Promise<CollectionDef[]> {
+  return ((await import("@/content/collections.json")).default as { collections: CollectionDef[] }).collections;
+}
+
+export async function getCollectionSlugs(locale: Locale): Promise<string[]> {
+  return (await collectionDefs()).map((c) => c.slug[locale]);
+}
+
+export type CollectionPage = {
+  id: string;
+  title: string;
+  text: string;
+  products: Product[];
+  // The category with its parent and siblings, for the chips under the title; empty when it has none.
+  family: { label: string; href: string; current: boolean }[];
+  t: CollectionsText;
+};
+
+export async function getCollection(locale: Locale, slug: string): Promise<CollectionPage | null> {
+  const defs = await collectionDefs();
+  const def = defs.find((c) => c.slug[locale] === slug);
+  if (!def) return null;
+  const t = await getShopText(locale);
+  const href = (c: CollectionDef) => `/${locale}/collections/${c.slug[locale]}`;
+  const byId = (id: string) => defs.find((c) => c.id === id)!;
+
+  // Products in menu order of their category, then in catalogue order.
+  const ids = def.all ? defs.map((c) => c.id) : [def.id, ...(def.children ?? [])];
+  const entries = await catalog();
+  const products = ids.flatMap((id) =>
+    entries.filter(([, p]) => p.category === id).map(([handle, p]) => toProduct(locale, handle, p))
+  );
+
+  const parent = def.children ? def : defs.find((c) => c.children?.includes(def.id));
+  const family = parent
+    ? [
+        { label: t.everything, href: href(parent), current: parent === def },
+        ...parent.children!.map((id) => {
+          const c = byId(id);
+          return { label: t.collections[id].title, href: href(c), current: c === def };
+        }),
+      ]
+    : [];
+
+  return { id: def.id, ...t.collections[def.id], products, family, t };
 }
 
 export type NavItem = { label: string; href: string; children?: NavItem[] };

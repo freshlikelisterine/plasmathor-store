@@ -1,0 +1,24 @@
+{
+  "count": { "one": "{n} product", "other": "{n} products" },
+  "sort": { "label": "Sort", "featured": "Featured", "priceAsc": "Price, low to high", "priceDesc": "Price, high to low" },
+  "from": "from {price}",
+  "soldOut": "Sold out",
+  "everything": "All",
+  "more": "More categories",
+  "collections": {
+    "all": { "title": "All products", "text": "The whole PlasmaThor range: Rodin coils, pyramids, jewellery, statuettes, paintings, grounding textiles and generators." },
+    "plasma": { "title": "Plasma products", "text": "PlasmaThor Rodin coils, pyramids, pendants, bracelets, vials, statuettes and paintings." },
+    "rodin-coils": { "title": "Rodin coils", "text": "PlasmaThor coils of copper wound in the Rodin pattern, and their accessories: the Plasma Core Vial, a tripod and a case." },
+    "pyramids": { "title": "Plasma pyramids", "text": "From the small Thor pyramids, with amethyst, citrine or tourmaline, to the large Home and PRO pyramids." },
+    "pendants": { "title": "Pendants", "text": "Two series: the Rodin pendants, in many colours, and the symbol pendants: Seed of Life, Flower of Life and Tree of Life." },
+    "bracelets": { "title": "Bracelets", "text": "Plasma bracelets in many colours, made to the size of your wrist." },
+    "vials": { "title": "Vials", "text": "The PlasmaThor vial goes in a glass or a carafe, or hangs from a bottle cap with a magnet." },
+    "statuettes": { "title": "Statuettes", "text": "Plasma statuettes from 23 to 43 cm: archangels, the Virgin Mary, Jesus Christ and gods of the ancient world." },
+    "compresses": { "title": "Compresses", "text": "The PlasmaThor plasma compress, single or in pairs." },
+    "paintings": { "title": "Paintings", "text": "58 cm paintings in shungite and plasma, with the Triskelion, the Seed of Life or the Tree of Life." },
+    "grounding": { "title": "Grounding", "text": "Conductive textiles and grounding accessories: a bed sheet, a pillowcase, a yoga mat, socks and gloves with silver, and a tester." },
+    "generators": { "title": "Generators", "text": "Hydrogen water generators and ozone generators." },
+    "hydrogen": { "title": "Hydrogen generators", "text": "Cups and jugs that make hydrogen water, hydrogen inhalers and their filters." },
+    "ozone": { "title": "Ozone generators", "text": "The Imuno3 ozone generator." }
+  }
+}

@@ -3,11 +3,14 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { isLocale } from "@/lib/i18n";
-import { getHome, getProducts } from "@/lib/content";
+import { getHome, getProducts, getShopText } from "@/lib/content";
 import { formatLei } from "@/lib/format";
 import { SwipeRow } from "@/components/SwipeRow";
 import { Coil3D } from "@/components/Coil3D";
-import { Arrow, Card, Chat, Globe, Return } from "@/components/Icons";
+import { Arrow, Chat } from "@/components/Icons";
+import { ProductCard } from "@/components/ProductCard";
+import { ServiceStrip } from "@/components/ServiceStrip";
+import { CategoryTiles } from "@/components/CategoryTiles";
 import { ScrollGlow } from "@/components/ScrollGlow";
 import { AppLight } from "@/components/AppLight";
 import s from "./home.module.css";
@@ -24,13 +27,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function Home({ params }: Props) {
   const { locale } = await params;
   if (!isLocale(locale)) notFound();
-  const { hero, made, feature, app, rows, showroom, service } = await getHome(locale);
-  const serviceIcon: Record<string, typeof Globe> = { globe: Globe, return: Return, card: Card, chat: Chat };
+  const { hero, feature, handmade, app, rows, showroom, service } = await getHome(locale);
+  const shop = await getShopText(locale);
   const productRows = await Promise.all(
-    rows.map(async (row) => ({ ...row, items: await getProducts(locale, row.products) }))
+    rows.map(async (row) => ({
+      ...row,
+      items: await getProducts(locale, row.products),
+    })),
   );
-  // The first row (the bestselling pendants) comes before the dark band, the rest after it.
-  const [firstRow, ...laterRows] = productRows;
+  // The first two rows (the bestselling pendants, then bracelets) come before the dark band, the rest after the app.
+  const earlyRows = productRows.slice(0, 2);
+  const laterRows = productRows.slice(2);
   type Row = (typeof productRows)[number];
   const productRow = (row: Row, i: number, tint: boolean) => (
     <section key={row.href} className={tint ? s.rowTint : s.row} data-glow aria-labelledby={`row-${i}`}>
@@ -46,18 +53,13 @@ export default async function Home({ params }: Props) {
       <SwipeRow className={s.cards}>
         {row.items.map((p) => (
           <li key={p.handle}>
-            <Link href={`/${locale}/products/${p.handle}`} className={s.card}>
-              <Image
-                src={p.image}
-                alt={p.name}
-                width={p.size}
-                height={p.size}
-                sizes="(max-width: 1199px) 16rem, 18rem"
-                className={s.cardImg}
-              />
-              <span className={s.cardName}>{p.name}</span>
-              <span className={s.cardPrice}>{formatLei(p.price, locale)}</span>
-            </Link>
+            <ProductCard
+              product={p}
+              locale={locale}
+              from={shop.from}
+              soldOut={shop.soldOut}
+              sizes="(max-width: 1199px) 16rem, 18rem"
+            />
           </li>
         ))}
       </SwipeRow>
@@ -88,37 +90,10 @@ export default async function Home({ params }: Props) {
       </section>
 
       {/* The whole range: one swipeable row of categories (phones peek the next tile and nudge once). */}
-      <section className={s.rangeBand} data-glow aria-label={hero.rangeLabel}>
-        <SwipeRow className={s.range}>
-          {hero.categories.map((cat) => (
-            <li key={cat.href}>
-              <Link href={cat.href} className={s.tile}>
-                <Image src={cat.image} alt="" width={600} height={600} sizes="11rem" className={s.tileImg} />
-                <span className={s.tileLabel}>{cat.label}</span>
-              </Link>
-            </li>
-          ))}
-        </SwipeRow>
-      </section>
+      <CategoryTiles tiles={hero.categories} label={hero.rangeLabel} />
 
-      {/* Bands go white, tint, white, tint, then dark: the page stays light for a while before the T6 band. */}
-      {firstRow && productRow(firstRow, 0, false)}
-
-      {/* What the coil is made of: three close-ups, a word and one fact each. */}
-      <section className={s.made} data-glow aria-labelledby="made-title">
-        <h2 id="made-title" className={s.rowTitle}>
-          {made.title}
-        </h2>
-        <ul className={s.madeList}>
-          {made.items.map((m) => (
-            <li key={m.title} className={s.madeItem}>
-              <Image src={m.image} alt={m.alt} width={1200} height={900} sizes="(max-width: 899px) 100vw, 25rem" className={s.madeImg} />
-              <h3 className={s.madeTitle}>{m.title}</h3>
-              <p className={s.madeText}>{m.text}</p>
-            </li>
-          ))}
-        </ul>
-      </section>
+      {/* Bands go tint (tiles), white (pendants), tint (bracelets), then dark: the page stays light for a while before the T6 band. */}
+      {earlyRows.map((row, i) => productRow(row, i, i % 2 === 1))}
 
       {/* The hero product on a dark band, so its LEDs glow: the 3D coil (store photo until it loads) on one side, facts, price and one button on the other. */}
       <section className={s.feature} aria-labelledby="feature-title">
@@ -148,7 +123,46 @@ export default async function Home({ params }: Props) {
         </div>
       </section>
 
-      {/* After the dark band: the app (white), the other product rows (tint first, alternating), the showroom (white),
+      {/* How the coil is made, on the tint right after the dark band: tiles, copper, base. Phones swipe, desktop three across. */}
+      <section className={s.hand} data-glow aria-labelledby="hand-title">
+        {/* Desktop: words on the left, the workshop photo beside them; phones: stacked. */}
+        <div className={s.handTop}>
+          <div className={s.handHead}>
+            <h2 id="hand-title" className={`${s.rowTitle} ${s.handTitle}`}>
+              {handmade.title}
+            </h2>
+            <p className={s.handText}>{handmade.text}</p>
+          </div>
+          <div className={s.handWide}>
+            <Image
+              src={handmade.image.src}
+              alt={handmade.image.alt}
+              width={handmade.image.width}
+              height={handmade.image.height}
+              sizes="(max-width: 899px) 100vw, 40rem"
+              className={s.handWideImg}
+            />
+          </div>
+        </div>
+        <SwipeRow className={s.handList}>
+          {handmade.items.map((m) => (
+            <li key={m.title}>
+              <Image
+                src={m.image}
+                alt={m.alt}
+                width={1200}
+                height={1490}
+                sizes="(max-width: 899px) 80vw, 30vw"
+                className={s.handImg}
+              />
+              <h3 className={s.handItemTitle}>{m.title}</h3>
+              <p className={s.handItemText}>{m.text}</p>
+            </li>
+          ))}
+        </SwipeRow>
+      </section>
+
+      {/* After the dark band and the handmade tint: the app (white), the other product rows (tint first, alternating), the showroom (white),
           then the tint service strip. */}
       {/* The app: what you do with the T6, on white; picking a light colour turns the glow behind it. */}
       <section className={s.app} data-glow aria-labelledby="app-title">
@@ -183,7 +197,7 @@ export default async function Home({ params }: Props) {
         />
       </section>
 
-      {laterRows.map((row, i) => productRow(row, i + 1, i % 2 === 0))}
+      {laterRows.map((row, i) => productRow(row, i + 2, i % 2 === 0))}
 
       {/* Showroom: seeing the lit coil in person is what sells a 9,000-lei object. Photo = placeholder until the
           room is photographed. */}
@@ -216,29 +230,7 @@ export default async function Home({ params }: Props) {
       </section>
 
       {/* Delivery, returns, payment and help: the practical questions, answered before the footer. */}
-      <section className={s.service} data-glow aria-labelledby="service-title">
-        <h2 id="service-title" className={s.rowTitle}>
-          {service.title}
-        </h2>
-        <ul className={s.serviceList}>
-          {service.items.map((item) => {
-            const Icon = serviceIcon[item.icon] ?? Globe;
-            return (
-              <li key={item.title} className={s.serviceItem}>
-                <Icon className={s.serviceIcon} />
-                <h3 className={s.serviceTitle}>{item.title}</h3>
-                <p className={s.serviceText}>{item.text}</p>
-                {item.link && (
-                  <a href={item.link.href} className={s.viewAll} target="_blank" rel="noopener noreferrer">
-                    {item.link.label}
-                    <Arrow />
-                  </a>
-                )}
-              </li>
-            );
-          })}
-        </ul>
-      </section>
+      <ServiceStrip service={service} />
       <ScrollGlow />
     </main>
   );

@@ -14,31 +14,31 @@
       "links": [
         {
           "label": "Bobine Rodin",
-          "href": "/it/collections/rodin-coils"
+          "href": "/it/collections/bobine-rodin"
         },
         {
           "label": "Piramidi al plasma",
-          "href": "/it/collections/plasma-pyramids"
+          "href": "/it/collections/piramidi-al-plasma"
         },
         {
           "label": "Pendenti",
-          "href": "/it/collections/plasma-pendants"
+          "href": "/it/collections/ciondoli"
         },
         {
           "label": "Bracciali",
-          "href": "/it/collections/plasma-bracelets"
+          "href": "/it/collections/bracciali"
         },
         {
           "label": "Generatori",
-          "href": "/it/collections/generators"
+          "href": "/it/collections/generatori"
         },
         {
-          "label": "Aromaterapia",
-          "href": "/it/collections/aromatherapy"
+          "label": "Grounding",
+          "href": "/it/collections/grounding"
         },
         {
-          "label": "Gioielli in pietre dure",
-          "href": "/it/collections/jewellery"
+          "label": "Tutti i prodotti",
+          "href": "/it/collections/all"
         }
       ]
     },

@@ -5,7 +5,10 @@
   "cart": "Coș",
   "language": "Limba",
   "main": "Navigare principală",
-  "whatsapp": { "label": "Scrie-ne pe WhatsApp", "href": "https://wa.me/40766320211" },
+  "whatsapp": {
+    "label": "Scrie-ne pe WhatsApp",
+    "href": "https://wa.me/40766320211"
+  },
   "sub": "Subcategorii",
   "items": [
     {
@@ -43,10 +46,6 @@
         {
           "label": "Tablouri",
           "href": "/ro/collections/tablouri-plasmatice"
-        },
-        {
-          "label": "Textile",
-          "href": "/ro/collections/textile"
         }
       ]
     },
@@ -67,28 +66,6 @@
           "href": "/ro/collections/generatoare-ozon"
         }
       ]
-    },
-    {
-      "label": "Aromaterapie",
-      "href": "/ro/collections/aromaterapie",
-      "children": [
-        {
-          "label": "Fumigație",
-          "href": "/ro/collections/fumigatie"
-        },
-        {
-          "label": "Uleiuri esențiale",
-          "href": "/ro/collections/uleiuri-esentiale"
-        },
-        {
-          "label": "Difuzoare",
-          "href": "/ro/collections/difuzoare-aromaterapie"
-        }
-      ]
-    },
-    {
-      "label": "Bijuterii semiprețioase",
-      "href": "/ro/collections/bijuterii-semipretioase"
     },
     {
       "label": "Despre noi",

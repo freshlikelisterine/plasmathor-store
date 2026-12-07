@@ -1,0 +1,116 @@
+/* Before you order: four white cards on the tint. Phones and tablets: icon square on the left, text beside it
+   (one column, then two). From 1100px: four across, icon on top. */
+.band {
+  padding: 4.5rem var(--gutter);
+  background: var(--tint);
+  color: var(--ink);
+}
+
+.list {
+  display: grid;
+  gap: 0.75rem;
+  margin: 2rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.item {
+  display: grid;
+  grid-template-columns: 2.75rem 1fr;
+  align-content: start;
+  justify-items: start;
+  column-gap: 1rem;
+  row-gap: 0.3rem;
+  padding: 1.25rem;
+  border-radius: 16px;
+  background: var(--white);
+  box-shadow: 0 1px 2px rgb(28 26 29 / 0.04), 0 6px 20px rgb(28 26 29 / 0.05);
+}
+
+.item > :not(.icon) {
+  grid-column: 2;
+}
+
+/* Icon square and title share the first line, centred on each other; text and link sit under the title. */
+.icon {
+  grid-row: 1;
+  align-self: center;
+  box-sizing: border-box;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0.7rem;
+  border-radius: 12px;
+  background: rgb(91 52 176 / 0.08);
+  color: var(--accent);
+}
+
+.itemTitle {
+  align-self: center;
+  margin-bottom: 0.2rem;
+  font-size: 1.0625rem;
+  font-weight: 450;
+}
+
+.title {
+  font-size: clamp(1.6rem, 2.6vw, 2.25rem);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.text {
+  max-width: 34ch;
+  font-size: 0.9375rem;
+  color: var(--muted-light);
+}
+
+/* The one action in the section: a soft violet pill, big enough to tap. */
+.link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: 0.65rem;
+  padding: 0.6rem 1.05rem 0.6rem 1.15rem;
+  border-radius: 999px;
+  background: rgb(91 52 176 / 0.08);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--accent);
+  text-decoration: none;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.link:hover {
+  background: rgb(91 52 176 / 0.14);
+  color: var(--accent);
+}
+
+@media (min-width: 640px) {
+  .list {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+}
+
+@media (min-width: 1100px) {
+  .list {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .item {
+    grid-template-columns: 1fr;
+    padding: 1.5rem;
+  }
+
+  .item > :not(.icon) {
+    grid-column: 1;
+  }
+
+  .icon {
+    margin-bottom: 0.75rem;
+  }
+
+  .item > * {
+    grid-row: auto;
+  }
+}

@@ -5,7 +5,10 @@
   "cart": "Cart",
   "language": "Language",
   "main": "Main navigation",
-  "whatsapp": { "label": "Message us on WhatsApp", "href": "https://wa.me/40766320211" },
+  "whatsapp": {
+    "label": "Message us on WhatsApp",
+    "href": "https://wa.me/40766320211"
+  },
   "sub": "Subcategories",
   "items": [
     {
@@ -43,10 +46,6 @@
         {
           "label": "Paintings",
           "href": "/en/collections/plasma-paintings"
-        },
-        {
-          "label": "Textiles",
-          "href": "/en/collections/textiles"
         }
       ]
     },
@@ -67,28 +66,6 @@
           "href": "/en/collections/ozone-generators"
         }
       ]
-    },
-    {
-      "label": "Aromatherapy",
-      "href": "/en/collections/aromatherapy",
-      "children": [
-        {
-          "label": "Smudging",
-          "href": "/en/collections/smudging"
-        },
-        {
-          "label": "Essential oils",
-          "href": "/en/collections/essential-oils"
-        },
-        {
-          "label": "Diffusers",
-          "href": "/en/collections/diffusers"
-        }
-      ]
-    },
-    {
-      "label": "Semi-precious jewellery",
-      "href": "/en/collections/jewellery"
     },
     {
       "label": "About us",

@@ -133,7 +133,7 @@
 }
 
 /* The fold button: lines up on the right edge for every section that has subcategories (a soft square, no ring);
-   open = the nav pill's colours behind a chevron that turns over. */
+   open = a light square with a dark chevron that turns over (no gradient, user). */
 .expand {
   display: grid;
   place-items: center;
@@ -156,8 +156,8 @@
 }
 
 .expand[aria-expanded="true"] {
-  background: linear-gradient(135deg, rgb(192 38 122 / 0.55), rgb(106 60 194 / 0.55) 50%, rgb(18 128 142 / 0.55));
-  color: #fff;
+  background-color: var(--bone);
+  color: var(--ink);
 }
 
 .expandIcon {

@@ -1,0 +1,27 @@
+{
+  "_note": "Categories in menu order. slug = address per language (Romanian keeps the current store's addresses). A category with children shows the products of all of them.",
+  "collections": [
+    { "id": "all", "slug": { "ro": "all", "en": "all", "it": "all" }, "all": true },
+    {
+      "id": "plasma",
+      "slug": { "ro": "produse-plasmatice", "en": "plasma-products", "it": "prodotti-al-plasma" },
+      "children": ["rodin-coils", "pyramids", "pendants", "bracelets", "vials", "statuettes", "compresses", "paintings"]
+    },
+    { "id": "rodin-coils", "slug": { "ro": "bobine-rodin-coil", "en": "rodin-coils", "it": "bobine-rodin" } },
+    { "id": "pyramids", "slug": { "ro": "piramide-terapeutice", "en": "plasma-pyramids", "it": "piramidi-al-plasma" } },
+    { "id": "pendants", "slug": { "ro": "pandative-plasmatice", "en": "plasma-pendants", "it": "ciondoli" } },
+    { "id": "bracelets", "slug": { "ro": "bratari-plasmatice", "en": "plasma-bracelets", "it": "bracciali" } },
+    { "id": "vials", "slug": { "ro": "fiole-plasmatice", "en": "plasma-vials", "it": "fiale" } },
+    { "id": "statuettes", "slug": { "ro": "statuete-armonizatoare", "en": "plasma-statuettes", "it": "statuette" } },
+    { "id": "compresses", "slug": { "ro": "comprese-plasmatice", "en": "plasma-compresses", "it": "impacchi" } },
+    { "id": "paintings", "slug": { "ro": "tablouri-plasmatice", "en": "plasma-paintings", "it": "quadri" } },
+    { "id": "grounding", "slug": { "ro": "produse-impamantare", "en": "grounding", "it": "grounding" } },
+    {
+      "id": "generators",
+      "slug": { "ro": "generatoare", "en": "generators", "it": "generatori" },
+      "children": ["hydrogen", "ozone"]
+    },
+    { "id": "hydrogen", "slug": { "ro": "generatoare-cu-hidrogen", "en": "hydrogen-generators", "it": "generatori-idrogeno" } },
+    { "id": "ozone", "slug": { "ro": "generatoare-ozon", "en": "ozone-generators", "it": "generatori-ozono" } }
+  ]
+}
