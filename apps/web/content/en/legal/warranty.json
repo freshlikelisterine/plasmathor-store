@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "title": "Warranty | PlasmaThor",
+    "description": "The 2-year legal guarantee of conformity: what it covers, how to claim it and how quickly we fix things."
+  },
+  "title": "Warranty",
+  "intro": "Every product you buy from us has the 2-year legal guarantee of conformity from delivery. It is free and needs no activation.",
+  "updatedLabel": "Updated on",
+  "updated": "2026-12-07",
+  "tocLabel": "On this page",
+  "sections": [
+    {
+      "id": "covers",
+      "title": "What it covers",
+      "blocks": [
+        "We are liable if the product does not match its description on the site, does not work as it should, or has a fault that already existed at delivery and shows up within the 2 years.",
+        "If the fault shows up in the first year after delivery, it is presumed to have existed at delivery: you do not have to prove it. After the first year, you need to show that the fault existed at delivery.",
+        "The guarantee does not cover normal wear, or damage caused after delivery by knocks, falls, moisture or use against the instructions."
+      ]
+    },
+    {
+      "id": "how",
+      "title": "How to claim",
+      "blocks": [
+        "Write to [contact@plasmathor.ro](mailto:contact@plasmathor.ro) or call [+40 766 320 211](tel:+40766320211). Tell us the order number and what happened; a photo or a short video helps us sort it out faster.",
+        "There is no deadline of a few hours or days to report a fault: you can write to us at any time within the 2 years, and the sooner you tell us, the easier it is to fix."
+      ]
+    },
+    {
+      "id": "remedy",
+      "title": "How we put it right",
+      "blocks": [
+        {
+          "list": [
+            "You choose between repair and replacement. We do it free of charge, shipping included, within a period agreed with you of at most 15 calendar days from when you told us.",
+            "If the fault shows up within 30 days of delivery, you can ask for the product to be replaced.",
+            "If repair or replacement is impossible, not done in time, the fault comes back, or it is so serious that fixing it makes no sense, you can ask for a price reduction or end the contract and get your money back. For a minor fault you can ask for a price reduction, but not end the contract."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "returns",
+      "title": "Warranty and returns are two different things",
+      "blocks": [
+        "Withdrawal within 14 days is for when you change your mind, even if the product is perfect. The warranty is for products with a problem and lasts 2 years. See [Returns](/en/returns)."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "title": "Garanzia | PlasmaThor",
+    "description": "La garanzia legale di conformità di 2 anni: cosa copre, come richiederla e in quanto tempo risolviamo."
+  },
+  "title": "Garanzia",
+  "intro": "Ogni prodotto acquistato da noi ha la garanzia legale di conformità di 2 anni dalla consegna. È gratuita e non va attivata.",
+  "updatedLabel": "Aggiornato il",
+  "updated": "2026-12-07",
+  "tocLabel": "In questa pagina",
+  "sections": [
+    {
+      "id": "copre",
+      "title": "Cosa copre",
+      "blocks": [
+        "Rispondiamo se il prodotto non corrisponde alla descrizione sul sito, non funziona come dovrebbe o ha un difetto che esisteva già alla consegna e si manifesta entro i 2 anni.",
+        "Se il difetto si manifesta nel primo anno dalla consegna, si presume che esistesse già alla consegna: non devi dimostrarlo tu. Dopo il primo anno, devi mostrare che il difetto esisteva alla consegna.",
+        "La garanzia non copre la normale usura, né i danni causati dopo la consegna da urti, cadute, umidità o un uso contrario alle istruzioni."
+      ]
+    },
+    {
+      "id": "come",
+      "title": "Come richiederla",
+      "blocks": [
+        "Scrivici a [contact@plasmathor.ro](mailto:contact@plasmathor.ro) o chiamaci al [+40 766 320 211](tel:+40766320211). Indicaci il numero d'ordine e cosa è successo; una foto o un breve video ci aiutano a risolvere prima.",
+        "Non c'è un termine di poche ore o pochi giorni per segnalarci il difetto: puoi scriverci in qualsiasi momento entro i 2 anni, e prima ce lo dici, più è facile risolvere."
+      ]
+    },
+    {
+      "id": "rimedi",
+      "title": "Come rimediamo",
+      "blocks": [
+        {
+          "list": [
+            "Scegli tra riparazione e sostituzione. Le facciamo gratis, spedizione compresa, entro un termine concordato con te di al massimo 15 giorni di calendario da quando ci hai avvisato.",
+            "Se il difetto si manifesta entro 30 giorni dalla consegna, puoi chiedere la sostituzione del prodotto.",
+            "Se la riparazione o la sostituzione non sono possibili, non vengono fatte in tempo, il difetto si ripresenta o è così grave che non ha senso, puoi chiedere una riduzione del prezzo o risolvere il contratto e riavere il denaro. Per un difetto di lieve entità puoi chiedere la riduzione del prezzo, ma non la risoluzione del contratto."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "resi",
+      "title": "Garanzia e reso sono due cose diverse",
+      "blocks": [
+        "Il recesso entro 14 giorni serve quando cambi idea, anche se il prodotto è perfetto. La garanzia serve per i prodotti con un problema e dura 2 anni. Vedi [Resi](/it/returns)."
+      ]
+    }
+  ]
+}

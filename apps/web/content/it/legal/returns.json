@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "title": "Resi e diritto di recesso | PlasmaThor",
+    "description": "Puoi cambiare idea entro 14 giorni dalla ricezione del prodotto. Come comunicarlo, come rispedire il prodotto e quando ricevi il rimborso."
+  },
+  "title": "Resi e diritto di recesso",
+  "intro": "Come consumatore puoi recedere dal contratto entro 14 giorni, senza dare motivazioni e senza penali.",
+  "updatedLabel": "Aggiornato il",
+  "updated": "2026-12-07",
+  "tocLabel": "In questa pagina",
+  "sections": [
+    {
+      "id": "termine",
+      "title": "I 14 giorni",
+      "blocks": [
+        "I 14 giorni partono dal giorno in cui tu, o una persona da te indicata diversa dal corriere, ricevi il prodotto. Se un ordine arriva in più pacchi, decorrono dall'ultimo. Puoi recedere anche prima che arrivi il pacco.",
+        "Basta inviarci la comunicazione di recesso prima che scadano i 14 giorni."
+      ]
+    },
+    {
+      "id": "come",
+      "title": "Come comunicarlo",
+      "blocks": [
+        {
+          "list": [
+            "Online, in due minuti: [recedi dal contratto qui](/it/withdrawal). Ti inviamo subito per e-mail la conferma di ricezione.",
+            "Via e-mail a [contact@plasmathor.ro](mailto:contact@plasmathor.ro), con il [modulo tipo](/it/withdrawal#modulo) o con qualsiasi messaggio chiaro che vuoi annullare l'ordine.",
+            "Per posta a Davinci Security SRL, Str. Carei nr. 1, B.A11, Sector 2, Bucarest, Romania."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rispedizione",
+      "title": "Rispedire il prodotto",
+      "blocks": [
+        "Rispedisci il prodotto entro 14 giorni dalla comunicazione del recesso. L'indirizzo per il reso te lo diamo nella conferma del recesso. Imballalo bene, se possibile nella confezione originale, perché non si rovini durante il viaggio.",
+        "Il costo della spedizione di ritorno è a tuo carico. Se il prodotto è difettoso o ti abbiamo mandato un prodotto diverso da quello ordinato, lo paghiamo noi."
+      ]
+    },
+    {
+      "id": "rimborso",
+      "title": "Quando ricevi il rimborso",
+      "blocks": [
+        "Ti rimborsiamo tutto quanto hai pagato, compresa la spedizione standard verso di te, entro 14 giorni dal giorno in cui abbiamo ricevuto la comunicazione di recesso. Se hai scelto una consegna più costosa di quella standard, la differenza non viene rimborsata.",
+        "Usiamo lo stesso metodo di pagamento dell'ordine. Se hai pagato in contanti alla consegna, ti mandiamo il denaro con bonifico sul conto che ci indichi. Possiamo sospendere il rimborso finché non riceviamo il prodotto o finché non ci mostri la prova di averlo spedito, se precedente."
+      ]
+    },
+    {
+      "id": "stato",
+      "title": "Lo stato del prodotto",
+      "blocks": [
+        "Puoi aprire il pacco e guardare il prodotto come faresti in un negozio. Se lo usi più del necessario per verificarne la natura, le caratteristiche e il funzionamento, rispondi della diminuzione del suo valore."
+      ]
+    },
+    {
+      "id": "esclusioni",
+      "title": "Quando non puoi recedere",
+      "blocks": [
+        {
+          "list": [
+            "Prodotti sigillati che non si prestano a essere restituiti per motivi igienici o connessi alla protezione della salute, se sono stati aperti dopo la consegna. La pagina prodotto lo indica quando è il caso.",
+            "Prodotti fatti su tue indicazioni o personalizzati per te."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "difetto",
+      "title": "Prodotto difettoso o sbagliato",
+      "blocks": [
+        "Un difetto non si tratta come un reso, ma con la garanzia legale di 2 anni: la riparazione o la sostituzione sono gratuite, spedizione compresa. Vedi [Garanzia](/it/warranty)."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+/* The withdrawal form: one calm card on the tint, inside the text column. */
+.box {
+  scroll-margin-top: 6rem;
+  margin-top: 2.5rem;
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+  border-radius: 1.25rem;
+  background: var(--tint);
+}
+
+.boxTitle {
+  margin: 0 0 1.5rem;
+  font-size: 1.375rem;
+  font-weight: 400;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+}
+
+.lead {
+  margin-bottom: 1.5rem;
+}
+
+.field {
+  display: grid;
+  gap: 0.4rem;
+  margin: 0 0 1.4rem;
+  padding: 0;
+  border: 0;
+}
+
+.field label,
+.field legend {
+  padding: 0;
+  font-size: 0.9375rem;
+  font-weight: 500;
+}
+
+.field legend {
+  margin-bottom: 0.4rem;
+}
+
+.optional {
+  font-weight: 400;
+  color: var(--muted-light);
+}
+
+.field input[type="text"],
+.field input[type="email"],
+.field textarea {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border: 1px solid #d5dae3;
+  border-radius: 0.75rem;
+  background: var(--white);
+  color: var(--ink);
+  font: inherit;
+  font-size: 1rem; /* 16px or more: phones do not zoom into the field */
+  transition: border-color 0.2s ease;
+}
+
+.field textarea {
+  resize: vertical;
+}
+
+.field input:hover,
+.field textarea:hover {
+  border-color: #b8bfcc;
+}
+
+.field input:focus-visible,
+.field textarea:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+  border-color: var(--accent);
+}
+
+.field [aria-invalid="true"] {
+  border-color: #b3261e;
+}
+
+.radio {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-weight: 400 !important;
+  cursor: pointer;
+}
+
+.radio input {
+  width: 1.1rem;
+  height: 1.1rem;
+  margin: 0;
+  accent-color: var(--accent);
+}
+
+.hint {
+  font-size: 0.875rem;
+  color: var(--muted-light);
+}
+
+.error {
+  font-size: 0.875rem;
+  color: #b3261e;
+}
+
+.button {
+  composes: button from "./Button.module.css";
+  margin-top: 0.5rem;
+  border: 0;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.button:disabled {
+  cursor: progress;
+  opacity: 0.7;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.5rem;
+}
+
+.textButton {
+  padding: 0.5rem 0;
+  border: 0;
+  background: none;
+  color: var(--accent);
+  font: inherit;
+  font-size: 0.9375rem;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  cursor: pointer;
+}
+
+.summary {
+  display: grid;
+  gap: 0.9rem;
+  margin: 0 0 1.75rem;
+}
+
+.summary dt {
+  font-size: 0.875rem;
+  color: var(--muted-light);
+}
+
+.summary dd {
+  margin: 0.1rem 0 0;
+  overflow-wrap: anywhere;
+  white-space: pre-line;
+}

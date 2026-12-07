@@ -1,0 +1,118 @@
+{
+  "meta": {
+    "title": "Termeni și condiții | PlasmaThor",
+    "description": "Cine vinde, cum se încheie comanda, prețuri, plată, livrare, retragere, garanție și reclamații la PlasmaThor."
+  },
+  "title": "Termeni și condiții",
+  "intro": "Acești termeni se aplică comenzilor plasate pe acest site de către consumatori. Sunt scriși cât mai simplu; drepturile pe care ți le dă legea rămân întregi, orice ar scrie aici.",
+  "updatedLabel": "Actualizat la",
+  "updated": "2026-12-07",
+  "tocLabel": "Pe această pagină",
+  "sections": [
+    {
+      "id": "vanzator",
+      "title": "Cine vinde",
+      "blocks": [
+        "Magazinul PlasmaThor este administrat de Davinci Security SRL, cu sediul în Str. Carei nr. 1, B.A11, Sector 2, București, România, înregistrată la Registrul Comerțului sub nr. J40/4290/2013, cod fiscal RO31449272.",
+        {
+          "list": [
+            "Telefon și WhatsApp: [+40 766 320 211](tel:+40766320211), de luni până vineri, între 8:00 și 16:00",
+            "E-mail: [contact@plasmathor.ro](mailto:contact@plasmathor.ro)",
+            "Showroom în București, vizite doar cu programare"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "produse",
+      "title": "Despre produse",
+      "blocks": [
+        "Fiecare pagină de produs spune din ce este făcut produsul, ce dimensiuni are și ce conține pachetul. Fotografiile arată produsul real, dar culorile pot ieși puțin diferit pe ecrane diferite, iar cristalele naturale nu sunt niciodată identice de la o bucată la alta.",
+        "Produsele noastre sunt obiecte decorative și de relaxare. Nu sunt dispozitive medicale și nu înlocuiesc un diagnostic sau un tratament medical."
+      ]
+    },
+    {
+      "id": "preturi",
+      "title": "Prețuri",
+      "blocks": [
+        "Prețurile sunt în lei și includ TVA. Costul livrării se adaugă separat și îl vezi în coș înainte să trimiți comanda. Pentru o comandă plasată se aplică prețul afișat în momentul plasării ei.",
+        "Când un produs are o reducere, prețul de dinainte este cel mai mic preț practicat de noi în cele 30 de zile dinaintea reducerii."
+      ]
+    },
+    {
+      "id": "comanda",
+      "title": "Comanda și contractul",
+      "blocks": [
+        "Alegi produsele, completezi datele de livrare și apeși butonul de trimitere a comenzii, care te obligă la plată. Imediat după aceea primești pe e-mail confirmarea că am primit comanda, cu produsele, prețurile și costul livrării.",
+        "Contractul se încheie când îți confirmăm pe e-mail că acceptăm comanda. Dacă un produs nu mai este disponibil, te anunțăm și îți returnăm integral orice sumă plătită pentru el, în cel mult 14 zile.",
+        "Contractul se încheie în limba română (sau în limba în care ai folosit site-ul). Păstrăm comanda în evidențele noastre, iar o copie a ei o găsești în e-mailul de confirmare."
+      ]
+    },
+    {
+      "id": "plata",
+      "title": "Plată",
+      "blocks": [
+        {
+          "list": [
+            "Numerar la livrare (ramburs), direct curierului.",
+            "Online, cu cardul. Datele cardului le introduci la procesatorul de plăți; noi nu le vedem și nu le păstrăm."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "livrare",
+      "title": "Livrare",
+      "blocks": [
+        "Livrăm în toată România și în străinătate. Curierul, costul și termenul estimat de livrare pentru adresa ta apar în coș înainte să trimiți comanda.",
+        "Dacă nu stabilim altceva, livrăm în cel mult 30 de zile de la încheierea contractului. Dacă nu putem respecta termenul, te anunțăm și poți renunța la comandă, cu rambursarea integrală a sumelor plătite.",
+        "Produsul trece în grija ta din momentul în care îl primești tu sau o persoană desemnată de tine, alta decât curierul. Dacă pachetul ajunge deteriorat, fă-i o fotografie și spune-ne cât mai repede, ca să rezolvăm cu firma de curierat."
+      ]
+    },
+    {
+      "id": "retragere",
+      "title": "Retragerea din contract în 14 zile",
+      "blocks": [
+        "Ca persoană fizică te poți răzgândi în 14 zile de la primirea produsului, fără să spui de ce. Cel mai simplu: [retrage-te din contract aici](/ro/withdrawal). Toate detaliile, inclusiv cine plătește transportul înapoi și când primești banii, sunt pe pagina [Retururi](/ro/returns)."
+      ]
+    },
+    {
+      "id": "garantie",
+      "title": "Garanție",
+      "blocks": [
+        "Răspundem pentru orice lipsă de conformitate a produsului care apare în 2 ani de la livrare (garanția legală de conformitate, OUG 140/2021). Reparația sau înlocuirea sunt gratuite. Detalii pe pagina [Garanție](/ro/warranty)."
+      ]
+    },
+    {
+      "id": "deee",
+      "title": "Produse electrice și electronice",
+      "blocks": [
+        "Produsele cu componente electrice sau electronice (de exemplu bobinele cu LED-uri și generatoarele) nu se aruncă la gunoiul menajer, ci se predau la un punct de colectare separată a deșeurilor de echipamente electrice și electronice. Simbolul coșului de gunoi tăiat de pe produs sau de pe ambalaj înseamnă același lucru.",
+        "Când cumperi de la noi un echipament nou, putem prelua gratuit un echipament vechi de același tip și în aceeași cantitate. Scrie-ne înainte, ca să stabilim cum ajunge la noi."
+      ]
+    },
+    {
+      "id": "reclamatii",
+      "title": "Reclamații și litigii",
+      "blocks": [
+        "Dacă ceva nu este în regulă, scrie-ne la [contact@plasmathor.ro](mailto:contact@plasmathor.ro) sau sună-ne. Îți răspundem cât mai repede, în zilele lucrătoare.",
+        "Dacă nu ajungem la o înțelegere, te poți adresa Autorității Naționale pentru Protecția Consumatorilor ([anpc.ro](https://anpc.ro)) sau poți folosi soluționarea alternativă a litigiilor ([reclamatiisal.anpc.ro](https://reclamatiisal.anpc.ro/)). Ai dreptul și să te adresezi instanțelor judecătorești.",
+        "Contractul este guvernat de legea română. Dacă locuiești în alt stat, nu pierzi protecția pe care ți-o dau regulile obligatorii pentru consumatori din țara ta."
+      ]
+    },
+    {
+      "id": "date",
+      "title": "Datele tale personale",
+      "blocks": [
+        "Folosim datele tale doar ca să livrăm comanda, să emitem factura și să-ți răspundem. Totul este explicat în [Politica de confidențialitate](/ro/privacy) și în [Politica de cookie-uri](/ro/cookies)."
+      ]
+    },
+    {
+      "id": "modificari",
+      "title": "Modificarea termenilor",
+      "blocks": [
+        "Putem actualiza acești termeni, iar data ultimei modificări este afișată sus. Pentru o comandă se aplică termenii în vigoare în momentul în care ai plasat-o."
+      ]
+    }
+  ]
+}

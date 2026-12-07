@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "title": "Cookie policy | PlasmaThor",
+    "description": "What the PlasmaThor site stores in your browser and how you can control it."
+  },
+  "title": "Cookie policy",
+  "intro": "Cookies are small files a website saves in your browser. Below is exactly what we use.",
+  "updatedLabel": "Updated on",
+  "updated": "2026-12-07",
+  "tocLabel": "On this page",
+  "sections": [
+    {
+      "id": "now",
+      "title": "What we use today",
+      "blocks": [
+        "Right now the site saves no cookies and nothing else in your browser. We use no traffic analytics and no advertising pixels. Fonts and images come from our own server, not from other companies.",
+        "The language you pick shows in the page address (/ro, /en, /it), so we need no cookie for it."
+      ]
+    },
+    {
+      "id": "necessary",
+      "title": "Strictly necessary cookies",
+      "blocks": [
+        "Some features cannot work without saving something in the browser, such as the shopping cart or the card payment page. The law does not require your consent for these. When we add them, we list them here, each with its name, purpose and duration."
+      ]
+    },
+    {
+      "id": "consent",
+      "title": "Analytics and advertising cookies",
+      "blocks": [
+        "If we ever use cookies that measure traffic or help with advertising (for example from Google or Meta), they will start only after you agree in a window where refusing is as easy as accepting. You will be able to withdraw your consent at any time from this page."
+      ]
+    },
+    {
+      "id": "browser",
+      "title": "Control from your browser",
+      "blocks": [
+        "You can see and delete cookies at any time in your browser settings. If you block the strictly necessary ones, the cart and payment may not work."
+      ]
+    },
+    {
+      "id": "questions",
+      "title": "Questions",
+      "blocks": [
+        "Write to [contact@plasmathor.ro](mailto:contact@plasmathor.ro). How we use personal data in general is explained in the [Privacy policy](/en/privacy)."
+      ]
+    }
+  ]
+}

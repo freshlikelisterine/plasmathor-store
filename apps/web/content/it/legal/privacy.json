@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "title": "Informativa sulla privacy | PlasmaThor",
+    "description": "Quali dati personali usa PlasmaThor, perché, per quanto tempo li conserviamo e quali sono i tuoi diritti."
+  },
+  "title": "Informativa sulla privacy",
+  "intro": "Usiamo meno dati possibile su di te: solo quelli che servono per consegnare l'ordine, emettere la fattura e risponderti. Qui trovi tutto ciò che il Regolamento (UE) 2016/679 (GDPR) ci chiede di dirti.",
+  "updatedLabel": "Aggiornato il",
+  "updated": "2026-12-07",
+  "tocLabel": "In questa pagina",
+  "sections": [
+    {
+      "id": "titolare",
+      "title": "Chi è responsabile dei dati",
+      "blocks": [
+        "Il titolare del trattamento è Davinci Security SRL, Str. Carei nr. 1, B.A11, Sector 2, Bucarest, Romania, partita IVA RO31449272. Per qualsiasi domanda sui tuoi dati scrivi a [contact@plasmathor.ro](mailto:contact@plasmathor.ro). Non abbiamo nominato un responsabile della protezione dei dati; ti rispondiamo direttamente noi."
+      ]
+    },
+    {
+      "id": "finalita",
+      "title": "Quali dati usiamo e perché",
+      "blocks": [
+        {
+          "table": {
+            "head": ["Per cosa", "Quali dati", "Base giuridica"],
+            "rows": [
+              ["Ordine e consegna", "Nome, telefono, e-mail, indirizzo di consegna e di fatturazione, prodotti ordinati, stato del pagamento", "Il contratto con te (art. 6, par. 1, lett. b GDPR)"],
+              ["Fattura e contabilità", "Dati di fatturazione e dell'ordine", "Obbligo di legge (art. 6, par. 1, lett. c)"],
+              ["Recesso, resi, garanzia, reclami", "Dati dell'ordine, i tuoi messaggi, il conto bancario se rimborsiamo con bonifico", "Obbligo di legge e contratto (art. 6, par. 1, lett. c e b)"],
+              ["Risposte a telefono, e-mail e WhatsApp", "Nome, recapiti e ciò che ci scrivi", "Misure precontrattuali e nostro legittimo interesse a risponderti (art. 6, par. 1, lett. b e f)"],
+              ["Funzionamento e sicurezza del sito", "Indirizzo IP, tipo di browser, pagine richieste, nei log del server", "Nostro legittimo interesse a mantenere il sito sicuro (art. 6, par. 1, lett. f)"]
+            ]
+          }
+        },
+        "Non usiamo i tuoi dati per decisioni automatizzate né per la profilazione. Non ti inviamo e-mail pubblicitarie senza il tuo consenso."
+      ]
+    },
+    {
+      "id": "destinatari",
+      "title": "A chi li comunichiamo",
+      "blocks": [
+        "Non vendiamo dati. Li comunichiamo solo a chi è indispensabile per l'ordine, ciascuno solo con i dati che gli servono:",
+        {
+          "list": [
+            "il corriere che consegna il pacco (nome, telefono, indirizzo, importo da incassare in contrassegno);",
+            "il gestore dei pagamenti con carta;",
+            "i fornitori che ospitano il sito e l'e-mail e quelli di fatturazione e contabilità;",
+            "le autorità, solo quando la legge lo impone."
+          ]
+        },
+        "Se ci scrivi su WhatsApp, la conversazione passa anche dal servizio WhatsApp, secondo le sue regole."
+      ]
+    },
+    {
+      "id": "trasferimenti",
+      "title": "Dati fuori dall'Unione europea",
+      "blocks": [
+        "Alcuni fornitori possono trattare dati anche fuori dallo Spazio economico europeo. In quel caso il trasferimento avviene solo con le garanzie previste dal GDPR: una decisione di adeguatezza della Commissione europea o le clausole contrattuali tipo da essa approvate. Se consegniamo fuori dall'UE, il tuo indirizzo arriva anche ai corrieri del paese di destinazione."
+      ]
+    },
+    {
+      "id": "conservazione",
+      "title": "Per quanto tempo li conserviamo",
+      "blocks": [
+        {
+          "list": [
+            "Fatture e documenti contabili: per il tempo richiesto dalla normativa contabile e fiscale.",
+            "Dati dell'ordine: per i 2 anni della garanzia legale e poi altri 3 anni, il termine generale di prescrizione, per poter rispondere a qualsiasi reclamo.",
+            "Messaggi non legati a un ordine: per la durata della conversazione, poi al massimo un anno.",
+            "Log del server: alcune settimane."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "diritti",
+      "title": "I tuoi diritti",
+      "blocks": [
+        "Hai il diritto di sapere quali dati abbiamo su di te, di correggerli, di chiederne la cancellazione o la limitazione, di riceverli in un formato che puoi usare altrove e di opporti al trattamento basato sul nostro legittimo interesse. Se hai dato il consenso per qualcosa, puoi revocarlo in qualsiasi momento.",
+        "Scrivi a [contact@plasmathor.ro](mailto:contact@plasmathor.ro): ti rispondiamo entro un mese al massimo. I dati che la legge ci obbliga a conservare (per esempio le fatture) non possono essere cancellati prima del termine.",
+        "Puoi anche presentare reclamo all'autorità rumena per la protezione dei dati, ANSPDCP, B-dul G-ral. Gheorghe Magheru nr. 28-30, Sector 1, Bucarest, [dataprotection.ro](https://www.dataprotection.ro), oppure all'autorità del paese in cui vivi, in Italia il [Garante per la protezione dei dati personali](https://www.garanteprivacy.it)."
+      ]
+    },
+    {
+      "id": "sicurezza",
+      "title": "Sicurezza",
+      "blocks": [
+        "Il sito usa solo connessioni cifrate (HTTPS). I dati della carta non passano dai nostri server. Agli ordini accedono solo le persone che se ne occupano."
+      ]
+    },
+    {
+      "id": "cookie",
+      "title": "Cookie",
+      "blocks": [
+        "Cosa salviamo nel tuo browser è spiegato nella [Cookie policy](/it/cookies)."
+      ]
+    }
+  ]
+}

@@ -71,7 +71,11 @@
           "href": "/ro/returns"
         },
         {
-          "label": "Formular de retragere",
+          "label": "Garanție",
+          "href": "/ro/warranty"
+        },
+        {
+          "label": "Retrage-te din contract aici",
           "href": "/ro/withdrawal"
         },
         {

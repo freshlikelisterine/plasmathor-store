@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "title": "Privacy policy | PlasmaThor",
+    "description": "What personal data PlasmaThor uses, why, how long we keep it and what your rights are."
+  },
+  "title": "Privacy policy",
+  "intro": "We use as little data about you as we can: only what we need to deliver the order, issue the invoice and answer you. Here is everything the General Data Protection Regulation (EU) 2016/679 (GDPR) asks us to tell you.",
+  "updatedLabel": "Updated on",
+  "updated": "2026-12-07",
+  "tocLabel": "On this page",
+  "sections": [
+    {
+      "id": "controller",
+      "title": "Who is responsible for your data",
+      "blocks": [
+        "The controller is Davinci Security SRL, Str. Carei nr. 1, B.A11, Sector 2, Bucharest, Romania, VAT number RO31449272. For any question about your data, write to [contact@plasmathor.ro](mailto:contact@plasmathor.ro). We have not appointed a data protection officer; we answer you ourselves."
+      ]
+    },
+    {
+      "id": "purposes",
+      "title": "What data we use and why",
+      "blocks": [
+        {
+          "table": {
+            "head": ["What for", "Which data", "Legal basis"],
+            "rows": [
+              ["Placing and delivering your order", "Name, phone, e-mail, delivery and billing address, the products ordered, payment status", "The contract with you (GDPR Art. 6(1)(b))"],
+              ["Invoice and accounting records", "Billing and order details", "Legal obligation (Art. 6(1)(c))"],
+              ["Withdrawal, returns, warranty, complaints", "Order details, your messages, your bank account if we refund by transfer", "Legal obligation and the contract (Art. 6(1)(c) and (b))"],
+              ["Answering calls, e-mails and WhatsApp messages", "Your name, contact details and what you write", "Steps before an order and our legitimate interest in answering you (Art. 6(1)(b) and (f))"],
+              ["Running the site safely", "IP address, browser type, pages requested, in the server logs", "Our legitimate interest in keeping the site secure (Art. 6(1)(f))"]
+            ]
+          }
+        },
+        "We do not use your data for automated decisions or profiling. We do not send you marketing e-mails without your consent."
+      ]
+    },
+    {
+      "id": "recipients",
+      "title": "Who we share it with",
+      "blocks": [
+        "We do not sell data. We share it only with those an order cannot happen without, each getting only what it needs:",
+        {
+          "list": [
+            "the courier that delivers the parcel (name, phone, address, the amount to collect on cash on delivery);",
+            "the card payment processor;",
+            "the providers that host the site and e-mail, and those for invoicing and accounting;",
+            "public authorities, only when the law requires it."
+          ]
+        },
+        "If you write to us on WhatsApp, the conversation also goes through the WhatsApp service, under its own rules."
+      ]
+    },
+    {
+      "id": "transfers",
+      "title": "Data outside the European Union",
+      "blocks": [
+        "Some providers may process data outside the European Economic Area. In that case the transfer happens only with the safeguards the GDPR provides: a European Commission adequacy decision or the standard contractual clauses it approved. If we deliver outside the EU, your address also goes to the couriers in the destination country."
+      ]
+    },
+    {
+      "id": "retention",
+      "title": "How long we keep it",
+      "blocks": [
+        {
+          "list": [
+            "Invoices and accounting documents: as long as accounting and tax law requires.",
+            "Order details: for the 2-year legal guarantee and then 3 more years, the general limitation period, so we can answer any claim.",
+            "Messages not linked to an order: for as long as the conversation lasts, then one year at most.",
+            "Server logs: a few weeks."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rights",
+      "title": "Your rights",
+      "blocks": [
+        "You have the right to know what data we hold about you, to correct it, to ask for it to be erased or restricted, to receive it in a format you can use elsewhere, and to object to processing based on our legitimate interest. If you gave consent for something, you can withdraw it at any time.",
+        "Write to [contact@plasmathor.ro](mailto:contact@plasmathor.ro) and we answer within one month at most. Data the law obliges us to keep (invoices, for example) cannot be erased before its time.",
+        "You can also complain to the Romanian data protection authority, ANSPDCP, B-dul G-ral. Gheorghe Magheru nr. 28-30, Sector 1, Bucharest, [dataprotection.ro](https://www.dataprotection.ro), or to the authority of the country where you live."
+      ]
+    },
+    {
+      "id": "security",
+      "title": "Security",
+      "blocks": [
+        "The site uses only encrypted connections (HTTPS). Card details never pass through our servers. Only the people who handle orders can see them."
+      ]
+    },
+    {
+      "id": "cookies",
+      "title": "Cookies",
+      "blocks": [
+        "What we store in your browser is explained in the [Cookie policy](/en/cookies)."
+      ]
+    }
+  ]
+}

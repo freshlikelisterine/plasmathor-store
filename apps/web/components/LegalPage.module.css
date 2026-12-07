@@ -1,0 +1,164 @@
+/* Legal pages: title band on the tint, the text in one calm column on white. */
+.head {
+  padding: 8rem var(--gutter) 3rem;
+  background: var(--tint);
+}
+
+.title {
+  max-width: 22ch;
+  font-size: clamp(2rem, 4.5vw, 3rem);
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.updated {
+  margin-top: 1rem;
+  font-size: 0.9375rem;
+  color: var(--muted-light);
+}
+
+.body,
+.bodyToc {
+  padding: 3.5rem var(--gutter) 5rem;
+}
+
+.toc {
+  display: none;
+}
+
+.text {
+  max-width: 42rem;
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.intro {
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+
+.section {
+  scroll-margin-top: 6rem;
+  margin-top: 3rem;
+}
+
+.text > .section:first-child,
+.text > .intro + .section {
+  margin-top: 2.5rem;
+}
+
+.section h2 {
+  margin: 0 0 1rem;
+  font-size: 1.375rem;
+  font-weight: 400;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+}
+
+.text p + p,
+.text p + ul,
+.text ul + p,
+.text p + .tableWrap,
+.text .tableWrap + p {
+  margin-top: 0.9rem;
+}
+
+.text ul {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.text li + li {
+  margin-top: 0.4rem;
+}
+
+.text li::marker {
+  color: var(--accent);
+}
+
+.text a {
+  color: var(--accent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+.text a:hover {
+  text-decoration-thickness: 2px;
+}
+
+/* Long addresses and IBAN-like strings must wrap on phones instead of pushing the page sideways. */
+.text p,
+.text li,
+.text td {
+  overflow-wrap: anywhere;
+}
+
+.tableWrap {
+  overflow-x: auto;
+}
+
+.tableWrap table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9375rem;
+}
+
+.tableWrap th,
+.tableWrap td {
+  padding: 0.7rem 1rem 0.7rem 0;
+  text-align: left;
+  vertical-align: top;
+}
+
+.tableWrap th {
+  font-weight: 500;
+}
+
+.tableWrap tbody tr {
+  border-top: 1px solid #e6e9ef;
+}
+
+@media (min-width: 1000px) {
+  .bodyToc {
+    display: grid;
+    grid-template-columns: 15rem minmax(0, 42rem);
+    gap: 5rem;
+  }
+
+  .toc {
+    display: block;
+    position: sticky;
+    top: 6.5rem;
+    align-self: start;
+    font-size: 0.9375rem;
+  }
+
+  .toc ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .toc li + li {
+    margin-top: 0.6rem;
+  }
+
+  .toc a {
+    color: var(--muted-light);
+    text-decoration: none;
+    transition: color 0.2s ease;
+  }
+
+  .toc a:hover {
+    color: var(--accent);
+  }
+}
+
+/* Desktop: the see-through sticky bar lies over the tint, as on the home page. */
+@media (min-width: 1200px) {
+  .head {
+    margin-top: -4.75rem;
+    padding-top: calc(4.75rem + 4.5rem);
+  }
+}

@@ -71,7 +71,11 @@
           "href": "/en/returns"
         },
         {
-          "label": "Withdrawal form",
+          "label": "Warranty",
+          "href": "/en/warranty"
+        },
+        {
+          "label": "Withdraw from your contract here",
           "href": "/en/withdrawal"
         },
         {

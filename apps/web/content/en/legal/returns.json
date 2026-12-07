@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "title": "Returns and withdrawal | PlasmaThor",
+    "description": "You can change your mind within 14 days of receiving the product. How to tell us, how to send the product back and when you get your money."
+  },
+  "title": "Returns and withdrawal",
+  "intro": "As a consumer you can withdraw from the contract within 14 days, without giving a reason and without any penalty.",
+  "updatedLabel": "Updated on",
+  "updated": "2026-12-07",
+  "tocLabel": "On this page",
+  "sections": [
+    {
+      "id": "period",
+      "title": "The 14 days",
+      "blocks": [
+        "The 14 days start on the day you, or someone you named other than the courier, receive the product. If an order comes in several parcels, they run from the last one. You can also withdraw before the parcel arrives.",
+        "It is enough to send us your withdrawal before the 14 days are over."
+      ]
+    },
+    {
+      "id": "how",
+      "title": "How to tell us",
+      "blocks": [
+        {
+          "list": [
+            "Online, in two minutes: [withdraw from your contract here](/en/withdrawal). We e-mail you a confirmation of receipt straight away.",
+            "By e-mail to [contact@plasmathor.ro](mailto:contact@plasmathor.ro), with the [model form](/en/withdrawal#form) or any clear message that you want to cancel the order.",
+            "By post to Davinci Security SRL, Str. Carei nr. 1, B.A11, Sector 2, Bucharest, Romania."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sending",
+      "title": "Sending the product back",
+      "blocks": [
+        "Send the product within 14 days of telling us you withdraw. We give you the return address in the withdrawal confirmation. Pack it well, ideally in its original box, so it is not damaged on the way.",
+        "You pay for sending it back. If the product is faulty or we sent something other than what you ordered, we pay."
+      ]
+    },
+    {
+      "id": "refund",
+      "title": "When you get your money",
+      "blocks": [
+        "We refund everything you paid, including standard delivery to you, within 14 days of receiving your withdrawal. If you chose a more expensive delivery than the standard one, the difference is not refunded.",
+        "We use the same payment method you used for the order. If you paid cash on delivery, we send the money by bank transfer to the account you give us. We may hold the refund until we have the product back or you show us proof that you sent it, whichever comes first."
+      ]
+    },
+    {
+      "id": "condition",
+      "title": "The product's condition",
+      "blocks": [
+        "You can open the parcel and look at the product as you would in a shop. If you use it more than needed to check what it is, its features and how it works, you are liable for any loss in its value."
+      ]
+    },
+    {
+      "id": "exceptions",
+      "title": "When you cannot withdraw",
+      "blocks": [
+        {
+          "list": [
+            "Sealed products that cannot be returned for health protection or hygiene reasons, if they were unsealed after delivery. The product page says when this applies.",
+            "Products made to your specifications or personalised for you."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faulty",
+      "title": "Faulty or wrong product",
+      "blocks": [
+        "A fault is not a return; it is covered by the 2-year legal guarantee: repair or replacement is free, shipping included. See [Warranty](/en/warranty)."
+      ]
+    }
+  ]
+}

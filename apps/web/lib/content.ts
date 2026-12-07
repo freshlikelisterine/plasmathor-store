@@ -136,3 +136,65 @@ export async function getNotFound(): Promise<Record<Locale, NotFoundContent>> {
   const [ro, en, it] = await Promise.all([notFoundText.ro(), notFoundText.en(), notFoundText.it()]);
   return { ro: ro.default, en: en.default, it: it.default };
 }
+
+// Legal pages: terms, returns, warranty, privacy, cookies. Each section is a list of blocks: a paragraph
+// (inline links written as [label](href)), a bullet list, or a small table.
+export type LegalBlock = string | { list: string[] } | { table: { head: string[]; rows: string[][] } };
+export type LegalSection = { id: string; title: string; blocks: LegalBlock[] };
+export type LegalContent = {
+  meta: { title: string; description: string };
+  title: string;
+  intro?: string;
+  updatedLabel: string; // "Actualizat la"
+  updated: string; // ISO date of the last change to the text
+  tocLabel: string; // name of the in-page list of sections
+  sections: LegalSection[];
+};
+
+export const legalPages = ["terms", "returns", "warranty", "privacy", "cookies"] as const;
+export type LegalPageName = (typeof legalPages)[number];
+
+export async function getLegal(locale: Locale, page: LegalPageName): Promise<LegalContent> {
+  return (await import(`@/content/${locale}/legal/${page}.json`)).default as LegalContent;
+}
+
+// The online withdrawal function (OUG 34/2014 art. 11^1, from 19 June 2026): a form, a review step with the
+// "confirm withdrawal" button, then the acknowledgement. Below it, the model form and what happens next.
+export type WithdrawalContent = Omit<LegalContent, "sections" | "tocLabel"> & {
+  form: {
+    title: string;
+    name: string;
+    email: string;
+    emailHint: string;
+    order: string;
+    orderHint: string;
+    scope: string;
+    scopeAll: string;
+    scopeSome: string;
+    items: string;
+    itemsHint: string;
+    iban: string;
+    ibanHint: string;
+    note: string;
+    noteHint: string;
+    optional: string;
+    review: string; // button to the review step
+    reviewTitle: string;
+    reviewText: string;
+    edit: string;
+    confirm: string; // "Confirmă retragerea"
+    sending: string;
+    doneTitle: string;
+    doneText: string; // {email} and {date} are filled in
+    errorTitle: string;
+    errorText: string;
+    errorMail: string; // label of the prefilled e-mail fallback
+    mailSubject: string;
+    required: string;
+  };
+  sections: LegalSection[]; // model form, sending the product back, refund
+};
+
+export async function getWithdrawal(locale: Locale): Promise<WithdrawalContent> {
+  return (await import(`@/content/${locale}/legal/withdrawal.json`)).default as WithdrawalContent;
+}
