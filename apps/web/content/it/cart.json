@@ -1,0 +1,22 @@
+{
+  "title": "Il tuo carrello",
+  "open": "Carrello",
+  "close": "Chiudi il carrello",
+  "count": {
+    "one": "{n} articolo",
+    "other": "{n} articoli"
+  },
+  "empty": "Il carrello è vuoto.",
+  "emptyCta": "Vedi i prodotti",
+  "add": "Aggiungi al carrello",
+  "added": "Aggiunto al carrello",
+  "remove": "Rimuovi",
+  "quantity": "Quantità",
+  "decrease": "Uno in meno",
+  "increase": "Uno in più",
+  "subtotal": "Subtotale",
+  "shipping": "La spedizione si calcola alla cassa.",
+  "checkout": "Vai alla cassa",
+  "view": "Vedi il carrello",
+  "dismiss": "Chiudi il messaggio"
+}

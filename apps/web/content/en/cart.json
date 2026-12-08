@@ -1,0 +1,22 @@
+{
+  "title": "Your cart",
+  "open": "Cart",
+  "close": "Close cart",
+  "count": {
+    "one": "{n} item",
+    "other": "{n} items"
+  },
+  "empty": "Your cart is empty.",
+  "emptyCta": "See the products",
+  "add": "Add to cart",
+  "added": "Added to cart",
+  "remove": "Remove",
+  "quantity": "Quantity",
+  "decrease": "One less",
+  "increase": "One more",
+  "subtotal": "Subtotal",
+  "shipping": "Delivery is worked out at checkout.",
+  "checkout": "Checkout",
+  "view": "View cart",
+  "dismiss": "Dismiss"
+}

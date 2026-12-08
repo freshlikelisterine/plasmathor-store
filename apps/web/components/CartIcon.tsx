@@ -1,6 +1,9 @@
+import s from "./CartIcon.module.css";
+
+// The cart glyph with a violet count; the count pops each time it changes.
 export function CartIcon({ count }: { count: number }) {
   return (
-    <span style={{ position: "relative", display: "inline-grid" }}>
+    <span className={s.icon}>
       <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false">
         <g fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
           <path d="M2.5 3.5h2.6l2.2 11.2h11.1l2.1-7.8H6" />
@@ -9,22 +12,7 @@ export function CartIcon({ count }: { count: number }) {
         </g>
       </svg>
       {count > 0 && (
-        <span
-          style={{
-            position: "absolute",
-            top: -6,
-            right: -8,
-            minWidth: 17,
-            height: 17,
-            padding: "0 4px",
-            borderRadius: 9,
-            background: "var(--accent)",
-            color: "#fff",
-            fontSize: 11,
-            lineHeight: "17px",
-            textAlign: "center",
-          }}
-        >
+        <span key={count} className={s.badge} aria-hidden="true">
           {count > 9 ? "9+" : count}
         </span>
       )}

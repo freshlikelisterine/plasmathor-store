@@ -6,7 +6,7 @@ import { usePathname } from "next/navigation";
 import { languages } from "@/lib/i18n";
 import type { NavContent } from "@/lib/content";
 import { Mark } from "./Mark";
-import { CartIcon } from "./CartIcon";
+import { CartButton } from "./Cart";
 import { Arrow, Chat, Chevron } from "./Icons";
 import s from "./SiteNav.module.css";
 
@@ -17,7 +17,6 @@ import s from "./SiteNav.module.css";
 export function SiteNav({ nav, locale }: { nav: NavContent; locale: string }) {
   const pathname = usePathname();
   const homeHref = `/${locale}`;
-  const cartCount = 0; // wired to the real cart later
   const [open, setOpen] = useState(false);
   const [docked, setDocked] = useState(false);
   const [pill, setPill] = useState({ x: 0, w: 0, on: false, snap: true });
@@ -128,9 +127,7 @@ export function SiteNav({ nav, locale }: { nav: NavContent; locale: string }) {
           {languageLinks(true)}
         </ul>
 
-        <Link href={`/${locale}/cart`} className={s.cart} aria-label={`${nav.cart} (${cartCount})`} onClick={close}>
-          <CartIcon count={cartCount} />
-        </Link>
+        <CartButton className={s.cart} onClick={close} />
       </header>
 
       <button

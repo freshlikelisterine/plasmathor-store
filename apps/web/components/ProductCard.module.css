@@ -1,8 +1,41 @@
 /* A product card, on the home rows and the category pages. */
 .card {
+  position: relative;
+}
+
+.link {
   display: grid;
   gap: 0.35rem;
   text-decoration: none;
+}
+
+/* The add button sits on the photo's bottom-right corner: a square box the size of the photo. */
+.addSlot {
+  position: absolute;
+  inset: 0 0 auto;
+  aspect-ratio: 1;
+  pointer-events: none;
+}
+
+.add {
+  position: absolute;
+  right: 0.65rem;
+  bottom: 0.65rem;
+  pointer-events: auto;
+}
+
+/* With a mouse it shows when the card is hovered or focused; on touch screens it is always there. */
+@media (hover: hover) {
+  .add:not([data-done="true"]) {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+
+  .card:hover .add,
+  .card:focus-within .add {
+    opacity: 1;
+    transform: none;
+  }
 }
 
 .img {

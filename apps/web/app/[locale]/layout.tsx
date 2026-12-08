@@ -1,9 +1,10 @@
 import type { ReactNode } from "react";
 import { notFound } from "next/navigation";
 import { locales, isLocale } from "@/lib/i18n";
-import { getFooter, getNav } from "@/lib/content";
+import { getCart, getFooter, getNav } from "@/lib/content";
 import { SiteNav } from "@/components/SiteNav";
 import { SiteFooter } from "@/components/SiteFooter";
+import { CartProvider } from "@/components/Cart";
 import { sans } from "@/lib/fonts";
 import "../globals.css";
 
@@ -22,14 +23,16 @@ export default async function LocaleLayout({
 }) {
   const { locale } = await params;
   if (!isLocale(locale)) notFound();
-  const [nav, footer] = await Promise.all([getNav(locale), getFooter(locale)]);
+  const [nav, footer, cart] = await Promise.all([getNav(locale), getFooter(locale), getCart(locale)]);
 
   return (
     <html lang={locale} className={sans.variable}>
       <body>
-        <SiteNav nav={nav} locale={locale} />
-        {children}
-        <SiteFooter footer={footer} locale={locale} />
+        <CartProvider cart={cart} locale={locale}>
+          <SiteNav nav={nav} locale={locale} />
+          {children}
+          <SiteFooter footer={footer} locale={locale} />
+        </CartProvider>
       </body>
     </html>
   );

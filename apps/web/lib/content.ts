@@ -189,12 +189,62 @@ export async function getCollection(locale: Locale, slug: string): Promise<Colle
   return { id: def.id, ...t.collections[def.id], products, family, t };
 }
 
-export type NavItem = { label: string; href: string; children?: NavItem[] };
+// The cart drawer: its labels, and every product it may hold (name, price, photo), so a saved cart always
+// shows today's prices. Products with options ("from") or sold out cannot be added from a card.
+export type CartText = {
+  title: string;
+  open: string;
+  close: string;
+  count: Partial<Record<Intl.LDMLPluralRule, string>> & { other: string };
+  empty: string;
+  emptyCta: string;
+  add: string;
+  added: string;
+  view: string; // the "added" notice's link that opens the drawer
+  dismiss: string;
+  remove: string;
+  quantity: string;
+  decrease: string;
+  increase: string;
+  subtotal: string;
+  shipping: string;
+  checkout: string;
+};
+export type CartProduct = { name: string; price: number; image: string; size: number };
+export type CartContent = {
+  text: CartText;
+  products: Record<string, CartProduct>;
+  shopHref: string; // the empty cart's link: all products
+  checkoutHref: string;
+};
+
+const cartText: Record<Locale, () => Promise<{ default: CartText }>> = {
+  ro: () => import("@/content/ro/cart.json"),
+  en: () => import("@/content/en/cart.json"),
+  it: () => import("@/content/it/cart.json"),
+};
+
+export async function getCart(locale: Locale): Promise<CartContent> {
+  const [text, entries, defs] = await Promise.all([cartText[locale](), catalog(), collectionDefs()]);
+  const products = Object.fromEntries(
+    entries
+      .filter(([, p]) => !p.from && !p.soldOut)
+      .map(([handle, p]) => [handle, { name: p.name[locale], price: p.price, image: p.image, size: p.size }])
+  );
+  const all = defs.find((c) => c.all)!;
+  return {
+    text: text.default,
+    products,
+    shopHref: `/${locale}/collections/${all.slug[locale]}`,
+    checkoutHref: `/${locale}/checkout`,
+  };
+}
+
+export type NavItem ={ label: string; href: string; children?: NavItem[] };
 export type NavContent = {
   home: string;
   open: string;
   close: string;
-  cart: string;
   language: string;
   main: string;
   whatsapp: { label: string; href: string }; // the store's WhatsApp line (same number as the phone)
@@ -306,4 +356,18 @@ export type WithdrawalContent = Omit<LegalContent, "sections" | "tocLabel"> & {
 
 export async function getWithdrawal(locale: Locale): Promise<WithdrawalContent> {
   return (await import(`@/content/${locale}/legal/withdrawal.json`)).default as WithdrawalContent;
+}
+
+// Checkout: every label of the page in one file per language (the Romanian file is the reference shape).
+// The order button reads "Comandă cu obligație de plată" (OUG 34/2014 art. 6 para. 9).
+export type CheckoutText = typeof import("@/content/ro/checkout.json");
+
+const checkoutText: Record<Locale, () => Promise<{ default: CheckoutText }>> = {
+  ro: () => import("@/content/ro/checkout.json"),
+  en: () => import("@/content/en/checkout.json"),
+  it: () => import("@/content/it/checkout.json"),
+};
+
+export async function getCheckout(locale: Locale): Promise<CheckoutText> {
+  return (await checkoutText[locale]()).default;
 }
