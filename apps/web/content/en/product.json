@@ -1,0 +1,33 @@
+{
+  "quantity": "Quantity",
+  "decrease": "Fewer",
+  "increase": "More",
+  "add": "Add to cart",
+  "added": "Added to cart",
+  "options": "This product comes in several options. We'll help you choose by phone or on WhatsApp.",
+  "optionsCta": "Message us on WhatsApp",
+  "optionsHref": "https://wa.me/40766320211",
+  "perks": [
+    {
+      "icon": "globe",
+      "text": "Delivery across Romania and abroad"
+    },
+    {
+      "icon": "return",
+      "text": "14-day returns",
+      "href": "/en/returns"
+    },
+    {
+      "icon": "shield",
+      "text": "2-year legal guarantee",
+      "href": "/en/warranty"
+    }
+  ],
+  "related": "From the same category",
+  "pairs": "Goes well with",
+  "showroom": "See it lit in our Bucharest showroom",
+  "showroomHref": "/en#showroom-title",
+  "details": "Details",
+  "detailsAsk": "Questions before you order?",
+  "detailsCta": "Ask us on WhatsApp"
+}

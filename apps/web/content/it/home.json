@@ -9,9 +9,9 @@
     "cta": "Scopri tutti i prodotti",
     "href": "/it/collections/all",
     "photo": {
-      "src": "/photos/t6-pendants.webp",
-      "alt": "La Rodin Coil T6 illuminata di rosa e verde, con tre pendenti rosa, viola e turchese",
-      "width": 1112,
+      "src": "/photos/t6-pendants-violet.webp",
+      "alt": "La Bobina Rodin T6 illuminata di viola e turchese, con tre pendenti lime, magenta e ciano",
+      "width": 1207,
       "height": 1500
     },
     "rangeLabel": "Categorie di prodotti",
@@ -64,7 +64,7 @@
     ]
   },
   "feature": {
-    "model": "Modello 3D della Rodin Coil T6, illuminata dai suoi LED.",
+    "alt": "La Bobina Rodin T6, filo di rame su ametista e lapislazzuli, con i LED che cambiano lentamente colore.",
     "title": "Bobina Rodin T6, Akasha Core",
     "text": "Filo di rame avvolto secondo lo schema Rodin su celle di ametista e lapislazzuli grezzi. I LED integrati illuminano i cristalli in qualsiasi colore e l’app Akasha Core offre 370 programmi per rilassamento, sonno, meditazione e cromoterapia.",
     "facts": [
@@ -91,13 +91,7 @@
     ],
     "price": 13000,
     "cta": "Scopri la T6",
-    "href": "/it/products/rodin-coil-t6-akasha-core",
-    "photo": {
-      "src": "/photos/t6-pink-green.webp",
-      "alt": "La Bobina Rodin T6 illuminata di rosa e verde, filo di rame su ametista e lapislazzuli",
-      "width": 897,
-      "height": 1400
-    }
+    "href": "/it/products/rodin-coil-t6-akasha-core"
   },
   "handmade": {
     "title": "Fatta a mano",

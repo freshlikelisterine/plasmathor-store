@@ -1,0 +1,33 @@
+{
+  "quantity": "Quantità",
+  "decrease": "Meno",
+  "increase": "Più",
+  "add": "Aggiungi al carrello",
+  "added": "Aggiunto al carrello",
+  "options": "Questo prodotto è disponibile in più varianti. Ti aiutiamo a scegliere al telefono o su WhatsApp.",
+  "optionsCta": "Scrivici su WhatsApp",
+  "optionsHref": "https://wa.me/40766320211",
+  "perks": [
+    {
+      "icon": "globe",
+      "text": "Spedizione in Romania e all’estero"
+    },
+    {
+      "icon": "return",
+      "text": "Reso entro 14 giorni",
+      "href": "/it/returns"
+    },
+    {
+      "icon": "shield",
+      "text": "Garanzia legale di 2 anni",
+      "href": "/it/warranty"
+    }
+  ],
+  "related": "Dalla stessa categoria",
+  "pairs": "Si abbina a",
+  "showroom": "Guardala accesa nello showroom di Bucarest",
+  "showroomHref": "/it#showroom-title",
+  "details": "Dettagli",
+  "detailsAsk": "Domande prima di ordinare?",
+  "detailsCta": "Scrivici su WhatsApp"
+}

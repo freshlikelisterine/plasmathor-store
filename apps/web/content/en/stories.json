@@ -1,0 +1,28 @@
+{
+  "_note": "The story under a product page's buy area, per product handle. Every part is optional: a part shows only when it is here.",
+  "rodin-coil-t6-akasha-core": {
+    "showroom": true,
+    "summary": "Copper wire over amethyst and lapis lazuli, lit from within in any colour. 20 cm across.",
+    "mood": {
+      "image": "/photos/t6-rainbow-slate.webp",
+      "width": 1376,
+      "height": 768,
+      "alt": "Rodin Coil T6 lit in rainbow colours on a slate base",
+      "line": "A sculpture of copper and crystal that fills the room with light."
+    },
+    "handmade": "Every T6 is put together by hand, from the first crystal to the base.",
+    "light": ["Violet", "Blue", "Green", "Magenta", "Rainbow"],
+    "details": [
+      { "label": "Diameter", "value": "20 cm" },
+      { "label": "Crystals", "value": "Raw amethyst and lapis lazuli, set in resin" },
+      { "label": "Winding", "value": "Copper wire in the Rodin pattern" },
+      { "label": "Light", "value": "Built-in LEDs, any colour" },
+      { "label": "Control", "value": "Akasha Core app on a phone or tablet, 370 programs" },
+      { "label": "Coils", "value": "3: two work together, one on its own" },
+      { "label": "Coil impedance", "value": "5 Ω" },
+      { "label": "Signal power", "value": "50 W" },
+      { "label": "Sold separately", "value": "Tripod, case, Plasma Core Vial" }
+    ],
+    "pairs": ["plasma-core-vial", "pyramid-a-new-earth", "pyramid-thor-amethyst", "pendant-magenta"]
+  }
+}

@@ -9,9 +9,9 @@
     "cta": "Vezi toate produsele",
     "href": "/ro/collections/all",
     "photo": {
-      "src": "/photos/t6-pendants.webp",
-      "alt": "Rodin Coil T6 luminată în roz și verde, cu trei pandantive în roz, violet și turcoaz",
-      "width": 1112,
+      "src": "/photos/t6-pendants-violet.webp",
+      "alt": "Bobina Rodin T6 luminată violet și turcoaz, cu trei pandantive verde lime, magenta și cyan",
+      "width": 1207,
       "height": 1500
     },
     "rangeLabel": "Categorii de produse",
@@ -64,7 +64,7 @@
     ]
   },
   "feature": {
-    "model": "Model 3D al bobinei Rodin Coil T6, luminată de LED-uri.",
+    "alt": "Bobina Rodin T6, sârmă de cupru peste ametist și lapis lazuli, cu LED-uri care își schimbă încet culoarea.",
     "title": "Bobina Rodin T6, Akasha Core",
     "text": "Sârmă de cupru înfășurată după modelul Rodin, peste celule cu ametist și lapis lazuli brut. LED-urile integrate luminează cristalele în orice culoare, iar aplicația Akasha Core are 370 de programe pentru relaxare, somn, meditație și cromoterapie.",
     "facts": [
@@ -91,13 +91,7 @@
     ],
     "price": 13000,
     "cta": "Vezi T6",
-    "href": "/ro/products/rodin-coil-t6-akasha-core",
-    "photo": {
-      "src": "/photos/t6-pink-green.webp",
-      "alt": "Bobina Rodin T6 luminată roz și verde, sârmă de cupru peste ametist și lapis lazuli",
-      "width": 897,
-      "height": 1400
-    }
+    "href": "/ro/products/rodin-coil-t6-akasha-core"
   },
   "handmade": {
     "title": "Lucrată de mână",

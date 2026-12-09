@@ -1,0 +1,33 @@
+{
+  "quantity": "Cantitate",
+  "decrease": "Mai puțin",
+  "increase": "Mai mult",
+  "add": "Adaugă în coș",
+  "added": "Adăugat în coș",
+  "options": "Produsul are mai multe variante. Ți-o alegem împreună la telefon sau pe WhatsApp.",
+  "optionsCta": "Scrie-ne pe WhatsApp",
+  "optionsHref": "https://wa.me/40766320211",
+  "perks": [
+    {
+      "icon": "globe",
+      "text": "Livrare în toată România și în străinătate"
+    },
+    {
+      "icon": "return",
+      "text": "Retur în 14 zile",
+      "href": "/ro/returns"
+    },
+    {
+      "icon": "shield",
+      "text": "Garanție legală de 2 ani",
+      "href": "/ro/warranty"
+    }
+  ],
+  "related": "Din aceeași categorie",
+  "pairs": "Se potrivește cu",
+  "showroom": "Vezi-o aprinsă în showroom-ul din București",
+  "showroomHref": "/ro#showroom-title",
+  "details": "Detalii",
+  "detailsAsk": "Ai întrebări înainte să comanzi?",
+  "detailsCta": "Scrie-ne pe WhatsApp"
+}

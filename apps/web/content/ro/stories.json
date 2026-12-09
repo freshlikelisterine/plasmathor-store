@@ -1,0 +1,28 @@
+{
+  "_note": "The story under a product page's buy area, per product handle. Every part is optional: a part shows only when it is here.",
+  "rodin-coil-t6-akasha-core": {
+    "showroom": true,
+    "summary": "Sârmă de cupru peste ametist și lapis lazuli, luminată din interior în orice culoare. 20 cm diametru.",
+    "mood": {
+      "image": "/photos/t6-rainbow-slate.webp",
+      "width": 1376,
+      "height": 768,
+      "alt": "Rodin Coil T6 luminată în culorile curcubeului, pe o placă de ardezie",
+      "line": "O sculptură din cupru și cristal care umple camera de lumină."
+    },
+    "handmade": "Fiecare T6 se asamblează manual, de la primul cristal până la bază.",
+    "light": ["Violet", "Albastru", "Verde", "Magenta", "Curcubeu"],
+    "details": [
+      { "label": "Diametru", "value": "20 cm" },
+      { "label": "Cristale", "value": "Ametist și lapis lazuli brut, în rășină" },
+      { "label": "Înfășurare", "value": "Sârmă de cupru după modelul Rodin" },
+      { "label": "Lumină", "value": "LED-uri integrate, orice culoare" },
+      { "label": "Control", "value": "Aplicația Akasha Core pe telefon sau tabletă, 370 de programe" },
+      { "label": "Bobine", "value": "3: două lucrează împreună, una separat" },
+      { "label": "Impedanța bobinei", "value": "5 Ω" },
+      { "label": "Puterea semnalului", "value": "50 W" },
+      { "label": "Se vând separat", "value": "Trepied, husă, Plasma Core Vial" }
+    ],
+    "pairs": ["plasma-core-vial", "pyramid-a-new-earth", "pyramid-thor-amethyst", "pendant-magenta"]
+  }
+}

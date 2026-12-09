@@ -1,0 +1,28 @@
+{
+  "_note": "The story under a product page's buy area, per product handle. Every part is optional: a part shows only when it is here.",
+  "rodin-coil-t6-akasha-core": {
+    "showroom": true,
+    "summary": "Filo di rame su ametista e lapislazzuli, illuminata dall’interno in qualsiasi colore. 20 cm di diametro.",
+    "mood": {
+      "image": "/photos/t6-rainbow-slate.webp",
+      "width": 1376,
+      "height": 768,
+      "alt": "Rodin Coil T6 illuminata con i colori dell’arcobaleno su una base di ardesia",
+      "line": "Una scultura di rame e cristallo che riempie la stanza di luce."
+    },
+    "handmade": "Ogni T6 viene assemblata a mano, dal primo cristallo alla base.",
+    "light": ["Viola", "Blu", "Verde", "Magenta", "Arcobaleno"],
+    "details": [
+      { "label": "Diametro", "value": "20 cm" },
+      { "label": "Cristalli", "value": "Ametista e lapislazzuli grezzi, in resina" },
+      { "label": "Avvolgimento", "value": "Filo di rame secondo lo schema Rodin" },
+      { "label": "Luce", "value": "LED integrati, qualsiasi colore" },
+      { "label": "Controllo", "value": "App Akasha Core su telefono o tablet, 370 programmi" },
+      { "label": "Bobine", "value": "3: due lavorano insieme, una da sola" },
+      { "label": "Impedenza della bobina", "value": "5 Ω" },
+      { "label": "Potenza del segnale", "value": "50 W" },
+      { "label": "Venduti a parte", "value": "Treppiede, custodia, Plasma Core Vial" }
+    ],
+    "pairs": ["plasma-core-vial", "pyramid-a-new-earth", "pyramid-thor-amethyst", "pendant-magenta"]
+  }
+}

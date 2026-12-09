@@ -56,8 +56,7 @@ export type HomeContent = {
     price: number;
     cta: string;
     href: string;
-    photo: Photo; // shown until the 3D coil has loaded, and instead of it without WebGL
-    model: string; // accessible name of the 3D coil
+    alt: string; // describes the T6 whose light changes colour (components/CoilColours)
   };
   // One row of real products per line; `products` are handles in content/catalog.json.
   rows: { title: string; viewAll: string; href: string; products: string[] }[];
@@ -187,6 +186,116 @@ export async function getCollection(locale: Locale, slug: string): Promise<Colle
     : [];
 
   return { id: def.id, ...t.collections[def.id], products, family, t };
+}
+
+// Product pages: one per catalogue entry, at the same handle in every language.
+export type ProductText = {
+  quantity: string;
+  decrease: string;
+  increase: string;
+  add: string;
+  added: string;
+  options: string; // products with options, until their options are on the page: help by phone or WhatsApp
+  optionsCta: string;
+  optionsHref: string;
+  perks: { icon: string; text: string; href?: string }[];
+  related: string;
+  pairs: string; // heading of the hand-picked row ("Goes well with")
+  showroom: string;
+  showroomHref: string;
+  details: string;
+  detailsAsk: string;
+  detailsCta: string;
+};
+
+// The story told under the buy area: content/<locale>/stories.json, per handle. Every part is optional and a
+// section shows only when its part is there, so a product with no story gets the plain page.
+type StoryEntry = {
+  showroom?: boolean; // link to the Bucharest showroom under the buy area
+  summary?: string;
+  mood?: { image: string; width: number; height: number; alt: string; line: string };
+  handmade?: string; // the intro line; title and the three steps come from the home page
+  light?: string[]; // names of the five T6 light colours; the app texts come from the home page
+  details?: { label: string; value: string }[];
+  pairs?: string[]; // handles
+};
+export type ProductStory = {
+  showroom?: boolean;
+  summary?: string;
+  mood?: StoryEntry["mood"];
+  handmade?: { title: string; text: string; items: HomeContent["handmade"]["items"] };
+  light?: { colours: string[]; app: HomeContent["app"] };
+  details?: StoryEntry["details"];
+};
+export type ProductPage = {
+  product: Product;
+  category: { title: string; href: string };
+  categoryText: string;
+  related: Product[]; // the story's pairs if it has them, else same category first, then its siblings; at most four
+  paired: boolean; // related = the story's hand-picked pairs
+  story: ProductStory;
+  service: HomeContent["service"];
+  t: ProductText;
+  shop: CollectionsText;
+};
+
+const productText: Record<Locale, () => Promise<{ default: ProductText }>> = {
+  ro: () => import("@/content/ro/product.json"),
+  en: () => import("@/content/en/product.json"),
+  it: () => import("@/content/it/product.json"),
+};
+
+const stories: Record<Locale, () => Promise<{ default: Record<string, StoryEntry | string> }>> = {
+  ro: () => import("@/content/ro/stories.json"),
+  en: () => import("@/content/en/stories.json"),
+  it: () => import("@/content/it/stories.json"),
+};
+
+export async function getProductHandles(): Promise<string[]> {
+  return (await catalog()).map(([handle]) => handle);
+}
+
+export async function getProductPage(locale: Locale, handle: string): Promise<ProductPage | null> {
+  const [entries, defs, t, shop, storyFile, homeText] = await Promise.all([
+    catalog(),
+    collectionDefs(),
+    productText[locale](),
+    getShopText(locale),
+    stories[locale](),
+    getHome(locale),
+  ]);
+  const entry = entries.find(([h]) => h === handle);
+  if (!entry) return null;
+  const p = entry[1];
+  const def = defs.find((c) => c.id === p.category)!;
+  const parent = defs.find((c) => c.children?.includes(def.id));
+  const raw = storyFile.default[handle];
+  const st: StoryEntry = typeof raw === "object" ? raw : {};
+  const sellable = ([h, e]: [string, CatalogEntry]) => h !== handle && !e.soldOut;
+  const pairs = (st.pairs ?? []).flatMap((h) => entries.filter((e) => e[0] === h && sellable(e)));
+  const order = [def.id, ...(parent?.children ?? []).filter((id) => id !== def.id)];
+  const related = (pairs.length ? pairs : order.flatMap((id) => entries.filter((e) => e[1].category === id && sellable(e))))
+    .slice(0, 4)
+    .map(([h, e]) => toProduct(locale, h, e));
+  const { handmade, app } = homeText;
+  return {
+    product: toProduct(locale, handle, p),
+    category: { title: shop.collections[def.id].title, href: `/${locale}/collections/${def.slug[locale]}` },
+    categoryText: shop.collections[def.id].text,
+    related,
+    paired: pairs.length > 0,
+    story: {
+      showroom: st.showroom,
+      summary: st.summary,
+      mood: st.mood,
+      handmade: st.handmade ? { title: handmade.title, text: st.handmade, items: handmade.items } : undefined,
+      light: st.light ? { colours: st.light, app } : undefined,
+      details: st.details,
+    },
+    service: homeText.service,
+    t: t.default,
+    shop,
+  };
 }
 
 // The cart drawer: its labels, and every product it may hold (name, price, photo), so a saved cart always

@@ -9,9 +9,9 @@
     "cta": "Shop all products",
     "href": "/en/collections/all",
     "photo": {
-      "src": "/photos/t6-pendants.webp",
-      "alt": "The Rodin Coil T6 lit pink and green, with three pendants in pink, violet and turquoise",
-      "width": 1112,
+      "src": "/photos/t6-pendants-violet.webp",
+      "alt": "The Rodin Coil T6 lit violet and turquoise, with three pendants in lime, magenta and cyan",
+      "width": 1207,
       "height": 1500
     },
     "rangeLabel": "Product categories",
@@ -64,7 +64,7 @@
     ]
   },
   "feature": {
-    "model": "3D model of the Rodin Coil T6, lit by its LEDs.",
+    "alt": "The Rodin Coil T6, copper wire over amethyst and lapis lazuli, its LEDs slowly changing colour.",
     "title": "Rodin Coil T6, Akasha Core",
     "text": "Copper wire wound in the Rodin pattern over cells of raw amethyst and lapis lazuli. Built-in LEDs light the crystals in any colour, and the Akasha Core app holds 370 programs for relaxation, sleep, meditation and chromotherapy.",
     "facts": [
@@ -91,13 +91,7 @@
     ],
     "price": 13000,
     "cta": "See the T6",
-    "href": "/en/products/rodin-coil-t6-akasha-core",
-    "photo": {
-      "src": "/photos/t6-pink-green.webp",
-      "alt": "The Rodin Coil T6 lit pink and green, copper wire over amethyst and lapis lazuli",
-      "width": 897,
-      "height": 1400
-    }
+    "href": "/en/products/rodin-coil-t6-akasha-core"
   },
   "handmade": {
     "title": "Made by hand",

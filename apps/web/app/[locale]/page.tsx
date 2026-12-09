@@ -6,7 +6,7 @@ import { isLocale } from "@/lib/i18n";
 import { getHome, getProducts, getShopText } from "@/lib/content";
 import { formatLei } from "@/lib/format";
 import { SwipeRow } from "@/components/SwipeRow";
-import { Coil3D } from "@/components/Coil3D";
+import { CoilColours } from "@/components/CoilColours";
 import { Arrow, Chat } from "@/components/Icons";
 import { ProductCard } from "@/components/ProductCard";
 import { ServiceStrip } from "@/components/ServiceStrip";
@@ -68,7 +68,7 @@ export default async function Home({ params }: Props) {
 
   return (
     <main>
-      {/* Split hero: words on the left; on the right the lit T6 with three pendants, in a wash of the pendant colours,
+      {/* Split hero: words on the left; on the right the lit T6 with three pendants, blended into a wash of their colours,
           which runs off the top and right edges of the page. Phones: stacked. */}
       <section className={s.hero}>
         <div className={s.copy}>
@@ -98,7 +98,7 @@ export default async function Home({ params }: Props) {
       {/* The hero product on a dark band, so its LEDs glow: the 3D coil (store photo until it loads) on one side, facts, price and one button on the other. */}
       <section className={s.feature} aria-labelledby="feature-title">
         <div className={s.featureVisual}>
-          <Coil3D photo={feature.photo} sizes="(max-width: 899px) 15rem, 22rem" label={feature.model} />
+          <CoilColours alt={feature.alt} sizes="(max-width: 899px) 17rem, 26rem" />
         </div>
         <div className={s.featureCopy}>
           <h2 id="feature-title" className={s.featureTitle}>

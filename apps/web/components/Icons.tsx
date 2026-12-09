@@ -64,6 +64,17 @@ export function Return({ className }: { className?: string }) {
   );
 }
 
+export function Shield({ className }: { className?: string }) {
+  return (
+    <svg className={className} viewBox="0 0 24 24" width="1.5em" height="1.5em" aria-hidden="true" focusable="false">
+      <g {...line}>
+        <path d="M12 3.5 5 6v5.5c0 4.2 2.9 7.6 7 9 4.1-1.4 7-4.8 7-9V6l-7-2.5Z" />
+        <path d="m9 12 2.2 2.2L15.2 10" />
+      </g>
+    </svg>
+  );
+}
+
 export function Card({ className }: { className?: string }) {
   return (
     <svg className={className} viewBox="0 0 24 24" width="1.5em" height="1.5em" aria-hidden="true" focusable="false">
