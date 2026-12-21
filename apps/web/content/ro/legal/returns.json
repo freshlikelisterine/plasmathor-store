@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "title": "Retururi și retragerea din contract | PlasmaThor",
+    "description": "Te poți răzgândi în 14 zile de la primirea produsului. Cum anunți retragerea, cum trimiți produsul înapoi și când primești banii."
+  },
+  "title": "Retururi și retragerea din contract",
+  "intro": "Ca persoană fizică, te poți retrage din contract în 14 zile, fără să spui de ce și fără penalități (OUG 34/2014).",
+  "updatedLabel": "Actualizat la",
+  "updated": "2026-12-07",
+  "tocLabel": "Pe această pagină",
+  "sections": [
+    {
+      "id": "termen",
+      "title": "Termenul de 14 zile",
+      "blocks": [
+        "Cele 14 zile încep din ziua în care tu, sau o persoană desemnată de tine (alta decât curierul), primești produsul. Dacă o comandă vine în mai multe colete, termenul curge de la primirea ultimului. Te poți retrage și înainte să primești coletul.",
+        "Ajunge să ne trimiți declarația de retragere înainte să treacă cele 14 zile."
+      ]
+    },
+    {
+      "id": "cum",
+      "title": "Cum anunți retragerea",
+      "blocks": [
+        {
+          "list": [
+            "Online, în două minute: [retrage-te din contract aici](/ro/withdrawal). Îți trimitem imediat pe e-mail confirmarea primirii.",
+            "Prin e-mail la [contact@plasmathor.ro](mailto:contact@plasmathor.ro), cu [formularul tip](/ro/withdrawal#formular) sau cu orice mesaj clar că vrei să renunți la comandă.",
+            "Prin poștă, la Davinci Security SRL, Str. Carei nr. 1, B.A11, Sector 2, București."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trimitere",
+      "title": "Trimiterea produsului înapoi",
+      "blocks": [
+        "Trimite produsul în cel mult 14 zile de la data la care ne-ai anunțat retragerea. Adresa de retur ți-o dăm în confirmarea retragerii. Împachetează-l bine, de preferat în ambalajul original, ca să nu se strice pe drum.",
+        "Costul transportului înapoi îl plătești tu. Când produsul are un defect sau ți-am trimis alt produs decât cel comandat, transportul îl plătim noi."
+      ]
+    },
+    {
+      "id": "bani",
+      "title": "Când primești banii",
+      "blocks": [
+        "Îți returnăm toate sumele plătite, inclusiv costul livrării standard către tine, în cel mult 14 zile de la data la care am primit declarația de retragere. Dacă ai ales o livrare mai scumpă decât cea standard, diferența nu se returnează.",
+        "Folosim aceeași metodă de plată ca la comandă. Dacă ai plătit ramburs, îți trimitem banii prin transfer bancar, în contul pe care ni-l dai. Putem amâna plata până primim produsul înapoi sau până ne arăți dovada că l-ai expediat, oricare are loc primul."
+      ]
+    },
+    {
+      "id": "stare",
+      "title": "Starea produsului",
+      "blocks": [
+        "Poți desface coletul și te poți uita la produs cum ai face-o într-un magazin. Dacă îl folosești mai mult decât e nevoie ca să-i verifici natura, caracteristicile și funcționarea, răspunzi pentru scăderea valorii lui."
+      ]
+    },
+    {
+      "id": "exceptii",
+      "title": "Când nu te poți retrage",
+      "blocks": [
+        {
+          "list": [
+            "Produse sigilate care nu pot fi returnate din motive de protecție a sănătății sau de igienă, dacă au fost desigilate după livrare. Pagina produsului spune când este cazul.",
+            "Produse făcute după indicațiile tale sau personalizate pentru tine."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defect",
+      "title": "Produs defect sau greșit",
+      "blocks": [
+        "Un defect nu se tratează ca retur, ci prin garanția legală de 2 ani: reparația sau înlocuirea sunt gratuite, inclusiv transportul. Vezi [Garanție](/ro/warranty)."
+      ]
+    }
+  ]
+}

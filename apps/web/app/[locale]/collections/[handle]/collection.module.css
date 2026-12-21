@@ -1,0 +1,80 @@
+/* Category page: title band on the tint (like the legal pages), then the products on white. */
+.head {
+  padding: 8rem var(--gutter) 2.5rem;
+  background: var(--tint);
+}
+
+.title {
+  font-size: clamp(2rem, 4.5vw, 3rem);
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.text {
+  max-width: 40rem;
+  margin-top: 1rem;
+  font-size: 1.0625rem;
+  color: var(--muted-light);
+}
+
+/* The category's family: one line of pills that scrolls sideways on phones, the current one filled. */
+.chips {
+  display: flex;
+  gap: 0.5rem;
+  margin: 1.75rem calc(-1 * var(--gutter)) 0;
+  padding: 0 var(--gutter) 0.25rem;
+  list-style: none;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.chips::-webkit-scrollbar {
+  display: none;
+}
+
+.chips li {
+  flex: none;
+}
+
+.chip {
+  display: block;
+  padding: 0.5rem 1rem;
+  border: 1px solid rgb(28 26 29 / 0.12);
+  border-radius: 999px;
+  background: var(--white);
+  font-size: 0.9375rem;
+  color: var(--ink);
+  text-decoration: none;
+  transition: border-color 0.2s, color 0.2s;
+}
+
+.chip:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.chip[aria-current="page"] {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: #fff;
+}
+
+.products {
+  padding: 2.5rem var(--gutter) 5rem;
+}
+
+/* Desktop: the see-through sticky bar lies over the tint, as on the home page. Chips wrap instead of scrolling. */
+@media (min-width: 1200px) {
+  .head {
+    margin-top: -4.75rem;
+    padding-top: calc(4.75rem + 4.5rem);
+  }
+
+  .chips {
+    flex-wrap: wrap;
+    margin-inline: 0;
+    padding-inline: 0;
+    overflow: visible;
+  }
+}

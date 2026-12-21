@@ -1,0 +1,82 @@
+{
+  "home": "PlasmaThor, pagina principală",
+  "open": "Deschide meniul",
+  "close": "Închide meniul",
+  "language": "Limba",
+  "main": "Navigare principală",
+  "whatsapp": {
+    "label": "Scrie-ne pe WhatsApp",
+    "href": "https://wa.me/40766320211"
+  },
+  "sub": "Subcategorii",
+  "items": [
+    {
+      "label": "Produse plasmatice",
+      "href": "/ro/collections/produse-plasmatice",
+      "children": [
+        {
+          "label": "Bobine Rodin",
+          "href": "/ro/collections/bobine-rodin-coil"
+        },
+        {
+          "label": "Piramide plasmatice",
+          "href": "/ro/collections/piramide-terapeutice"
+        },
+        {
+          "label": "Pandantive",
+          "href": "/ro/collections/pandative-plasmatice"
+        },
+        {
+          "label": "Brățări",
+          "href": "/ro/collections/bratari-plasmatice"
+        },
+        {
+          "label": "Fiole",
+          "href": "/ro/collections/fiole-plasmatice"
+        },
+        {
+          "label": "Statuete",
+          "href": "/ro/collections/statuete-armonizatoare"
+        },
+        {
+          "label": "Comprese",
+          "href": "/ro/collections/comprese-plasmatice"
+        },
+        {
+          "label": "Tablouri",
+          "href": "/ro/collections/tablouri-plasmatice"
+        }
+      ]
+    },
+    {
+      "label": "Împământare",
+      "href": "/ro/collections/produse-impamantare"
+    },
+    {
+      "label": "Generatoare",
+      "href": "/ro/collections/generatoare",
+      "children": [
+        {
+          "label": "Hidrogen",
+          "href": "/ro/collections/generatoare-cu-hidrogen"
+        },
+        {
+          "label": "Ozon",
+          "href": "/ro/collections/generatoare-ozon"
+        }
+      ]
+    },
+    {
+      "label": "Despre noi",
+      "href": "/ro/despre-noi"
+    },
+    {
+      "label": "Video și podcasturi",
+      "href": "/ro/video"
+    },
+    {
+      "label": "Contact",
+      "href": "/ro/contact"
+    }
+  ]
+}

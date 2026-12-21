@@ -1,0 +1,64 @@
+/* The bar that follows the scroll on a product page: white, blurred, pinned to the bottom edge. */
+.bar {
+  position: fixed;
+  inset: auto 0 0;
+  z-index: 15;
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.6rem var(--gutter) max(0.6rem, env(safe-area-inset-bottom));
+  background: rgb(255 255 255 / 0.92);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 -1px 0 rgb(28 26 29 / 0.08), 0 -12px 30px -18px rgb(28 26 29 / 0.25);
+  color: var(--ink);
+  transform: translateY(110%);
+  transition: transform 0.35s ease;
+}
+
+.bar[data-shown="true"] {
+  transform: none;
+}
+
+.photo {
+  flex: none;
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+
+/* Phones: the name gives way, price and button stay. */
+.name {
+  display: none;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font-size: 0.9375rem;
+}
+
+.price {
+  margin-left: auto;
+  font-size: 1rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.add {
+  composes: button from "./Button.module.css";
+  flex: none;
+  padding: 0.75rem 1.4rem;
+  font-size: 0.9375rem;
+}
+
+@media (min-width: 700px) {
+  .name {
+    display: block;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bar {
+    transition: none;
+  }
+}

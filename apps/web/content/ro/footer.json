@@ -1,0 +1,98 @@
+{
+  "label": "Subsolul site-ului",
+  "tagline": "Obiecte din cupru, cristale și lumină pentru relaxare, meditație și echilibru.",
+  "contact": {
+    "phone": "+40 766 320 211",
+    "phoneHref": "tel:+40766320211",
+    "email": "contact@plasmathor.ro",
+    "hours": "Luni - vineri, 8:00 - 16:00",
+    "showroom": "Showroom în București, vizite cu programare."
+  },
+  "columns": [
+    {
+      "title": "Magazin",
+      "links": [
+        {
+          "label": "Bobine Rodin",
+          "href": "/ro/collections/bobine-rodin-coil"
+        },
+        {
+          "label": "Piramide plasmatice",
+          "href": "/ro/collections/piramide-terapeutice"
+        },
+        {
+          "label": "Pandantive",
+          "href": "/ro/collections/pandative-plasmatice"
+        },
+        {
+          "label": "Brățări",
+          "href": "/ro/collections/bratari-plasmatice"
+        },
+        {
+          "label": "Generatoare",
+          "href": "/ro/collections/generatoare"
+        },
+        {
+          "label": "Împământare",
+          "href": "/ro/collections/produse-impamantare"
+        },
+        {
+          "label": "Toate produsele",
+          "href": "/ro/collections/all"
+        }
+      ]
+    },
+    {
+      "title": "PlasmaThor",
+      "links": [
+        {
+          "label": "Despre noi",
+          "href": "/ro/about"
+        },
+        {
+          "label": "Video și podcasturi",
+          "href": "/ro/videos"
+        },
+        {
+          "label": "Contact",
+          "href": "/ro/contact"
+        }
+      ]
+    },
+    {
+      "title": "Comenzi",
+      "links": [
+        {
+          "label": "Termeni și condiții",
+          "href": "/ro/terms"
+        },
+        {
+          "label": "Retururi",
+          "href": "/ro/returns"
+        },
+        {
+          "label": "Garanție",
+          "href": "/ro/warranty"
+        },
+        {
+          "label": "Retrage-te din contract aici",
+          "href": "/ro/withdrawal"
+        },
+        {
+          "label": "Confidențialitate",
+          "href": "/ro/privacy"
+        },
+        {
+          "label": "Cookie-uri",
+          "href": "/ro/cookies"
+        }
+      ]
+    }
+  ],
+  "company": "SC Davinci Security SRL, CUI RO31449272, J40/4290/2013, Str. Carei nr. 1, B.A11, Sector 2, București",
+  "language": "Limba",
+  "sal": {
+    "alt": "ANPC – Soluționarea alternativă a litigiilor",
+    "href": "https://reclamatiisal.anpc.ro/"
+  }
+}

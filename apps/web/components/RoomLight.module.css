@@ -1,0 +1,138 @@
+/* The lit room: phones have the photo on top, melting into the black with the words under it; from 900px the photo
+   takes the right four fifths of the band and the words lie on its dark left side. */
+.room {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  background: var(--black);
+  color: #f3eef2;
+}
+
+.photos {
+  position: relative;
+  aspect-ratio: 1 / 0.95;
+}
+
+.photos::after {
+  content: "";
+  position: absolute;
+  z-index: 3;
+  inset: 0;
+  background: linear-gradient(0deg, var(--black), rgb(11 10 12 / 0) 38%);
+}
+
+/* The chosen photo fades in over the one before, so the room never goes dark in between. */
+.photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+}
+
+.photo[data-state="prev"] {
+  z-index: 1;
+  opacity: 1;
+}
+
+.photo[data-state="cur"] {
+  z-index: 2;
+  opacity: 1;
+  transition: opacity 0.9s ease;
+}
+
+.copy {
+  position: relative;
+  z-index: 4;
+  display: grid;
+  justify-items: start;
+  gap: 1.6rem;
+  padding: 0 var(--gutter) 4rem;
+}
+
+.picker {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.label {
+  margin-bottom: 0.9rem;
+  padding: 0;
+  font-size: 0.9375rem;
+  color: rgb(255 255 255 / 0.72);
+}
+
+.dots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.dot {
+  position: relative;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 50%;
+  background: var(--dot);
+  cursor: pointer;
+  transition: box-shadow 0.25s;
+}
+
+.dot input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.dot:hover {
+  box-shadow: 0 0 1.4rem var(--dot);
+}
+
+.dot:has(input:checked) {
+  box-shadow:
+    0 0 0 3px var(--black),
+    0 0 0 5px #fff,
+    0 0 1.8rem 4px var(--dot);
+}
+
+.dot:has(input:focus-visible) {
+  outline: 2px solid #fff;
+  outline-offset: 7px;
+}
+
+@media (min-width: 900px) {
+  .room {
+    display: grid;
+    align-items: center;
+    min-height: 48rem;
+  }
+
+  .photos {
+    position: absolute;
+    inset: 0 0 0 auto;
+    width: 80%;
+    aspect-ratio: auto;
+  }
+
+  .photos::after {
+    background: linear-gradient(90deg, var(--black), rgb(11 10 12 / 0.7) 24%, rgb(11 10 12 / 0) 52%);
+  }
+
+  .copy {
+    gap: 1.9rem;
+    padding-block: 4.5rem;
+  }
+
+  .copy > * {
+    max-width: min(27rem, 38vw);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .photo[data-state="cur"] {
+    transition: none;
+  }
+}

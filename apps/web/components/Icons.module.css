@@ -1,0 +1,27 @@
+.arrow {
+  flex: none;
+  overflow: visible;
+}
+
+.shaft {
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.head {
+  transition: transform 0.2s ease;
+}
+
+:is(a, button):is(:hover, :focus-visible) .shaft {
+  opacity: 1;
+}
+
+:is(a, button):is(:hover, :focus-visible) .head {
+  transform: translateX(3px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .head {
+    transition: none;
+  }
+}

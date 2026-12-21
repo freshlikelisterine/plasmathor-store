@@ -1,0 +1,23 @@
+{
+  "title": "Coșul tău",
+  "open": "Coș",
+  "close": "Închide coșul",
+  "count": {
+    "one": "{n} produs",
+    "few": "{n} produse",
+    "other": "{n} de produse"
+  },
+  "empty": "Coșul e gol.",
+  "emptyCta": "Vezi produsele",
+  "add": "Adaugă în coș",
+  "added": "Adăugat în coș",
+  "remove": "Elimină",
+  "quantity": "Cantitate",
+  "decrease": "Mai puțin",
+  "increase": "Mai mult",
+  "subtotal": "Subtotal",
+  "shipping": "Livrarea se calculează la finalizarea comenzii.",
+  "checkout": "Finalizează comanda",
+  "view": "Vezi coșul",
+  "dismiss": "Închide mesajul"
+}

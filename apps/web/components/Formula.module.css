@@ -1,0 +1,6 @@
+/* A subscript big enough to read, that does not push the line apart. */
+.sub {
+  font-size: 0.78em;
+  line-height: 0;
+  vertical-align: -0.22em;
+}

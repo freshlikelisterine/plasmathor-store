@@ -1,0 +1,67 @@
+/* Quantity pill and the store button side by side; the button takes the rest of the line. */
+.box {
+  display: flex;
+  gap: 0.75rem;
+  align-items: stretch;
+}
+
+.stepper {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  padding: 0 0.3rem;
+  border-radius: 999px;
+  background: #fff;
+  box-shadow: inset 0 0 0 1px rgb(28 26 29 / 0.14);
+}
+
+.stepper button {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: var(--ink);
+  cursor: pointer;
+  transition:
+    background-color 0.2s,
+    color 0.2s;
+}
+
+.stepper button:hover:not(:disabled) {
+  background: rgb(91 52 176 / 0.08);
+  color: var(--accent);
+}
+
+.stepper button:disabled {
+  color: rgb(28 26 29 / 0.25);
+  cursor: default;
+}
+
+.stepper output {
+  min-width: 1.75rem;
+  font-size: 1rem;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+
+.add {
+  composes: button from "./Button.module.css";
+  flex: 1;
+  justify-content: center;
+  border: 0;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* The tick only shows while the button reads "Added". */
+.check {
+  display: none;
+}
+
+.add[data-done="true"] .check {
+  display: block;
+}

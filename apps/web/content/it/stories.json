@@ -1,0 +1,1259 @@
+{
+  "_note": "The story under a product page's buy area, per product handle, or per family (colours without their own story use it). Every part is optional: a part shows only when it is here.",
+  "rodin-coil-t6-akasha-core": {
+    "showroom": true,
+    "summary": "Filo di rame su ametista e lapislazzuli, illuminata dall’interno in qualsiasi colore. 20 cm di diametro.",
+    "mood": {
+      "image": "/photos/t6-rainbow-slate.webp",
+      "width": 1376,
+      "height": 768,
+      "alt": "Rodin Coil T6 illuminata con i colori dell’arcobaleno su una base di ardesia",
+      "line": "Una scultura di rame e cristallo che riempie la stanza di luce."
+    },
+    "handmade": "Ogni T6 viene assemblata a mano, dal primo cristallo alla base.",
+    "light": [
+      "Viola",
+      "Blu",
+      "Verde",
+      "Magenta",
+      "Arcobaleno"
+    ],
+    "details": [
+      {
+        "label": "Diametro",
+        "value": "20 cm"
+      },
+      {
+        "label": "Cristalli",
+        "value": "Ametista e lapislazzuli grezzi, in resina"
+      },
+      {
+        "label": "Avvolgimento",
+        "value": "Filo di rame secondo lo schema Rodin"
+      },
+      {
+        "label": "Luce",
+        "value": "LED integrati, qualsiasi colore"
+      },
+      {
+        "label": "Controllo",
+        "value": "App Akasha Core su telefono o tablet, 370 programmi"
+      },
+      {
+        "label": "Bobine",
+        "value": "3: due lavorano insieme, una da sola"
+      },
+      {
+        "label": "Impedenza della bobina",
+        "value": "5 Ω"
+      },
+      {
+        "label": "Potenza del segnale",
+        "value": "50 W"
+      },
+      {
+        "label": "Venduti a parte",
+        "value": "Treppiede, custodia, Plasma Core Vial"
+      }
+    ],
+    "measure": "20 cm",
+    "pairs": [
+      "plasma-core-vial",
+      "pyramid-a-new-earth",
+      "pyramid-thor-amethyst",
+      "pendant-magenta"
+    ]
+  },
+  "rodin-pendant": {
+    "summary": "Una piccola bobina Rodin da indossare: filo di rame avvolto a mano su un toro di 44 mm, in dieci colori.",
+    "about": {
+      "title": "Una bobina Rodin da indossare",
+      "text": [
+        "La stessa forma a toro e lo stesso avvolgimento Rodin delle nostre bobine grandi, in una misura da portare ogni giorno. Ogni ciondolo è avvolto a mano con filo di rame.",
+        "Indossalo come gioiello, come simbolo da tenere con te, o tienilo vicino durante la meditazione e i momenti di quiete. Dieci colori, dal magenta acceso al nero: scegli il tuo, o uno da regalare."
+      ],
+      "image": "/photos/pendants/rodin-pendants-all-colours.webp",
+      "width": 1500,
+      "height": 1000,
+      "alt": "I ciondoli Rodin in tutti e dieci i colori"
+    },
+    "details": [
+      {
+        "label": "Diametro",
+        "value": "44 mm"
+      },
+      {
+        "label": "Corpo",
+        "value": "PLA atossico"
+      },
+      {
+        "label": "Avvolgimento",
+        "value": "Filo di rame, schema Rodin"
+      },
+      {
+        "label": "Lavorazione",
+        "value": "A mano"
+      },
+      {
+        "label": "Cordino",
+        "value": "Cordino nero con anello color rame"
+      },
+      {
+        "label": "Colori",
+        "value": "10"
+      },
+      {
+        "label": "Nella confezione",
+        "value": "Istruzioni d'uso"
+      }
+    ],
+    "measure": "44 mm",
+    "idea": {
+      "title": "L'idea alla base",
+      "text": [
+        "Il ciondolo PlasmaThor Rodin è più di un gioiello. È pensato come uno strumento di armonizzazione, ispirato a menti che hanno esplorato la struttura energetica dell'universo: un ponte tra conoscenza antica e teorie moderne, tra scienza e spiritualità.",
+        "La sua forma è il toro, il campo in cui l'energia scorre a spirale, dal centro verso l'esterno e ritorno. Il toro è legato al Fiore della Vita, antico simbolo di armonia presente in molte culture, che ricorda il legame tra tutti gli esseri viventi.",
+        "Il campo elettromagnetico del cuore è riconosciuto come il campo ritmico più forte prodotto dal corpo: avvolge ogni cellula e si estende per diversi metri, in ogni direzione. Per accoppiamento induttivo, questo campo interagisce e si armonizza con l'energia amplificata del ciondolo. Il ciondolo sostiene lo stato meditativo, l'equilibrio energetico dell'organismo e la crescita spirituale, e offre protezione energetica."
+      ],
+      "people": [
+        {
+          "name": "Nikola Tesla",
+          "text": "Visionario e inventore. Ci ha lasciato le sue idee su energia, frequenza e risonanza nell'universo."
+        },
+        {
+          "name": "Marko Rodin",
+          "text": "Con la matematica del vortice ha mostrato come l'energia si organizza in spirali e vortici. L'avvolgimento del ciondolo porta il suo nome."
+        },
+        {
+          "name": "Ken L. Wheeler",
+          "text": "Nel suo libro The Secret of the Magnet descrive come l'energia si manifesta nel mondo fisico."
+        }
+      ],
+      "note": "Un compagno per la meditazione, il rilassamento e l'equilibrio. Non è un dispositivo medico."
+    },
+    "pairs": [
+      "rodin-coil-t6-akasha-core",
+      "pendant-seed-of-life-silver",
+      "pendant-flower-of-life",
+      "pendant-tree-of-life"
+    ]
+  },
+  "seed-of-life-pendant": {
+    "summary": "Il simbolo dei sette cerchi su un ciondolo in acciaio inox marino da 40 mm, con plasma all'interno.",
+    "about": {
+      "title": "Sette cerchi, un inizio",
+      "text": [
+        "Il Seme della Vita è uno dei simboli fondamentali della geometria sacra: sette cerchi intrecciati che partono da un centro e si estendono in armonia verso l'esterno. Rappresenta l'inizio della creazione, l'unità e lo sviluppo della vita.",
+        "All'interno del ciondolo è integrata la tecnologia al plasma PlasmaThor, in un formato da portare vicino al corpo per tutto il giorno. È adatto a donne e uomini, in tre colori: argento, oro rosa e nero."
+      ],
+      "image": "/photos/pendants/seed-of-life-all-colours.webp",
+      "width": 1500,
+      "height": 1000,
+      "alt": "I ciondoli Seme della Vita in argento, oro rosa e nero"
+    },
+    "details": [
+      {
+        "label": "Diametro",
+        "value": "40 mm"
+      },
+      {
+        "label": "Materiale",
+        "value": "Acciaio inox marino, ipoallergenico"
+      },
+      {
+        "label": "Resiste a",
+        "value": "Corrosione, sudore, acqua salata"
+      },
+      {
+        "label": "Colori",
+        "value": "3"
+      },
+      {
+        "label": "Alimentazione",
+        "value": "Senza batterie, senza ricarica"
+      },
+      {
+        "label": "Da portare",
+        "value": "Ogni giorno, al collo"
+      },
+      {
+        "label": "Adatto a",
+        "value": "Donne e uomini"
+      }
+    ],
+    "measure": "40 mm",
+    "drawing": "seed",
+    "idea": {
+      "title": "L'idea alla base",
+      "text": [
+        "Nelle tradizioni spirituali il Seme della Vita è associato all'armonia e all'equilibrio, all'unità di corpo, mente e spirito, all'inizio di un nuovo ciclo e al legame tra l'uomo, la natura e l'Universo.",
+        "Viviamo circondati da telefoni cellulari, Wi-Fi, Bluetooth, reti 5G e altre fonti di campi elettromagnetici. Il ciondolo è pensato per l'armonia e l'equilibrio energetico personale in questo ambiente, a casa, al lavoro o in viaggio."
+      ],
+      "people": [
+        {
+          "name": "Radicamento e centratura",
+          "text": "Sostiene l'equilibrio energetico e una sensazione di stabilità durante la giornata."
+        },
+        {
+          "name": "Meditazione e rilassamento",
+          "text": "Accompagna la tua pratica quotidiana e sostiene la concentrazione e la presenza."
+        },
+        {
+          "name": "Sempre attivo",
+          "text": "Non richiede attivazione, batterie o ricarica. Il plasma non scade."
+        }
+      ],
+      "note": "Un accessorio per pratiche di benessere e armonizzazione energetica. Non è un dispositivo medico."
+    },
+    "pairs": [
+      "pendant-flower-of-life",
+      "pendant-tree-of-life",
+      "pendant-magenta",
+      "bracelet-black"
+    ]
+  },
+  "pendant-flower-of-life": {
+    "summary": "Il Fiore della Vita in oro su fondo verde. All'interno della cassa in acciaio marino: plasma liquido, tormalina nera e perline tachionizzate.",
+    "about": {
+      "title": "Lo schema da cui parte tutto",
+      "text": [
+        "Si crede che il Fiore della Vita rappresenti il ciclo della creazione: tutta la vita proviene da un'unica fonte, il cerchio al centro del disegno. È visto come un progetto di tutto ciò che esiste, dagli atomi ai pianeti.",
+        "Il ciondolo porta il simbolo sul davanti e il plasma all'interno. La cassa è in acciaio inox marino 316L ipoallergenico, fatta per durare tutta la vita. La catena è inclusa."
+      ],
+      "image": "/photos/pendants/flower-of-life-dark.webp",
+      "width": 1500,
+      "height": 1000,
+      "alt": "Il ciondolo Fiore della Vita su sfondo scuro"
+    },
+    "details": [
+      {
+        "label": "Diametro",
+        "value": "34 mm"
+      },
+      {
+        "label": "Spessore",
+        "value": "8 mm"
+      },
+      {
+        "label": "Cassa",
+        "value": "Acciaio inox marino 316L, ipoallergenico"
+      },
+      {
+        "label": "Plasma",
+        "value": "CO₂, ZnO, Ca e Mg, liquido"
+      },
+      {
+        "label": "Insieme al plasma",
+        "value": "Tormalina nera e perline tachionizzate"
+      },
+      {
+        "label": "Catena",
+        "value": "Inclusa"
+      },
+      {
+        "label": "Nella confezione",
+        "value": "Istruzioni in lingua romena"
+      }
+    ],
+    "measure": "34 mm",
+    "drawing": "flower",
+    "idea": {
+      "title": "Che cosa porta all'interno",
+      "text": [
+        "Il ciondolo è pensato come protettore personale, compatto ed elegante, contro le radiazioni EMF e 5G. Puoi usarlo anche nella meditazione o per riequilibrare i chakra.",
+        "La tecnologia al plasma si basa su principi simili a quelli dell'agopuntura. Il ciondolo emette in modo costante e naturale campi magnetici e gravitazionali per l'equilibrio del corpo."
+      ],
+      "people": [
+        {
+          "name": "Il plasma",
+          "text": "CO₂ per l'equilibrio energetico del corpo fisico, ZnO per il corpo emotivo, Mg per il sistema muscolare, Ca per il sistema osseo."
+        },
+        {
+          "name": "La tormalina nera",
+          "text": "Usata fin dall'antichità per la protezione e il radicamento. Assorbe l'energia elettromagnetica emessa da telefoni e computer."
+        },
+        {
+          "name": "Le perline tachionizzate",
+          "text": "Completano la miscela, per energia e protezione ogni giorno. Il plasma non scade."
+        }
+      ],
+      "note": "Un compagno per la meditazione, il rilassamento e l'equilibrio. Non è un dispositivo medico."
+    },
+    "pairs": [
+      "pendant-tree-of-life",
+      "pendant-seed-of-life-rose-gold",
+      "pendant-magenta",
+      "bracelet-black"
+    ]
+  },
+  "pendant-tree-of-life": {
+    "summary": "L'Albero della Vita in oro su fondo verde. All'interno della cassa in acciaio marino: plasma liquido, tormalina nera e perline tachionizzate.",
+    "about": {
+      "title": "Radici, tronco, chioma",
+      "text": [
+        "In tutte le civiltà l'albero ha un posto speciale: l'albero della vita, l'albero della conoscenza, l'asse del mondo. Il tronco unisce le energie del cielo a quelle della terra, mentre rami, radici e nervature delle foglie ripetono in piccolo la forma dell'insieme.",
+        "Il ciondolo porta il simbolo sul davanti e il plasma all'interno. La cassa è in acciaio inox marino 316L ipoallergenico, fatta per durare tutta la vita. La catena è inclusa."
+      ],
+      "image": "/photos/pendants/tree-of-life-close.webp",
+      "width": 1350,
+      "height": 900,
+      "alt": "Il ciondolo Albero della Vita visto di fronte"
+    },
+    "details": [
+      {
+        "label": "Diametro",
+        "value": "30 mm"
+      },
+      {
+        "label": "Spessore",
+        "value": "8 mm"
+      },
+      {
+        "label": "Cassa",
+        "value": "Acciaio inox marino 316L, ipoallergenico"
+      },
+      {
+        "label": "Plasma",
+        "value": "CO₂, ZnO, Ca e Mg, liquido"
+      },
+      {
+        "label": "Insieme al plasma",
+        "value": "Tormalina nera e perline tachionizzate"
+      },
+      {
+        "label": "Catena",
+        "value": "Inclusa"
+      },
+      {
+        "label": "Nella confezione",
+        "value": "Istruzioni in lingua romena"
+      }
+    ],
+    "measure": "30 mm",
+    "drawing": "tree",
+    "idea": {
+      "title": "Che cosa porta all'interno",
+      "text": [
+        "Il ciondolo è pensato come protettore personale, compatto ed elegante, contro le radiazioni EMF e 5G. Puoi usarlo anche nella meditazione o per riequilibrare i chakra.",
+        "La tecnologia al plasma si basa su principi simili a quelli dell'agopuntura. Il ciondolo emette in modo costante e naturale campi magnetici e gravitazionali per l'equilibrio del corpo."
+      ],
+      "people": [
+        {
+          "name": "Il plasma",
+          "text": "CO₂ per l'equilibrio energetico del corpo fisico, ZnO per il corpo emotivo, Mg per il sistema muscolare, Ca per il sistema osseo."
+        },
+        {
+          "name": "La tormalina nera",
+          "text": "Usata fin dall'antichità per la protezione e il radicamento. Assorbe l'energia elettromagnetica emessa da telefoni e computer."
+        },
+        {
+          "name": "Le perline tachionizzate",
+          "text": "Completano la miscela, per energia e protezione ogni giorno. Il plasma non scade."
+        }
+      ],
+      "note": "Un compagno per la meditazione, il rilassamento e l'equilibrio. Non è un dispositivo medico."
+    },
+    "pairs": [
+      "pendant-flower-of-life",
+      "pendant-seed-of-life-rose-gold",
+      "pendant-magenta",
+      "bracelet-black"
+    ]
+  },
+  "thor-pyramid": {
+    "summary": "Una piccola piramide orgonica fatta a mano: resina con plasma liquido, pirite e la pietra che scegli, attorno a una fiala avvolta in filo di rame placcato oro 24k.",
+    "option": "Pietra",
+    "about": {
+      "title": "Plasma, pirite e la tua pietra",
+      "text": [
+        "Ogni piramide Thor è costruita a mano con resina di altissima qualità, mescolata con plasma liquido, pirite e una pietra: ametista, tormalina nera, citrino, agata viola, occhio di tigre o la miscela Cuore di Atlantide, più Matrix, con titanio e shungite, e PYR, con foglia d'oro 24k.",
+        "Al centro della piramide c'è una fiala caricata con una miscela plasmatica di CO₂, ZnO, Mg, Ag e Au, avvolta in filo di rame placcato oro 24k per captare il flusso cosmico.",
+        "La piramide si connette con i nostri biocampi e ci riequilibra energeticamente quando siamo entro circa 6 m² da essa. Mettila dove passi la maggior parte del tempo: sulla scrivania, accanto al letto, in soggiorno. È ideale per ogni spazio in cui vuoi amplificare la vibrazione energetica."
+      ],
+      "image": "/photos/pyramids/thor-pyramids-six-stones.webp",
+      "width": 1500,
+      "height": 1000,
+      "alt": "Sei piramidi Thor viste dall'alto: ametista, citrino, agata viola, occhio di tigre, Cuore di Atlantide e tormalina nera"
+    },
+    "choices": {
+      "title": "Scegli la tua pietra",
+      "text": "La stessa piramide, otto miscele. Tutte sono fatte con plasma liquido; sono le pietre a renderle diverse.",
+      "items": {
+        "pyramid-thor-amethyst": {
+          "made": "Plasma, pirite, ametista",
+          "text": "L'ametista favorisce calma ed equilibrio, la pace interiore e l'abbandono dei pensieri negativi, ed è apprezzata in tutto il mondo per alleviare stress e ansia."
+        },
+        "pyramid-thor-black-tourmaline": {
+          "made": "Plasma, pirite, tormalina nera",
+          "text": "Una pietra molto potente per chi desidera un “mantello” costante di protezione. La tormalina nera ha la capacità unica tra i minerali di assorbire le radiazioni elettromagnetiche e neutralizzarle."
+        },
+        "pyramid-thor-citrine": {
+          "made": "Plasma, pirite, citrino",
+          "text": "Il citrino incoraggia la crescita personale e l'amore per sé, aumenta autostima e fiducia, migliora la motivazione e risveglia creatività ed espressione di sé."
+        },
+        "pyramid-thor-purple-agate": {
+          "made": "Plasma, pirite, agata viola",
+          "text": "L'agata viola armonizza yin e yang, le forze positive e negative che tengono in equilibrio l'Universo. Una pietra calmante che agisce lentamente, ma porta grande forza."
+        },
+        "pyramid-thor-tigers-eye": {
+          "made": "Plasma, pirite, occhio di tigre",
+          "text": "L'occhio di tigre sostiene vitalità e azione. Equilibrando il chakra del plesso solare aiuta a restare con i piedi per terra, centrati, anche nel mezzo del caos, e porta coraggio in ogni aspetto della vita."
+        },
+        "pyramid-thor-heart-of-atlantis": {
+          "made": "Plasma, pirite, diaspro dalmata, corniola, corallo",
+          "text": "Il diaspro dalmata per stabilità, radicamento ed equilibrio emotivo; la corniola, considerata sacra nell'antico Egitto e in Tibet, per pace e armonia."
+        },
+        "pyramid-thor-matrix": {
+          "made": "Plasma, polvere di titanio, shungite",
+          "text": "Il titanio (TiO₂) allo stato nano potenzia e amplifica il flusso energetico dell'orgone e del plasma. La shungite è un carbonio raro, da alcune delle rocce più antiche della Terra, di oltre 2 miliardi di anni."
+        },
+        "pyramid-thor-pyr": {
+          "made": "Plasma, pirite, foglia d'oro 24k",
+          "text": "La pirite, talismano di prosperità e fortuna, con un forte ruolo protettivo contro le energie negative; l'oro 24k infonde gioia di vivere, equilibrio e protezione."
+        }
+      }
+    },
+    "details": [
+      {
+        "label": "Altezza",
+        "value": "6 cm"
+      },
+      {
+        "label": "Peso",
+        "value": "424 g"
+      },
+      {
+        "label": "Corpo",
+        "value": "Resina con plasma liquido e pietre"
+      },
+      {
+        "label": "Centro",
+        "value": "Fiala con miscela plasmatica di CO₂, ZnO, Mg, Ag, Au"
+      },
+      {
+        "label": "Bobina",
+        "value": "Filo di rame placcato oro 24k"
+      },
+      {
+        "label": "Raggio",
+        "value": "Circa 6 m²"
+      },
+      {
+        "label": "Realizzazione",
+        "value": "A mano"
+      }
+    ],
+    "measure": "9,5 cm",
+    "drawing": "pyramid",
+    "idea": {
+      "title": "Il plasma, il quarto stato della materia",
+      "text": [
+        "Il plasma è il quarto stato della materia e lo stato principale della materia di cui sono fatte le stelle: lo stato prevalente della materia in tutto l'Universo. Ogni entità, che sia un atomo, un pianeta, una stella o una galassia, ha un campo gravitazionale e un campo magnetico; insieme formano un unico sistema, contrazione ed espansione.",
+        "Gli elementi di base di questa tecnologia sono i nanomateriali e il plasma liquido, attraverso cui scorrono i campi plasmatici. Il plasma equilibra emozioni, anima e corpo. Stando vicino alla piramide, il tuo corpo ritrova costantemente l'equilibrio e gestisce più facilmente lo stress e la routine quotidiana."
+      ],
+      "people": [
+        {
+          "name": "Vicino a te",
+          "text": "Mettila vicino al punto in cui passi la maggior parte del tempo. La sua emissione copre circa 6 m²."
+        },
+        {
+          "name": "A distanza",
+          "text": "Scrivi a matita, su un foglio, ciò che desideri si realizzi, senza negazioni: l'Universo non riconosce il “no”. Aggiungi un campione di DNA, tuo o di più persone, e appoggiaci sopra la piramide."
+        },
+        {
+          "name": "Con l'intenzione",
+          "text": "Il plasma della piramide si può programmare molto facilmente con l'intenzione, attraverso la forma-pensiero."
+        }
+      ],
+      "note": "Un compagno per meditazione, relax ed equilibrio. Non è un dispositivo medico."
+    },
+    "pairs": [
+      "pyramid-a-new-earth",
+      "pyramid-home",
+      "rodin-coil-t6-akasha-core",
+      "pendant-flower-of-life"
+    ]
+  },
+  "plasmathor-pyramid": {
+    "option": "Modello",
+    "named": true,
+    "compare": {
+      "title": "Home, Home Silver e PRO",
+      "text": "Tutte e tre hanno una bobina Rodin in cristallo, un generatore di segnale da 5 W, audio Bluetooth da 50 W e luci con telecomando.",
+      "rows": [
+        {
+          "label": "Base",
+          "values": {
+            "pyramid-home": "30 × 30 cm",
+            "pyramid-home-silver": "30 × 30 cm",
+            "pyramid-pro": "30 × 30 cm"
+          }
+        },
+        {
+          "label": "Peso",
+          "values": {
+            "pyramid-home": "9 kg",
+            "pyramid-home-silver": "3 kg",
+            "pyramid-pro": "9 kg"
+          }
+        },
+        {
+          "label": "Cristalli",
+          "values": {
+            "pyramid-home": "Punta di ametista, cristalli Tachyon",
+            "pyramid-home-silver": "Citrino e ametista",
+            "pyramid-pro": "Punta di ametista, cristalli Tachyon"
+          }
+        },
+        {
+          "label": "Miscela plasmatica",
+          "values": {
+            "pyramid-home": "CO₂, ZnO, Au, Ag",
+            "pyramid-home-silver": "CO₂, ZnO, Au, Ag, nella fiala centrale",
+            "pyramid-pro": "5 litri"
+          }
+        },
+        {
+          "label": "Videoproiettore",
+          "values": {
+            "pyramid-home": "No",
+            "pyramid-home-silver": "No",
+            "pyramid-pro": "Sì"
+          }
+        }
+      ]
+    },
+    "pairs": [
+      "rodin-coil-t6-akasha-core",
+      "plasma-vial",
+      "pyramid-thor-amethyst",
+      "pyramid-a-new-earth"
+    ]
+  },
+  "pyramid-home": {
+    "summary": "Una piramide trasparente con una bobina Rodin in cristallo, una punta di ametista e luce in 7 tonalità. La base misura 30 × 30 cm.",
+    "about": {
+      "title": "Protezione energetica per la tua casa",
+      "text": [
+        "La piramide PlasmaThor Home armonizza ed equilibra i corpi energetici e offre protezione energetica alla tua casa. È pensata per la meditazione e il relax.",
+        "In punta ha un cristallo di ametista avvolto con filo placcato oro 24k e, sopra, una sfera di cristallo rimovibile. Il suono le arriva via Bluetooth.",
+        "È adatta a case, uffici, saloni di massaggio, sale yoga e studi di terapie alternative."
+      ],
+      "image": "/photos/pyramids/home-light-violet.webp",
+      "width": 600,
+      "height": 600,
+      "alt": "Piramide PlasmaThor Home illuminata di viola"
+    },
+    "lights": {
+      "title": "La luce nella piramide",
+      "text": "I LED all'interno hanno 7 tonalità e 20 programmi, che cambi con il telecomando. Scegli un colore per vedere la piramide illuminata.",
+      "label": "Colore della luce",
+      "width": 600,
+      "height": 600,
+      "frames": [
+        {
+          "image": "/photos/pyramids/home-light-blue.webp",
+          "name": "Blu",
+          "led": "#4aa8f5"
+        },
+        {
+          "image": "/photos/pyramids/home-light-violet.webp",
+          "name": "Viola",
+          "led": "#7a3cf0"
+        },
+        {
+          "image": "/photos/pyramids/home-light-green.webp",
+          "name": "Verde",
+          "led": "#8fd98a"
+        },
+        {
+          "image": "/photos/pyramids/home-light-red.webp",
+          "name": "Rosso",
+          "led": "#f0452f"
+        },
+        {
+          "image": "/photos/pyramids/home-light-yellow.webp",
+          "name": "Giallo",
+          "led": "#f5d640"
+        }
+      ]
+    },
+    "details": [
+      {
+        "label": "Base",
+        "value": "30 × 30 cm"
+      },
+      {
+        "label": "Peso",
+        "value": "9 kg"
+      },
+      {
+        "label": "Bobina",
+        "value": "Rodin Coil in cristallo"
+      },
+      {
+        "label": "Punta",
+        "value": "Ametista avvolta con filo placcato oro 24k, cristalli Tachyon"
+      },
+      {
+        "label": "Miscela plasmatica",
+        "value": "CO₂, ZnO, Au, Ag"
+      },
+      {
+        "label": "Generatore di segnale",
+        "value": "5 W"
+      },
+      {
+        "label": "Audio",
+        "value": "50 W, via Bluetooth"
+      },
+      {
+        "label": "Luce",
+        "value": "LED RGB, 7 tonalità, 20 programmi"
+      },
+      {
+        "label": "Nella confezione",
+        "value": "Telecomando RGB, sfera di cristallo da 40 mm, manuale in rumeno"
+      },
+      {
+        "label": "Consegna",
+        "value": "2 settimane"
+      }
+    ]
+  },
+  "pyramid-home-silver": {
+    "summary": "Base argentata, una bobina Rodin adagiata su cristalli di citrino e ametista e un simbolo su ogni lato. La base misura 30 × 30 cm.",
+    "mood": {
+      "image": "/photos/pyramids/home-silver-smoke.webp",
+      "width": 2000,
+      "height": 1333,
+      "alt": "Piramide PlasmaThor Home Silver nel fumo, su sfondo scuro",
+      "line": "Cristallo, rame e plasma sotto quattro facce trasparenti."
+    },
+    "about": {
+      "title": "Citrino e ametista sotto la bobina",
+      "text": [
+        "La bobina Rodin in cristallo è avvolta con filo di rame e poggia su uno strato di citrino e ametista. La fiala al centro contiene la miscela plasmatica di CO₂, ZnO, Au e Ag.",
+        "La piramide armonizza ed equilibra i corpi energetici e offre protezione energetica alla tua casa. È pensata per la meditazione e il relax."
+      ],
+      "image": "/photos/pyramids/home-silver-coil.webp",
+      "width": 1400,
+      "height": 933,
+      "alt": "La bobina Rodin in cristallo con filo di rame su cristalli di citrino e ametista"
+    },
+    "lights": {
+      "title": "La luce nella piramide",
+      "text": "I LED all'interno hanno 7 tonalità e 20 programmi, che cambi con il telecomando. Scegli un colore per vedere la piramide illuminata.",
+      "label": "Colore della luce",
+      "width": 1400,
+      "height": 933,
+      "dark": true,
+      "frames": [
+        {
+          "image": "/photos/pyramids/home-silver-light-magenta.webp",
+          "name": "Magenta",
+          "led": "#e23cf0"
+        },
+        {
+          "image": "/photos/pyramids/home-silver-light-white.webp",
+          "name": "Bianco freddo",
+          "led": "#c9d6ff"
+        },
+        {
+          "image": "/photos/pyramids/home-silver-light-azure.webp",
+          "name": "Azzurro",
+          "led": "#2aa6e8"
+        },
+        {
+          "image": "/photos/pyramids/home-silver-light-indigo.webp",
+          "name": "Indaco",
+          "led": "#5a4cf5"
+        },
+        {
+          "image": "/photos/pyramids/home-silver-light-red.webp",
+          "name": "Rosso",
+          "led": "#ff2a1f"
+        },
+        {
+          "image": "/photos/pyramids/home-silver-light-lime.webp",
+          "name": "Lime",
+          "led": "#c8ee7a"
+        }
+      ]
+    },
+    "closer": {
+      "title": "Da vicino",
+      "text": "Ogni parte si vede attraverso le facce trasparenti.",
+      "items": [
+        {
+          "image": "/photos/pyramids/home-silver-symbol.webp",
+          "alt": "Simbolo di cerchi intrecciati su un lato della piramide",
+          "title": "I simboli",
+          "text": "Il sole, la tripla spirale, l'Om e il fiore di cerchi, uno su ogni lato."
+        },
+        {
+          "image": "/photos/pyramids/home-silver-winding.webp",
+          "alt": "Fili di rame che si incrociano sulla bobina",
+          "title": "L'avvolgimento",
+          "text": "Il filo di rame si incrocia sul cristallo secondo lo schema Rodin."
+        },
+        {
+          "image": "/photos/pyramids/home-silver-sphere.webp",
+          "alt": "La sfera di cristallo in cima alla piramide",
+          "title": "La sfera",
+          "text": "Una sfera di cristallo da 40 mm in cima, che puoi togliere."
+        }
+      ]
+    },
+    "details": [
+      {
+        "label": "Base",
+        "value": "30 × 30 cm"
+      },
+      {
+        "label": "Peso",
+        "value": "3 kg"
+      },
+      {
+        "label": "Bobina",
+        "value": "Rodin Coil in cristallo"
+      },
+      {
+        "label": "Cristalli",
+        "value": "Citrino e ametista"
+      },
+      {
+        "label": "Miscela plasmatica",
+        "value": "CO₂, ZnO, Au, Ag, nella fiala centrale"
+      },
+      {
+        "label": "Generatore di segnale",
+        "value": "5 W"
+      },
+      {
+        "label": "Audio",
+        "value": "50 W, via Bluetooth"
+      },
+      {
+        "label": "Luce",
+        "value": "LED RGB, 7 tonalità, 20 programmi"
+      },
+      {
+        "label": "Nella confezione",
+        "value": "Telecomando RGB, sfera di cristallo da 40 mm, manuale in rumeno"
+      },
+      {
+        "label": "Consegna",
+        "value": "2 giorni"
+      }
+    ]
+  },
+  "pyramid-pro": {
+    "summary": "Un dispositivo radionico con videoproiettore, 5 litri di miscela plasmatica e una bobina Rodin in cristallo. La base misura 30 × 30 cm, l'altezza 30 cm.",
+    "about": {
+      "title": "Costruita anche per il lavoro a distanza",
+      "text": [
+        "La piramide PRO lavora vicino al suo campo plasmatico e anche a distanza, con il videoproiettore o con un campione di DNA posto nella Camera del Re.",
+        "All'interno ci sono 5 litri di miscela plasmatica, con oro, argento, zinco, CO₂, magnesio, zolfo e altri. A un terzo dalla base si trova la bobina di cristalli e resina, avvolta con filo di rame in direzioni diverse."
+      ],
+      "image": "/photos/pyramids/pro-projector-light.webp",
+      "width": 600,
+      "height": 600,
+      "alt": "Il videoproiettore illumina la bobina nella piramide PRO"
+    },
+    "closer": {
+      "title": "Il proiettore, la camera e l'app",
+      "text": "La piramide si collega a 220 V e consuma 30 W.",
+      "items": [
+        {
+          "image": "/photos/pyramids/pro-projector-dark.webp",
+          "alt": "La luce del videoproiettore entra nella piramide",
+          "title": "Il videoproiettore",
+          "text": "Si collega a un portatile o a un computer fisso e invia nella piramide la foto di una persona o di un luogo, per l'energizzazione a distanza."
+        },
+        {
+          "image": "/photos/pyramids/pro-chamber.webp",
+          "alt": "L'apertura rotonda della Camera del Re",
+          "title": "La Camera del Re",
+          "text": "Un tubo a un terzo dalla base, dove si mette il campione di DNA. Il proiettore si monta all'esterno."
+        },
+        {
+          "image": "/photos/pyramids/pro-whole.webp",
+          "alt": "Piramide PlasmaThor PRO con il videoproiettore montato",
+          "title": "Z-App",
+          "text": "L'app sul telefono invia le frequenze via Bluetooth alla bobina Rodin."
+        }
+      ]
+    },
+    "details": [
+      {
+        "label": "Base",
+        "value": "30 × 30 cm"
+      },
+      {
+        "label": "Altezza",
+        "value": "30 cm"
+      },
+      {
+        "label": "Peso",
+        "value": "9 kg"
+      },
+      {
+        "label": "Bobina",
+        "value": "Rodin Coil in cristallo"
+      },
+      {
+        "label": "Punta",
+        "value": "Ametista avvolta con filo placcato oro 24k, cristalli Tachyon"
+      },
+      {
+        "label": "Miscela plasmatica",
+        "value": "5 litri"
+      },
+      {
+        "label": "Generatore di segnale",
+        "value": "5 W"
+      },
+      {
+        "label": "Audio",
+        "value": "50 W, via Bluetooth"
+      },
+      {
+        "label": "Luce",
+        "value": "LED RGB, 7 tonalità, 20 programmi"
+      },
+      {
+        "label": "Alimentazione",
+        "value": "220 V, 30 W"
+      },
+      {
+        "label": "Nella confezione",
+        "value": "Videoproiettore, telecomando RGB, sfera di cristallo rimovibile, manuale in rumeno"
+      }
+    ]
+  },
+  "plasma-bracelet": {
+    "summary": "Un tubo di silicone caricato con plasma, rivestito da una rete intrecciata e chiuso ermeticamente. 16 colori, sette misure da 16 a 22 cm.",
+    "about": {
+      "title": "Il plasma da portare al polso",
+      "text": [
+        "Ogni bracciale è fatto a mano con un tubo di silicone e una rete in polipropilene, caricato con plasma e chiuso ermeticamente con terminali in acciaio inox.",
+        "Il plasma agisce a favore del corpo info-energetico e, col tempo, anche sul corpo fisico. Indossando il bracciale, il tuo corpo si riequilibra costantemente e gestisce più facilmente lo stress e la routine quotidiana.",
+        "Il plasma non scade."
+      ],
+      "image": "/photos/bracelets/all-colours.webp",
+      "width": 600,
+      "height": 600,
+      "alt": "I bracciali al plasma disposti in cerchio in tutti i colori"
+    },
+    "closer": {
+      "title": "Tre chiusure",
+      "text": "La chiusura cambia da un colore all’altro: la tua è quella nella foto in alto.",
+      "items": [
+        {
+          "image": "/photos/bracelets/clasp-steel-wide.webp",
+          "alt": "Chiusura in acciaio inox sul bracciale viola",
+          "title": "Acciaio con linguetta",
+          "text": "Metallo lucido, senza pietre."
+        },
+        {
+          "image": "/photos/bracelets/clasp-zirconium-wide.webp",
+          "alt": "Chiusura con zirconio bianco sul bracciale nero",
+          "title": "Pietre di zirconio",
+          "text": "Due terminali ricoperti di pietre bianche o nere."
+        },
+        {
+          "image": "/photos/bracelets/clasp-gold-wide.webp",
+          "alt": "Chiusura dorata con pietre nere sul bracciale rosso",
+          "title": "Dorata, con gancio",
+          "text": "Pietre nere su metallo dorato, sul bracciale rosso."
+        }
+      ],
+      "wide": true
+    },
+    "details": [
+      {
+        "label": "Circonferenza",
+        "value": "16–22 cm, sette misure"
+      },
+      {
+        "label": "Interno",
+        "value": "Tubo di silicone caricato con plasma"
+      },
+      {
+        "label": "Esterno",
+        "value": "Rete intrecciata in polipropilene"
+      },
+      {
+        "label": "Terminali",
+        "value": "Acciaio inox, con pietre di zirconio su alcuni colori"
+      },
+      {
+        "label": "Plasma",
+        "value": "8 tipi a scelta"
+      },
+      {
+        "label": "Lavorazione",
+        "value": "A mano"
+      }
+    ],
+    "drawing": "bracelet",
+    "idea": {
+      "title": "Il plasma di cui sono fatte le stelle",
+      "text": [
+        "Il plasma è lo stato principale della materia di cui sono fatte le stelle, e quindi lo stato prevalente della materia nell’intero Universo. Ogni entità, che sia un atomo, un pianeta, una stella o una galassia, ha un campo gravitazionale e un campo magnetico.",
+        "Il bracciale lavora con nanomateriali e plasma liquido, attraverso cui circolano i campi plasmatici. È la vibrazione primordiale dell’energia, che aiuta a ritrovare l’equilibrio energetico."
+      ],
+      "people": [
+        {
+          "name": "Il campo magnetico",
+          "text": "Scorre dal plasma verso l’esterno. È l’espansione."
+        },
+        {
+          "name": "Il campo gravitazionale",
+          "text": "Ritorna nel plasma. È la contrazione, l’attrazione."
+        },
+        {
+          "name": "L’equilibrio",
+          "text": "Il plasma equilibra le emozioni, l’anima e il corpo."
+        }
+      ],
+      "note": "Un compagno per meditazione, relax ed equilibrio. Non è un dispositivo medico."
+    },
+    "pairs": [
+      "pendant-magenta",
+      "plasma-vial",
+      "pyramid-thor-amethyst",
+      "pendant-flower-of-life"
+    ],
+    "wide": true
+  },
+  "h2-inhaler": {
+    "option": "Modello",
+    "named": true,
+    "about": {
+      "title": "Acqua, elettricità, idrogeno",
+      "text": [
+        "L'apparecchio separa l'acqua distillata in idrogeno e ossigeno tramite elettrolisi, senza altre sostanze. Ogni gas ha la sua uscita: respiri l'idrogeno con una cannula nasale, da solo o insieme all'ossigeno.",
+        "Il timer si imposta da 1 a 8 ore e la modalità notte attenua la luce dello schermo. Puoi usarlo mentre riposi, guardi la televisione o lavori."
+      ],
+      "image": "/photos/hydrogen/inhaler-worn.webp",
+      "width": 1000,
+      "height": 800,
+      "alt": "Una donna che indossa la cannula nasale dell'inalatore"
+    },
+    "compare": {
+      "title": "900 o 1500 ml",
+      "text": "La stessa tecnologia, due portate. Il nome indica il gas totale al minuto.",
+      "rows": [
+        {
+          "label": "Idrogeno",
+          "values": {
+            "hydrogen-inhaler-900": "600 ml/min",
+            "hydrogen-inhaler-1500": "1000 ml/min"
+          }
+        },
+        {
+          "label": "Ossigeno",
+          "values": {
+            "hydrogen-inhaler-900": "300 ml/min",
+            "hydrogen-inhaler-1500": "500 ml/min"
+          }
+        },
+        {
+          "label": "Nell'acqua da bere",
+          "values": {
+            "hydrogen-inhaler-900": "900 ppb",
+            "hydrogen-inhaler-1500": "1500 ppb"
+          }
+        },
+        {
+          "label": "Dimensioni",
+          "values": {
+            "hydrogen-inhaler-900": "300 × 193 × 285 mm",
+            "hydrogen-inhaler-1500": "235 × 253 × 360 mm"
+          }
+        },
+        {
+          "label": "Peso",
+          "values": {
+            "hydrogen-inhaler-900": "5,7 kg",
+            "hydrogen-inhaler-1500": "9 kg"
+          }
+        },
+        {
+          "label": "Potenza",
+          "values": {
+            "hydrogen-inhaler-900": "Meno di 200 W",
+            "hydrogen-inhaler-1500": "Meno di 300 W"
+          }
+        }
+      ]
+    },
+    "details": [
+      {
+        "label": "Purezza",
+        "value": "Idrogeno al 99,9%"
+      },
+      {
+        "label": "Acqua",
+        "value": "Solo distillata, al massimo 3 ppm"
+      },
+      {
+        "label": "Serbatoio",
+        "value": "2,8 litri"
+      },
+      {
+        "label": "Timer",
+        "value": "1, 2, 3, 5 o 8 ore"
+      },
+      {
+        "label": "Durata",
+        "value": "10.000 ore"
+      },
+      {
+        "label": "Cambio dell'acqua",
+        "value": "Ogni 20 ore di utilizzo"
+      },
+      {
+        "label": "Nella confezione",
+        "value": "Cannule nasali, occhiali per idrogeno, accessorio per l'acqua da bere, manuale"
+      },
+      {
+        "label": "Garanzia",
+        "value": "2 anni"
+      }
+    ],
+    "idea": {
+      "title": "Come si usa",
+      "text": [
+        "Inizia con circa mezz'ora al giorno. Dopo qualche giorno passa a mezz'ora al mattino e mezz'ora alla sera, e dopo una o due settimane a un'ora al mattino e un'ora alla sera.",
+        "L'idrogeno molecolare è un potente antiossidante che entra nel corpo attraverso i polmoni. L'ossigeno si aggiunge con un tubo a Y, per esempio dopo l'attività fisica; di solito basta mezz'ora."
+      ],
+      "people": [
+        {
+          "name": "Sicurezza",
+          "text": "L'apparecchio si protegge da solo da surriscaldamento, pressione eccessiva e livello d'acqua errato. Non usarlo vicino a fiamme o fonti di accensione."
+        },
+        {
+          "name": "L'acqua giusta",
+          "text": "Un sensore misura di continuo la qualità dell'acqua e ferma l'apparecchio quando è troppo scarsa."
+        },
+        {
+          "name": "Anche da bere",
+          "text": "L'accessorio per l'acqua si collega all'apparecchio e arricchisce di idrogeno l'acqua o il succo nel bicchiere."
+        }
+      ],
+      "note": "Non è un dispositivo medico. Se hai una patologia o segui una terapia, parlane prima con il tuo medico."
+    },
+    "drawing": "cell",
+    "pairs": [
+      "hydrogen-jug-h600",
+      "hydrogen-cup-h800"
+    ]
+  },
+  "hydrogen-inhaler-900": {
+    "summary": "Fino a 600 ml di idrogeno e 300 ml di ossigeno al minuto, solo da acqua distillata."
+  },
+  "hydrogen-inhaler-1500": {
+    "summary": "Fino a 1000 ml di idrogeno e 500 ml di ossigeno al minuto, solo da acqua distillata."
+  },
+  "hydrogen-jug-h600": {
+    "summary": "Due litri di acqua all'idrogeno in 10 o 20 minuti, con la fiala di plasma che scegli, fissata al coperchio.",
+    "about": {
+      "title": "Acqua all'idrogeno per tutta la casa",
+      "text": [
+        "Due celle di elettrolisi arricchiscono di idrogeno fino a 2 litri d'acqua, senza cambiarne il gusto o l'odore. Riempi la caraffa, chiudi il coperchio e premi una volta per 10 minuti o due volte per 20. Alla fine si spegne da sola.",
+        "Funziona a batteria o collegata alla presa, quindi può stare in cucina, al lavoro o in tavola. Il coperchio ermetico mantiene la concentrazione di idrogeno fino a 4 ore."
+      ],
+      "image": "/photos/hydrogen/jug-h600-wide.webp",
+      "width": 1500,
+      "height": 1000,
+      "alt": "La caraffa Molecular H600 piena d'acqua, con due fiale di plasma nel coperchio"
+    },
+    "closer": {
+      "title": "La caraffa da vicino",
+      "text": "Le celle che producono l'idrogeno, la fiala di plasma e lo schermo nella base.",
+      "wide": true,
+      "items": [
+        {
+          "title": "Le celle di elettrolisi",
+          "text": "Due, in titanio placcato platino con membrana PEM. L'ossigeno esce separato, dalla base.",
+          "image": "/photos/hydrogen/jug-cells.webp",
+          "alt": "Le due celle sul fondo della caraffa, con bollicine di idrogeno"
+        },
+        {
+          "title": "Le fiale di plasma",
+          "text": "Si fissano al coperchio con un magnete e si cambiano quando vuoi. Ne scegli una con l'ordine.",
+          "image": "/photos/hydrogen/jug-vials.webp",
+          "alt": "Due fiale di plasma fissate al coperchio della caraffa"
+        },
+        {
+          "title": "Lo schermo",
+          "text": "Mostra il tempo rimasto e il livello della batteria.",
+          "image": "/photos/hydrogen/jug-display.webp",
+          "alt": "Lo schermo della caraffa con il timer in funzione"
+        }
+      ]
+    },
+    "details": [
+      {
+        "label": "Capacità",
+        "value": "2 litri"
+      },
+      {
+        "label": "Idrogeno",
+        "value": "2 ppm in 10 minuti, 3 ppm in 20"
+      },
+      {
+        "label": "ORP",
+        "value": "Tra -450 e -650 mV"
+      },
+      {
+        "label": "Materiale",
+        "value": "Tritan, senza BPA"
+      },
+      {
+        "label": "Batteria",
+        "value": "9000 mAh, ricarica via cavo"
+      },
+      {
+        "label": "Dimensioni",
+        "value": "235 × 235 × 280 mm"
+      },
+      {
+        "label": "Nella confezione",
+        "value": "Caraffa, una fiala di plasma, cavo, manuale in romeno; senza alimentatore"
+      },
+      {
+        "label": "Garanzia",
+        "value": "2 anni"
+      }
+    ],
+    "idea": {
+      "title": "Perché l'idrogeno nell'acqua",
+      "text": [
+        "L'idrogeno molecolare è un potente antiossidante: aiuta a neutralizzare i radicali liberi e sostiene la protezione antiossidante dell'organismo. Nell'acqua comune è legato all'ossigeno; qui è libero, disciolto nell'acqua.",
+        "Il plasma nella fiala completa l'acqua, per l'equilibrio energetico del corpo. Si può bere in qualsiasi momento, circa 2 litri al giorno."
+      ],
+      "people": [
+        {
+          "name": "Si pulisce da sola",
+          "text": "Una pressione lunga avvia il programma di 3 minuti, che pulisce la caraffa con acqua arricchita di ozono."
+        },
+        {
+          "name": "Fatta per durare",
+          "text": "È pensata per almeno 5 anni di utilizzo. Il Tritan resiste agli urti e non ingiallisce."
+        },
+        {
+          "name": "Filtro minerale",
+          "text": "Il filtro opzionale aggiunge minerali e porta il pH dell'acqua a 8,5."
+        }
+      ],
+      "note": "Non è un dispositivo medico."
+    },
+    "drawing": "jug",
+    "pairs": [
+      "filter-h600",
+      "plasma-vial",
+      "hydrogen-cup-h800"
+    ]
+  },
+  "hydrogen-cup-h800": {
+    "summary": "Bicchiere portatile da 240 ml: acqua all'idrogeno in 5 o 10 minuti. Con l'adattatore incluso diventa un inalatore.",
+    "about": {
+      "title": "Un bicchiere, due modi di usarlo",
+      "text": [
+        "Aggiungi acqua, premi il pulsante e in 5 minuti hai acqua con 1500 ppb di idrogeno, in 10 minuti con 3000 ppb. Non ha filtri o parti costose.",
+        "Per l'inalazione monti l'adattatore e la cannula nasale, copri d'acqua la parte metallica e scegli un programma da 5 o 10 minuti. Pesa 300 g e sta in borsa."
+      ],
+      "image": "/photos/hydrogen/cup-h800-reading.webp",
+      "width": 1400,
+      "height": 1050,
+      "alt": "Una donna che legge alla scrivania mentre inala idrogeno dal bicchiere Life Cup H800"
+    },
+    "details": [
+      {
+        "label": "Capacità",
+        "value": "240 ml"
+      },
+      {
+        "label": "Idrogeno",
+        "value": "1500 ppb in 5 minuti, 3000 ppb in 10"
+      },
+      {
+        "label": "ORP",
+        "value": "Fino a -800 mV"
+      },
+      {
+        "label": "Materiale",
+        "value": "Tritan, senza BPA"
+      },
+      {
+        "label": "Batteria",
+        "value": "1800 mAh, si ricarica in 3-4 ore"
+      },
+      {
+        "label": "Dimensioni",
+        "value": "196 × 60 mm, 300 g"
+      },
+      {
+        "label": "Nella confezione",
+        "value": "Adattatore per l'inalazione, cannula nasale, manuale in romeno; senza alimentatore"
+      },
+      {
+        "label": "Garanzia",
+        "value": "2 anni"
+      }
+    ],
+    "idea": {
+      "title": "Perché l'idrogeno",
+      "text": [
+        "L'idrogeno molecolare è un potente antiossidante: aiuta l'organismo a neutralizzare i radicali liberi. Nell'acqua comune è legato all'ossigeno; qui è libero, disciolto nell'acqua o sotto forma di gas.",
+        "Il bicchiere lavora con elettrodi in titanio placcato platino e una membrana SPE/PEM, che lascia passare solo i protoni di idrogeno."
+      ],
+      "people": [
+        {
+          "name": "Ovunque tu vada",
+          "text": "Si ricarica con un caricatore da telefono da 5 V e 2 A."
+        },
+        {
+          "name": "Tritan, come nei biberon",
+          "text": "Resiste agli urti e non ingiallisce nel tempo."
+        },
+        {
+          "name": "Si pulisce da solo",
+          "text": "Mentre produce idrogeno, la luce blu indica che è in corso anche la pulizia automatica."
+        }
+      ],
+      "note": "Non è un dispositivo medico. Se hai una patologia o segui una terapia, parla con il tuo medico prima di inalare idrogeno."
+    },
+    "drawing": "cup",
+    "pairs": [
+      "hydrogen-jug-h600",
+      "hydrogen-inhaler-900",
+      "hydrogen-inhaler-1500"
+    ]
+  },
+  "filter-h600": {
+    "summary": "Il ricambio per la caraffa Molecular H600: arricchisce l'acqua di minerali e ne porta il pH a 8,5.",
+    "details": [
+      {
+        "label": "Adatto a",
+        "value": "Caraffa Molecular H600"
+      },
+      {
+        "label": "pH dell'acqua",
+        "value": "8,5"
+      },
+      {
+        "label": "Si sostituisce",
+        "value": "Dopo circa 6-9 mesi"
+      }
+    ],
+    "pairs": [
+      "hydrogen-jug-h600",
+      "hydrogen-cup-h800"
+    ]
+  }
+}

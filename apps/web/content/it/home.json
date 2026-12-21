@@ -1,0 +1,285 @@
+{
+  "meta": {
+    "title": "PlasmaThor",
+    "description": "Oggetti di rame, cristallo e luce per il relax, la meditazione e l'equilibrio."
+  },
+  "hero": {
+    "title": "Rame e cristallo che riempiono di luce i tuoi spazi.",
+    "titleRest": "Per il relax, la meditazione e l’equilibrio.",
+    "cta": "Scopri tutti i prodotti",
+    "href": "/it/collections/all",
+    "photo": {
+      "src": "/photos/t6-pendants-violet.webp",
+      "alt": "La Bobina Rodin T6 illuminata di viola e turchese, con tre pendenti lime, magenta e ciano",
+      "width": 1207,
+      "height": 1500
+    },
+    "rangeLabel": "Categorie di prodotti",
+    "categories": [
+      {
+        "label": "Bobine Rodin",
+        "href": "/it/collections/bobine-rodin",
+        "image": "/photos/range/rodin-coils.jpg"
+      },
+      {
+        "label": "Piramidi al plasma",
+        "href": "/it/collections/piramidi-al-plasma",
+        "image": "/photos/range/plasma-pyramids.jpg"
+      },
+      {
+        "label": "Ciondoli",
+        "href": "/it/collections/ciondoli",
+        "image": "/photos/range/pendants.jpg"
+      },
+      {
+        "label": "Bracciali",
+        "href": "/it/collections/bracciali",
+        "image": "/photos/range/bracelets.jpg"
+      },
+      {
+        "label": "Generatori",
+        "href": "/it/collections/generatori",
+        "image": "/photos/range/generators.jpg"
+      },
+      {
+        "label": "Grounding",
+        "href": "/it/collections/grounding",
+        "image": "/photos/range/grounding.jpg"
+      },
+      {
+        "label": "Fiale",
+        "href": "/it/collections/fiale",
+        "image": "/photos/range/vials.jpg"
+      },
+      {
+        "label": "Statuette",
+        "href": "/it/collections/statuette",
+        "image": "/photos/range/statuettes.jpg"
+      },
+      {
+        "label": "Quadri",
+        "href": "/it/collections/quadri",
+        "image": "/photos/range/paintings.jpg"
+      }
+    ]
+  },
+  "feature": {
+    "alt": "La Bobina Rodin T6, filo di rame su ametista e lapislazzuli, con i LED che cambiano lentamente colore.",
+    "title": "Bobina Rodin T6, Akasha Core",
+    "text": "Filo di rame su ametista e lapislazzuli, illuminata dall’interno in qualsiasi colore. 20 cm di diametro.",
+    "price": 13000,
+    "cta": "Scopri la T6",
+    "href": "/it/products/rodin-coil-t6-akasha-core"
+  },
+  "handmade": {
+    "title": "Fatta a mano",
+    "text": "Ogni pezzo PlasmaThor è fatto a mano. Ecco come nasce una bobina T6, dal primo cristallo alla base.",
+    "items": [
+      {
+        "title": "Le tessere",
+        "text": "I frammenti di ametista e lapislazzuli vengono posati in piccoli stampi e coperti di resina trasparente.",
+        "image": "/photos/handmade/tiles.webp",
+        "alt": "Mani che posano con la pinzetta frammenti di ametista in uno stampo di tessere a rombo"
+      },
+      {
+        "title": "Il rame",
+        "text": "Le fasce di filo di rame vengono inserite una alla volta tra le tessere, nella spirale dello schema Rodin.",
+        "image": "/photos/handmade/wire.webp",
+        "alt": "Primo piano delle dita che fissano una fascia di filo di rame tra le tessere di cristallo"
+      },
+      {
+        "title": "La base",
+        "text": "Alla fine la bobina viene fissata nella sua base, i cui LED la illuminano dall'interno.",
+        "image": "/photos/handmade/finished.webp",
+        "alt": "La Rodin Coil T6 finita, fissata nella sua base su un banco di lavoro in legno"
+      }
+    ],
+    "image": {
+      "src": "/photos/handmade/workshop.webp",
+      "width": 2000,
+      "height": 1116,
+      "alt": "Il banco del laboratorio con piramidi, la Rodin Coil T6 e ciondoli finiti"
+    }
+  },
+  "pendants": {
+    "title": "Che colore indossi?",
+    "text": "Una piccola bobina Rodin da indossare: filo di rame avvolto a mano su un toro di 44 mm.",
+    "label": "Colore del ciondolo",
+    "cta": "Vedi il ciondolo",
+    "all": "Vedi tutti i ciondoli",
+    "href": "/it/collections/ciondoli",
+    "products": [
+      "pendant-magenta",
+      "pendant-rose-gold",
+      "pendant-yellow",
+      "pendant-blue-hawaii",
+      "pendant-cyan",
+      "pendant-blue-magenta",
+      "pendant-velvet-eclipse",
+      "pendant-black"
+    ]
+  },
+  "room": {
+    "title": "Cambia la luce, cambia la stanza.",
+    "text": "La piramide Home Silver ha LED in 7 tonalità, che scegli dal telecomando. Tocca un colore per vederla accesa su una cassettiera.",
+    "cta": "Vedi la piramide",
+    "alt": "La piramide Home Silver accesa su una cassettiera di legno",
+    "product": "pyramid-home-silver"
+  },
+  "rows": [
+    {
+      "title": "Bracciali",
+      "viewAll": "Vedi tutti",
+      "href": "/it/collections/bracciali",
+      "products": [
+        "bracelet-purple",
+        "bracelet-black",
+        "bracelet-cyclamen",
+        "bracelet-light-blue"
+      ]
+    },
+    {
+      "title": "Bobine Rodin",
+      "viewAll": "Vedi tutti",
+      "href": "/it/collections/bobine-rodin",
+      "products": [
+        "rodin-coil-t6-akasha-core",
+        "rodin-coil-t5-aurum",
+        "plasma-core-vial",
+        "rodin-case"
+      ]
+    },
+    {
+      "title": "Piramidi al plasma",
+      "viewAll": "Vedi tutti",
+      "href": "/it/collections/piramidi-al-plasma",
+      "products": [
+        "pyramid-home",
+        "pyramid-pro",
+        "pyramid-a-new-earth",
+        "pyramid-thor-amethyst"
+      ]
+    },
+    {
+      "title": "Generatori di idrogeno",
+      "viewAll": "Vedi tutti",
+      "href": "/it/collections/generatori-idrogeno",
+      "products": [
+        "hydrogen-inhaler-1500",
+        "hydrogen-inhaler-900",
+        "hydrogen-jug-h600",
+        "hydrogen-cup-h800"
+      ]
+    },
+    {
+      "title": "Statuette",
+      "viewAll": "Vedi tutti",
+      "href": "/it/collections/statuette",
+      "products": [
+        "statuette-archangel-michael",
+        "statuette-zeus",
+        "statuette-anubis",
+        "statuette-ra"
+      ]
+    },
+    {
+      "title": "Grounding",
+      "viewAll": "Vedi tutti",
+      "href": "/it/collections/grounding",
+      "products": [
+        "yoga-mat",
+        "bed-sheet",
+        "pillowcase",
+        "desk-pad"
+      ]
+    }
+  ],
+  "service": {
+    "title": "Prima di ordinare",
+    "items": [
+      {
+        "icon": "globe",
+        "title": "Spedizione in tutto il mondo",
+        "text": "Spediamo in Romania e all’estero."
+      },
+      {
+        "icon": "return",
+        "title": "Reso entro 14 giorni",
+        "text": "Hai cambiato idea? Puoi restituire il prodotto entro 14 giorni."
+      },
+      {
+        "icon": "card",
+        "title": "Pagamento alla consegna o con carta",
+        "text": "In contanti al corriere oppure online con carta."
+      },
+      {
+        "icon": "chat",
+        "title": "Consigli prima dell’acquisto",
+        "text": "Chiamaci o scrivici su WhatsApp, dal lunedì al venerdì, dalle 8:00 alle 16:00 (ora di Bucarest).",
+        "link": {
+          "label": "Scrivici su WhatsApp",
+          "href": "https://wa.me/40766320211"
+        }
+      }
+    ]
+  },
+  "app": {
+    "title": "L’app Akasha Core",
+    "text": "Il T6 si controlla dal telefono o dal tablet. Scegli uno dei 370 programmi, regoli intensità e durata e scegli il colore della luce.",
+    "groupsLabel": "Tipi di programma",
+    "groups": [
+      "Rilassamento",
+      "Sonno",
+      "Meditazione",
+      "Concentrazione e ispirazione",
+      "Cromoterapia"
+    ],
+    "lightLabel": "Colore della luce",
+    "image": {
+      "src": "/photos/t6-pink-green.webp",
+      "alt": "Rodin Coil T6 illuminata di rosa e verde",
+      "width": 897,
+      "height": 1400
+    },
+    "lights": [
+      {
+        "key": "green",
+        "label": "Verde"
+      },
+      {
+        "key": "red",
+        "label": "Rosso"
+      },
+      {
+        "key": "blue",
+        "label": "Blu"
+      },
+      {
+        "key": "cyan",
+        "label": "Ciano"
+      },
+      {
+        "key": "magenta",
+        "label": "Magenta"
+      },
+      {
+        "key": "rainbow",
+        "label": "Arcobaleno"
+      }
+    ]
+  },
+  "showroom": {
+    "title": "Guardali accesi, a Bucarest",
+    "text": "Il nostro showroom di Bucarest riceve su appuntamento. Chiamaci o scrivici per fissare una visita, dal lunedì al venerdì, dalle 8:00 alle 16:00 (ora di Bucarest).",
+    "call": "Chiama +40 766 320 211",
+    "callHref": "tel:+40766320211",
+    "write": "Scrivici su WhatsApp",
+    "writeHref": "https://wa.me/40766320211",
+    "image": {
+      "src": "/photos/t6-rainbow-slate.webp",
+      "alt": "Rodin Coil T6 illuminata con i colori dell’arcobaleno su una base di ardesia",
+      "width": 1376,
+      "height": 768
+    }
+  }
+}

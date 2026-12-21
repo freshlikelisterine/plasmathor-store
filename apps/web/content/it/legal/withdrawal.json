@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "title": "Recedi dal contratto qui | PlasmaThor",
+    "description": "Annulla online un ordine PlasmaThor entro 14 giorni dalla ricezione. Ricevi la conferma via e-mail."
+  },
+  "title": "Recedi dal contratto qui",
+  "intro": "Hai 14 giorni dalla ricezione del prodotto per annullare l'ordine, senza dare motivazioni. Compila i dati qui sotto, controllali e conferma. Ricevi la conferma via e-mail, con la data e l'ora dell'invio.",
+  "updatedLabel": "Aggiornato il",
+  "updated": "2026-12-07",
+  "form": {
+    "title": "Dichiarazione di recesso",
+    "name": "Il tuo nome",
+    "email": "E-mail",
+    "emailHint": "Qui ricevi la conferma del recesso.",
+    "order": "Numero d'ordine",
+    "orderHint": "Lo trovi nell'e-mail di conferma dell'ordine.",
+    "scope": "Cosa annulli",
+    "scopeAll": "Tutto l'ordine",
+    "scopeSome": "Solo alcuni prodotti",
+    "items": "Prodotti che annulli",
+    "itemsHint": "Scrivi il nome dei prodotti e quanti pezzi.",
+    "iban": "Conto (IBAN) per il rimborso",
+    "ibanHint": "Solo se hai pagato in contanti alla consegna. I pagamenti con carta vengono rimborsati sulla carta.",
+    "note": "Messaggio",
+    "noteHint": "Non devi dirci perché.",
+    "optional": "facoltativo",
+    "review": "Continua",
+    "reviewTitle": "Controlla la dichiarazione",
+    "reviewText": "Questa è la dichiarazione che ci invii. Se è tutto giusto, conferma.",
+    "edit": "Modifica",
+    "confirm": "Conferma il recesso",
+    "sending": "Invio in corso…",
+    "doneTitle": "Abbiamo ricevuto il tuo recesso",
+    "doneText": "L'hai inviato il {date}. La conferma, con il testo completo della dichiarazione, sta arrivando a {email}. Lì trovi anche l'indirizzo a cui rispedire il prodotto.",
+    "errorTitle": "Non è stato possibile inviare la dichiarazione",
+    "errorText": "Si è verificato un errore sul sito. Il termine non si perde: invia la stessa dichiarazione via e-mail con il pulsante qui sotto, oppure chiamaci al +40 766 320 211.",
+    "errorMail": "Invia la dichiarazione via e-mail",
+    "mailSubject": "Recesso dal contratto, ordine",
+    "required": "Compila questo campo."
+  },
+  "sections": [
+    {
+      "id": "modulo",
+      "title": "Modulo tipo di recesso",
+      "blocks": [
+        "Se preferisci l'e-mail o la posta, puoi copiare il testo qui sotto (il modulo tipo previsto dalla legge europea) o scrivere un qualsiasi messaggio chiaro che annulli l'ordine.",
+        "Destinatario: Davinci Security SRL, Str. Carei nr. 1, B.A11, Sector 2, Bucarest, Romania, [contact@plasmathor.ro](mailto:contact@plasmathor.ro):",
+        "Con la presente io notifico il recesso dal mio contratto di vendita dei seguenti beni: …",
+        {
+          "list": [
+            "Ordinato il … / ricevuto il …",
+            "Nome del consumatore: …",
+            "Indirizzo del consumatore: …",
+            "Firma del consumatore (solo se il presente modulo è inviato in versione cartacea): …",
+            "Data: …"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dopo",
+      "title": "Cosa succede dopo",
+      "blocks": [
+        "Rispedisci il prodotto entro 14 giorni dal recesso. La spedizione di ritorno è a tuo carico, e ricevi il rimborso, spedizione standard compresa, entro 14 giorni dal giorno in cui abbiamo ricevuto la dichiarazione. Tutti i dettagli sono nella pagina [Resi](/it/returns)."
+      ]
+    }
+  ]
+}

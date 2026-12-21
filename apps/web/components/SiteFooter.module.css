@@ -1,0 +1,142 @@
+/* White band after the last (tint) product row; no divider lines, spacing does the work. */
+.footer {
+  padding: 5rem var(--gutter) 2.5rem;
+  background: var(--white);
+  color: var(--ink);
+  font-size: 0.9375rem;
+}
+
+/* Phones: brand block, then the link columns two across. */
+.top {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.75rem 1.5rem;
+}
+
+.brandCol {
+  grid-column: 1 / -1;
+  max-width: 22rem;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 1.125rem;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  text-decoration: none;
+}
+
+.mark {
+  width: 36px;
+  height: 36px;
+}
+
+.tagline {
+  margin-top: 1rem;
+  color: var(--muted-light);
+}
+
+.contact {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  margin-top: 1.5rem;
+  font-style: normal;
+  color: var(--muted-light);
+}
+
+.contact a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.colTitle {
+  margin: 0 0 1rem;
+  font-size: 0.9375rem;
+  font-weight: 500;
+}
+
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.link {
+  color: var(--muted-light);
+  text-decoration: none;
+}
+
+.link:hover,
+.contact a:hover {
+  color: var(--accent);
+}
+
+.legal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 3.5rem;
+}
+
+/* the 250 x 50 area the order asks for; ANPC's artwork is 201 x 50, so it sits at its true size, left-aligned */
+.sal {
+  display: flex;
+  align-items: center;
+  width: 250px;
+  height: 50px;
+}
+
+.sal img {
+  display: block;
+  width: 201px;
+  height: 50px;
+}
+
+.bottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+  margin-top: 2rem;
+  font-size: 0.8125rem;
+  color: var(--muted-light);
+}
+
+.languages {
+  display: flex;
+  gap: 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.language {
+  text-decoration: none;
+}
+
+.language[aria-current="true"] {
+  color: var(--ink);
+}
+
+.language:hover {
+  color: var(--accent);
+}
+
+/* Tablet and up: brand block takes the first column, links follow on one line. */
+@media (min-width: 900px) {
+  .top {
+    grid-template-columns: 1.6fr 1fr 1fr 1fr;
+    gap: 2rem;
+  }
+
+  .brandCol {
+    grid-column: auto;
+  }
+}

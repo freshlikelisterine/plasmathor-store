@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "title": "Retrage-te din contract aici | PlasmaThor",
+    "description": "Renunță online la o comandă PlasmaThor în 14 zile de la primire. Primești confirmarea pe e-mail."
+  },
+  "title": "Retrage-te din contract aici",
+  "intro": "Ai 14 zile de la primirea produsului ca să renunți la comandă, fără să spui de ce. Completează datele de mai jos, verifică-le și confirmă. Primești pe e-mail confirmarea, cu data și ora trimiterii.",
+  "updatedLabel": "Actualizat la",
+  "updated": "2026-12-07",
+  "form": {
+    "title": "Declarația de retragere",
+    "name": "Numele tău",
+    "email": "E-mail",
+    "emailHint": "Aici primești confirmarea retragerii.",
+    "order": "Numărul comenzii",
+    "orderHint": "Îl găsești în e-mailul de confirmare a comenzii.",
+    "scope": "La ce renunți",
+    "scopeAll": "La toată comanda",
+    "scopeSome": "Doar la unele produse",
+    "items": "Produsele la care renunți",
+    "itemsHint": "Scrie numele produselor și câte bucăți.",
+    "iban": "Contul (IBAN) pentru rambursare",
+    "ibanHint": "Doar dacă ai plătit ramburs. La plata cu cardul banii se întorc pe card.",
+    "note": "Mesaj",
+    "noteHint": "Nu trebuie să ne spui de ce renunți.",
+    "optional": "opțional",
+    "review": "Mai departe",
+    "reviewTitle": "Verifică declarația",
+    "reviewText": "Aceasta este declarația pe care ne-o trimiți. Dacă totul e corect, confirmă.",
+    "edit": "Modifică",
+    "confirm": "Confirmă retragerea",
+    "sending": "Se trimite…",
+    "doneTitle": "Am primit declarația ta de retragere",
+    "doneText": "Ai trimis-o la {date}. Confirmarea, cu tot conținutul declarației, pleacă acum la {email}. Tot acolo îți scriem adresa la care trimiți produsul înapoi.",
+    "errorTitle": "Declarația nu a putut fi trimisă",
+    "errorText": "A apărut o eroare pe site. Termenul nu se pierde: trimite aceeași declarație pe e-mail, cu butonul de mai jos, sau sună-ne la +40 766 320 211.",
+    "errorMail": "Trimite declarația pe e-mail",
+    "mailSubject": "Retragere din contract, comanda",
+    "required": "Completează acest câmp."
+  },
+  "sections": [
+    {
+      "id": "formular",
+      "title": "Formularul tip",
+      "blocks": [
+        "Dacă preferi e-mailul sau poșta, poți copia textul de mai jos (modelul din anexa OUG 34/2014) sau poți scrie orice mesaj clar că renunți la comandă.",
+        "Către Davinci Security SRL, Str. Carei nr. 1, B.A11, Sector 2, București, România, [contact@plasmathor.ro](mailto:contact@plasmathor.ro):",
+        "Vă informez prin prezenta cu privire la retragerea mea din contractul referitor la vânzarea următoarelor produse: …",
+        {
+          "list": [
+            "Comandate la data … / primite la data …",
+            "Numele consumatorului: …",
+            "Adresa consumatorului: …",
+            "Semnătura consumatorului (doar dacă trimiți formularul pe hârtie): …",
+            "Data: …"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dupa",
+      "title": "Ce urmează",
+      "blocks": [
+        "Trimite produsul înapoi în cel mult 14 zile de la retragere. Costul transportului înapoi îl plătești tu, iar banii, inclusiv livrarea standard, îi primești în cel mult 14 zile de la data la care am primit declarația. Toate detaliile sunt pe pagina [Retururi](/ro/returns)."
+      ]
+    }
+  ]
+}

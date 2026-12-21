@@ -1,0 +1,1259 @@
+{
+  "_note": "The story under a product page's buy area, per product handle, or per family (colours without their own story use it). Every part is optional: a part shows only when it is here.",
+  "rodin-coil-t6-akasha-core": {
+    "showroom": true,
+    "summary": "Copper wire over amethyst and lapis lazuli, lit from within in any colour. 20 cm across.",
+    "mood": {
+      "image": "/photos/t6-rainbow-slate.webp",
+      "width": 1376,
+      "height": 768,
+      "alt": "Rodin Coil T6 lit in rainbow colours on a slate base",
+      "line": "A sculpture of copper and crystal that fills the room with light."
+    },
+    "handmade": "Every T6 is put together by hand, from the first crystal to the base.",
+    "light": [
+      "Violet",
+      "Blue",
+      "Green",
+      "Magenta",
+      "Rainbow"
+    ],
+    "details": [
+      {
+        "label": "Diameter",
+        "value": "20 cm"
+      },
+      {
+        "label": "Crystals",
+        "value": "Raw amethyst and lapis lazuli, set in resin"
+      },
+      {
+        "label": "Winding",
+        "value": "Copper wire in the Rodin pattern"
+      },
+      {
+        "label": "Light",
+        "value": "Built-in LEDs, any colour"
+      },
+      {
+        "label": "Control",
+        "value": "Akasha Core app on a phone or tablet, 370 programs"
+      },
+      {
+        "label": "Coils",
+        "value": "3: two work together, one on its own"
+      },
+      {
+        "label": "Coil impedance",
+        "value": "5 Ω"
+      },
+      {
+        "label": "Signal power",
+        "value": "50 W"
+      },
+      {
+        "label": "Sold separately",
+        "value": "Tripod, case, Plasma Core Vial"
+      }
+    ],
+    "measure": "20 cm",
+    "pairs": [
+      "plasma-core-vial",
+      "pyramid-a-new-earth",
+      "pyramid-thor-amethyst",
+      "pendant-magenta"
+    ]
+  },
+  "rodin-pendant": {
+    "summary": "A small Rodin coil to wear: copper wire wound by hand around a 44 mm torus, in ten colours.",
+    "about": {
+      "title": "A Rodin coil you can wear",
+      "text": [
+        "The same torus shape and Rodin winding as our large coils, at a size you can wear every day. Each pendant is wound by hand with copper wire.",
+        "Wear it as jewellery, as a symbol you keep with you, or keep it close during meditation and quiet moments. Ten colours, from bright magenta to black: choose yours, or one to give."
+      ],
+      "image": "/photos/pendants/rodin-pendants-all-colours.webp",
+      "width": 1500,
+      "height": 1000,
+      "alt": "Rodin pendants in all ten colours"
+    },
+    "details": [
+      {
+        "label": "Diameter",
+        "value": "44 mm"
+      },
+      {
+        "label": "Body",
+        "value": "Non-toxic PLA"
+      },
+      {
+        "label": "Winding",
+        "value": "Copper wire, Rodin pattern"
+      },
+      {
+        "label": "Made",
+        "value": "By hand"
+      },
+      {
+        "label": "Cord",
+        "value": "Black cord with a copper-coloured ring"
+      },
+      {
+        "label": "Colours",
+        "value": "10"
+      },
+      {
+        "label": "In the box",
+        "value": "Instructions for use"
+      }
+    ],
+    "measure": "44 mm",
+    "idea": {
+      "title": "The idea behind it",
+      "text": [
+        "The PlasmaThor Rodin pendant is more than a piece of jewellery. It is conceived as a harmonising tool, inspired by minds who explored the energetic structure of the universe: a bridge between old knowledge and modern theory, between science and spirituality.",
+        "Its shape is the torus, the field in which energy flows in a spiral, from the centre outwards and back again. The torus is tied to the Flower of Life, an ancient symbol of harmony found in many cultures, a reminder of how all living things are connected.",
+        "The electromagnetic field of the heart is recognised as the strongest rhythmic field the body makes: it surrounds every cell and reaches several metres out, in every direction. Through inductive coupling, this field interacts and harmonises with the amplified energy of the pendant. The pendant supports a meditative state, the body's energetic balance and spiritual growth, and offers energetic protection."
+      ],
+      "people": [
+        {
+          "name": "Nikola Tesla",
+          "text": "Visionary and inventor. He left us his ideas on energy, frequency and resonance in the universe."
+        },
+        {
+          "name": "Marko Rodin",
+          "text": "Through vortex mathematics he showed how energy organises itself in spirals and vortices. The pendant's winding carries his name."
+        },
+        {
+          "name": "Ken L. Wheeler",
+          "text": "In his book The Secret of the Magnet, he describes how energy shows itself in the physical world."
+        }
+      ],
+      "note": "A companion for meditation, relaxation and balance. It is not a medical device."
+    },
+    "pairs": [
+      "rodin-coil-t6-akasha-core",
+      "pendant-seed-of-life-silver",
+      "pendant-flower-of-life",
+      "pendant-tree-of-life"
+    ]
+  },
+  "seed-of-life-pendant": {
+    "summary": "The symbol of the seven circles on a 40 mm marine stainless steel pendant, with plasma inside.",
+    "about": {
+      "title": "Seven circles, one beginning",
+      "text": [
+        "The Seed of Life is one of the fundamental symbols of sacred geometry: seven interlocking circles that start from one centre and extend outwards in harmony. It stands for the beginning of creation, unity and the growth of life.",
+        "PlasmaThor plasma technology is built into the pendant, in a size you can wear close to the body all day. It suits women and men, in three colours: silver, rose gold and black."
+      ],
+      "image": "/photos/pendants/seed-of-life-all-colours.webp",
+      "width": 1500,
+      "height": 1000,
+      "alt": "Seed of Life pendants in silver, rose gold and black"
+    },
+    "details": [
+      {
+        "label": "Diameter",
+        "value": "40 mm"
+      },
+      {
+        "label": "Material",
+        "value": "Marine stainless steel, hypoallergenic"
+      },
+      {
+        "label": "Withstands",
+        "value": "Corrosion, sweat, salt water"
+      },
+      {
+        "label": "Colours",
+        "value": "3"
+      },
+      {
+        "label": "Power",
+        "value": "No batteries, no charging"
+      },
+      {
+        "label": "Wear",
+        "value": "Every day, around the neck"
+      },
+      {
+        "label": "Suits",
+        "value": "Women and men"
+      }
+    ],
+    "measure": "40 mm",
+    "drawing": "seed",
+    "idea": {
+      "title": "The idea behind it",
+      "text": [
+        "In spiritual traditions, the Seed of Life is associated with harmony and balance, with the unity of body, mind and spirit, with the start of a new cycle and with the bond between people, nature and the Universe.",
+        "We live surrounded by mobile phones, Wi-Fi, Bluetooth, 5G networks and other sources of electromagnetic fields. The pendant is designed for personal energetic harmony and balance in that environment, at home, at work or while travelling."
+      ],
+      "people": [
+        {
+          "name": "Grounding and centring",
+          "text": "Supports energetic balance and a sense of stability through the day."
+        },
+        {
+          "name": "Meditation and relaxation",
+          "text": "Accompanies your daily practice and supports focus and presence."
+        },
+        {
+          "name": "Always active",
+          "text": "It needs no activation, batteries or charging. The plasma does not expire."
+        }
+      ],
+      "note": "An accessory for wellbeing and energetic harmonisation practices. It is not a medical device."
+    },
+    "pairs": [
+      "pendant-flower-of-life",
+      "pendant-tree-of-life",
+      "pendant-magenta",
+      "bracelet-black"
+    ]
+  },
+  "pendant-flower-of-life": {
+    "summary": "The Flower of Life in gold on green. Inside the marine steel case: liquid plasma, black tourmaline and tachyonised beads.",
+    "about": {
+      "title": "The pattern everything starts from",
+      "text": [
+        "The Flower of Life is believed to represent the cycle of creation: all life comes from a single source, the circle in the middle of the pattern. It is seen as a plan for everything that exists, from atoms to planets.",
+        "The pendant carries the symbol on its face and the plasma inside. The case is hypoallergenic 316L marine stainless steel, made to last a lifetime. The chain is included."
+      ],
+      "image": "/photos/pendants/flower-of-life-dark.webp",
+      "width": 1500,
+      "height": 1000,
+      "alt": "The Flower of Life pendant on a dark background"
+    },
+    "details": [
+      {
+        "label": "Diameter",
+        "value": "34 mm"
+      },
+      {
+        "label": "Thickness",
+        "value": "8 mm"
+      },
+      {
+        "label": "Case",
+        "value": "316L marine stainless steel, hypoallergenic"
+      },
+      {
+        "label": "Plasma",
+        "value": "CO₂, ZnO, Ca and Mg, liquid"
+      },
+      {
+        "label": "With the plasma",
+        "value": "Black tourmaline and tachyonised beads"
+      },
+      {
+        "label": "Chain",
+        "value": "Included"
+      },
+      {
+        "label": "In the box",
+        "value": "Instructions in Romanian"
+      }
+    ],
+    "measure": "34 mm",
+    "drawing": "flower",
+    "idea": {
+      "title": "What it carries inside",
+      "text": [
+        "The pendant is designed as a compact, elegant personal protector against EMF and 5G radiation. You can also use it in meditation or to balance the chakras.",
+        "Plasma technology works on principles similar to those of acupuncture. The pendant constantly and naturally emits magnetic and gravitational fields to balance the body."
+      ],
+      "people": [
+        {
+          "name": "The plasma",
+          "text": "CO₂ for the energetic balance of the physical body, ZnO for the emotional body, Mg for the muscular system, Ca for the skeletal system."
+        },
+        {
+          "name": "Black tourmaline",
+          "text": "Used since ancient times for protection and grounding. It absorbs the electromagnetic energy given off by phones and computers."
+        },
+        {
+          "name": "Tachyonised beads",
+          "text": "They complete the mix, for energy and protection every day. The plasma does not expire."
+        }
+      ],
+      "note": "A companion for meditation, relaxation and balance. It is not a medical device."
+    },
+    "pairs": [
+      "pendant-tree-of-life",
+      "pendant-seed-of-life-rose-gold",
+      "pendant-magenta",
+      "bracelet-black"
+    ]
+  },
+  "pendant-tree-of-life": {
+    "summary": "The Tree of Life in gold on green. Inside the marine steel case: liquid plasma, black tourmaline and tachyonised beads.",
+    "about": {
+      "title": "Roots, trunk, crown",
+      "text": [
+        "In every civilisation the tree has a place of its own: the tree of life, the tree of knowledge, the axis of the world. Its trunk joins the energies of the sky with those of the earth, and its branches, roots and leaf veins repeat the shape of the whole in miniature.",
+        "The pendant carries the symbol on its face and the plasma inside. The case is hypoallergenic 316L marine stainless steel, made to last a lifetime. The chain is included."
+      ],
+      "image": "/photos/pendants/tree-of-life-close.webp",
+      "width": 1350,
+      "height": 900,
+      "alt": "The Tree of Life pendant seen from the front"
+    },
+    "details": [
+      {
+        "label": "Diameter",
+        "value": "30 mm"
+      },
+      {
+        "label": "Thickness",
+        "value": "8 mm"
+      },
+      {
+        "label": "Case",
+        "value": "316L marine stainless steel, hypoallergenic"
+      },
+      {
+        "label": "Plasma",
+        "value": "CO₂, ZnO, Ca and Mg, liquid"
+      },
+      {
+        "label": "With the plasma",
+        "value": "Black tourmaline and tachyonised beads"
+      },
+      {
+        "label": "Chain",
+        "value": "Included"
+      },
+      {
+        "label": "In the box",
+        "value": "Instructions in Romanian"
+      }
+    ],
+    "measure": "30 mm",
+    "drawing": "tree",
+    "idea": {
+      "title": "What it carries inside",
+      "text": [
+        "The pendant is designed as a compact, elegant personal protector against EMF and 5G radiation. You can also use it in meditation or to balance the chakras.",
+        "Plasma technology works on principles similar to those of acupuncture. The pendant constantly and naturally emits magnetic and gravitational fields to balance the body."
+      ],
+      "people": [
+        {
+          "name": "The plasma",
+          "text": "CO₂ for the energetic balance of the physical body, ZnO for the emotional body, Mg for the muscular system, Ca for the skeletal system."
+        },
+        {
+          "name": "Black tourmaline",
+          "text": "Used since ancient times for protection and grounding. It absorbs the electromagnetic energy given off by phones and computers."
+        },
+        {
+          "name": "Tachyonised beads",
+          "text": "They complete the mix, for energy and protection every day. The plasma does not expire."
+        }
+      ],
+      "note": "A companion for meditation, relaxation and balance. It is not a medical device."
+    },
+    "pairs": [
+      "pendant-flower-of-life",
+      "pendant-seed-of-life-rose-gold",
+      "pendant-magenta",
+      "bracelet-black"
+    ]
+  },
+  "thor-pyramid": {
+    "summary": "A small handmade orgone pyramid: resin with liquid plasma, pyrite and the stone you choose, around a vial wound with 24k gold-plated copper wire.",
+    "option": "Stone",
+    "about": {
+      "title": "Plasma, pyrite and your stone",
+      "text": [
+        "Each Thor pyramid is built by hand from top-quality resin mixed with liquid plasma, pyrite and a stone: amethyst, black tourmaline, citrine, purple agate, tiger's eye or the Heart of Atlantis mix, plus Matrix, with titanium and shungite, and PYR, with 24k gold leaf.",
+        "In the centre sits a vial charged with a plasma mix of CO₂, ZnO, Mg, Ag and Au, wound with 24k gold-plated copper wire to capture the cosmic flow.",
+        "The pyramid connects with our biofields and balances us energetically within about 6 m² of it. Place it where you spend most of your time: on the desk, by the bed, in the living room. It is ideal for any space where you want to raise the energetic vibration."
+      ],
+      "image": "/photos/pyramids/thor-pyramids-six-stones.webp",
+      "width": 1500,
+      "height": 1000,
+      "alt": "Six Thor pyramids seen from above: amethyst, citrine, purple agate, tiger's eye, Heart of Atlantis and black tourmaline"
+    },
+    "choices": {
+      "title": "Choose your stone",
+      "text": "The same pyramid, eight mixes. Every one is made with liquid plasma; the stones set them apart.",
+      "items": {
+        "pyramid-thor-amethyst": {
+          "made": "Plasma, pyrite, amethyst",
+          "text": "Amethyst promotes calm and balance, inner peace and the letting go of negative thoughts, and is valued around the world for soothing stress and anxiety."
+        },
+        "pyramid-thor-black-tourmaline": {
+          "made": "Plasma, pyrite, black tourmaline",
+          "text": "A very strong stone for those who want a constant mantle of protection. Black tourmaline is unique among minerals in absorbing electromagnetic radiation and neutralising it."
+        },
+        "pyramid-thor-citrine": {
+          "made": "Plasma, pyrite, citrine",
+          "text": "Citrine encourages growth and self-love, raises self-esteem and confidence, improves motivation and awakens creativity and self-expression."
+        },
+        "pyramid-thor-purple-agate": {
+          "made": "Plasma, pyrite, purple agate",
+          "text": "Purple agate harmonises yin and yang, the positive and negative forces that hold the Universe in place. A calming stone that works slowly but brings great strength."
+        },
+        "pyramid-thor-tigers-eye": {
+          "made": "Plasma, pyrite, tiger's eye",
+          "text": "Tiger's eye supports vitality and action. By balancing the solar plexus chakra it helps you stay grounded and centred, even in the middle of chaos, and brings courage to every part of life."
+        },
+        "pyramid-thor-heart-of-atlantis": {
+          "made": "Plasma, pyrite, Dalmatian jasper, carnelian, coral",
+          "text": "Dalmatian jasper for stability, grounding and emotional balance; carnelian, held sacred in ancient Egypt and Tibet, for peace and harmony."
+        },
+        "pyramid-thor-matrix": {
+          "made": "Plasma, titanium powder, shungite",
+          "text": "Nano titanium (TiO₂) strengthens and amplifies the flow of orgone and plasma. Shungite is a rare carbon from some of the oldest rocks on Earth, over 2 billion years old."
+        },
+        "pyramid-thor-pyr": {
+          "made": "Plasma, pyrite, 24k gold leaf",
+          "text": "Pyrite, a talisman of prosperity and luck, with a strong protective role against negative energies; 24k gold brings the joy of living, balance and protection."
+        }
+      }
+    },
+    "details": [
+      {
+        "label": "Height",
+        "value": "6 cm"
+      },
+      {
+        "label": "Weight",
+        "value": "424 g"
+      },
+      {
+        "label": "Body",
+        "value": "Resin with liquid plasma and stones"
+      },
+      {
+        "label": "Centre",
+        "value": "Vial with a plasma mix of CO₂, ZnO, Mg, Ag, Au"
+      },
+      {
+        "label": "Coil",
+        "value": "Copper wire, 24k gold-plated"
+      },
+      {
+        "label": "Range",
+        "value": "About 6 m²"
+      },
+      {
+        "label": "Made",
+        "value": "By hand"
+      }
+    ],
+    "measure": "9.5 cm",
+    "drawing": "pyramid",
+    "idea": {
+      "title": "Plasma, the fourth state of matter",
+      "text": [
+        "Plasma is the fourth state of matter, and the main state of the matter stars are made of: the state of matter that prevails in the whole Universe. Every atom, planet, star or galaxy has a gravitational field and a magnetic field; together they form one system, contraction and expansion.",
+        "This technology works with nanomaterials and liquid plasma, through which plasma fields flow. Plasma balances emotions, soul and body. Staying near the pyramid, your body keeps finding its balance and handles stress and the daily routine more easily."
+      ],
+      "people": [
+        {
+          "name": "Close to you",
+          "text": "Place it near the spot where you spend most of your time. Its field reaches about 6 m² around it."
+        },
+        {
+          "name": "From a distance",
+          "text": "Write on a piece of paper, in pencil, what you wish for, without negations: the Universe does not recognise the word “no”. Add a DNA sample, yours or several people's, and set the pyramid on top."
+        },
+        {
+          "name": "By intention",
+          "text": "The plasma in the pyramid can be programmed very easily through intention, with the help of the thought-form."
+        }
+      ],
+      "note": "A companion for meditation, relaxation and balance. It is not a medical device."
+    },
+    "pairs": [
+      "pyramid-a-new-earth",
+      "pyramid-home",
+      "rodin-coil-t6-akasha-core",
+      "pendant-flower-of-life"
+    ]
+  },
+  "plasmathor-pyramid": {
+    "option": "Model",
+    "named": true,
+    "compare": {
+      "title": "Home, Home Silver and PRO",
+      "text": "All three have a crystal Rodin coil, a 5 W signal generator, 50 W Bluetooth audio and lights with a remote.",
+      "rows": [
+        {
+          "label": "Base",
+          "values": {
+            "pyramid-home": "30 × 30 cm",
+            "pyramid-home-silver": "30 × 30 cm",
+            "pyramid-pro": "30 × 30 cm"
+          }
+        },
+        {
+          "label": "Weight",
+          "values": {
+            "pyramid-home": "9 kg",
+            "pyramid-home-silver": "3 kg",
+            "pyramid-pro": "9 kg"
+          }
+        },
+        {
+          "label": "Crystals",
+          "values": {
+            "pyramid-home": "Amethyst tip, Tachyon crystals",
+            "pyramid-home-silver": "Citrine and amethyst",
+            "pyramid-pro": "Amethyst tip, Tachyon crystals"
+          }
+        },
+        {
+          "label": "Plasma mix",
+          "values": {
+            "pyramid-home": "CO₂, ZnO, Au, Ag",
+            "pyramid-home-silver": "CO₂, ZnO, Au, Ag, in the central vial",
+            "pyramid-pro": "5 litres"
+          }
+        },
+        {
+          "label": "Projector",
+          "values": {
+            "pyramid-home": "No",
+            "pyramid-home-silver": "No",
+            "pyramid-pro": "Yes"
+          }
+        }
+      ]
+    },
+    "pairs": [
+      "rodin-coil-t6-akasha-core",
+      "plasma-vial",
+      "pyramid-thor-amethyst",
+      "pyramid-a-new-earth"
+    ]
+  },
+  "pyramid-home": {
+    "summary": "A clear pyramid with a crystal Rodin coil, an amethyst tip and light in 7 shades. The base is 30 × 30 cm.",
+    "about": {
+      "title": "Energy protection for your home",
+      "text": [
+        "The PlasmaThor Home pyramid harmonises and balances the energy bodies and gives your home energy protection. It is designed for meditation and relaxation.",
+        "At the tip sits an amethyst crystal wound with 24k gold-plated wire, topped by a removable crystal sphere. Sound reaches it over Bluetooth.",
+        "It suits homes, offices, massage salons, yoga studios and alternative therapy practices."
+      ],
+      "image": "/photos/pyramids/home-light-violet.webp",
+      "width": 600,
+      "height": 600,
+      "alt": "PlasmaThor Home pyramid lit in violet"
+    },
+    "lights": {
+      "title": "The light inside",
+      "text": "The LEDs inside have 7 shades and 20 programs, changed with the remote. Pick a colour to see the pyramid in it.",
+      "label": "Light colour",
+      "width": 600,
+      "height": 600,
+      "frames": [
+        {
+          "image": "/photos/pyramids/home-light-blue.webp",
+          "name": "Blue",
+          "led": "#4aa8f5"
+        },
+        {
+          "image": "/photos/pyramids/home-light-violet.webp",
+          "name": "Violet",
+          "led": "#7a3cf0"
+        },
+        {
+          "image": "/photos/pyramids/home-light-green.webp",
+          "name": "Green",
+          "led": "#8fd98a"
+        },
+        {
+          "image": "/photos/pyramids/home-light-red.webp",
+          "name": "Red",
+          "led": "#f0452f"
+        },
+        {
+          "image": "/photos/pyramids/home-light-yellow.webp",
+          "name": "Yellow",
+          "led": "#f5d640"
+        }
+      ]
+    },
+    "details": [
+      {
+        "label": "Base",
+        "value": "30 × 30 cm"
+      },
+      {
+        "label": "Weight",
+        "value": "9 kg"
+      },
+      {
+        "label": "Coil",
+        "value": "Crystal Rodin coil"
+      },
+      {
+        "label": "Tip",
+        "value": "Amethyst wound with 24k gold-plated wire, Tachyon crystals"
+      },
+      {
+        "label": "Plasma mix",
+        "value": "CO₂, ZnO, Au, Ag"
+      },
+      {
+        "label": "Signal generator",
+        "value": "5 W"
+      },
+      {
+        "label": "Audio",
+        "value": "50 W, over Bluetooth"
+      },
+      {
+        "label": "Light",
+        "value": "RGB LEDs, 7 shades, 20 programs"
+      },
+      {
+        "label": "In the box",
+        "value": "RGB remote, 40 mm crystal sphere, manual in Romanian"
+      },
+      {
+        "label": "Delivery",
+        "value": "2 weeks"
+      }
+    ]
+  },
+  "pyramid-home-silver": {
+    "summary": "A silver base, a Rodin coil resting on citrine and amethyst crystals, and a symbol on each face. The base is 30 × 30 cm.",
+    "mood": {
+      "image": "/photos/pyramids/home-silver-smoke.webp",
+      "width": 2000,
+      "height": 1333,
+      "alt": "PlasmaThor Home Silver pyramid in smoke on a dark background",
+      "line": "Crystal, copper and plasma under four clear faces."
+    },
+    "about": {
+      "title": "Citrine and amethyst under the coil",
+      "text": [
+        "The crystal Rodin coil is wound with copper wire and rests on a bed of citrine and amethyst. The vial in the centre holds the plasma mix of CO₂, ZnO, Au and Ag.",
+        "The pyramid harmonises and balances the energy bodies and gives your home energy protection. It is designed for meditation and relaxation."
+      ],
+      "image": "/photos/pyramids/home-silver-coil.webp",
+      "width": 1400,
+      "height": 933,
+      "alt": "The crystal Rodin coil with copper wire on citrine and amethyst crystals"
+    },
+    "lights": {
+      "title": "The light inside",
+      "text": "The LEDs inside have 7 shades and 20 programs, changed with the remote. Pick a colour to see the pyramid in it.",
+      "label": "Light colour",
+      "width": 1400,
+      "height": 933,
+      "dark": true,
+      "frames": [
+        {
+          "image": "/photos/pyramids/home-silver-light-magenta.webp",
+          "name": "Magenta",
+          "led": "#e23cf0"
+        },
+        {
+          "image": "/photos/pyramids/home-silver-light-white.webp",
+          "name": "Cool white",
+          "led": "#c9d6ff"
+        },
+        {
+          "image": "/photos/pyramids/home-silver-light-azure.webp",
+          "name": "Azure",
+          "led": "#2aa6e8"
+        },
+        {
+          "image": "/photos/pyramids/home-silver-light-indigo.webp",
+          "name": "Indigo",
+          "led": "#5a4cf5"
+        },
+        {
+          "image": "/photos/pyramids/home-silver-light-red.webp",
+          "name": "Red",
+          "led": "#ff2a1f"
+        },
+        {
+          "image": "/photos/pyramids/home-silver-light-lime.webp",
+          "name": "Lime",
+          "led": "#c8ee7a"
+        }
+      ]
+    },
+    "closer": {
+      "title": "Up close",
+      "text": "Every part shows through the clear faces.",
+      "items": [
+        {
+          "image": "/photos/pyramids/home-silver-symbol.webp",
+          "alt": "Symbol of interlaced circles on a face of the pyramid",
+          "title": "The symbols",
+          "text": "The sun, the triple spiral, Om and the flower of circles, one on each face."
+        },
+        {
+          "image": "/photos/pyramids/home-silver-winding.webp",
+          "alt": "Copper wires crossing over the coil",
+          "title": "The winding",
+          "text": "Copper wire crosses over the crystal in the Rodin pattern."
+        },
+        {
+          "image": "/photos/pyramids/home-silver-sphere.webp",
+          "alt": "The crystal sphere at the tip of the pyramid",
+          "title": "The sphere",
+          "text": "A 40 mm crystal sphere at the tip, which you can take off."
+        }
+      ]
+    },
+    "details": [
+      {
+        "label": "Base",
+        "value": "30 × 30 cm"
+      },
+      {
+        "label": "Weight",
+        "value": "3 kg"
+      },
+      {
+        "label": "Coil",
+        "value": "Crystal Rodin coil"
+      },
+      {
+        "label": "Crystals",
+        "value": "Citrine and amethyst"
+      },
+      {
+        "label": "Plasma mix",
+        "value": "CO₂, ZnO, Au, Ag, in the central vial"
+      },
+      {
+        "label": "Signal generator",
+        "value": "5 W"
+      },
+      {
+        "label": "Audio",
+        "value": "50 W, over Bluetooth"
+      },
+      {
+        "label": "Light",
+        "value": "RGB LEDs, 7 shades, 20 programs"
+      },
+      {
+        "label": "In the box",
+        "value": "RGB remote, 40 mm crystal sphere, manual in Romanian"
+      },
+      {
+        "label": "Delivery",
+        "value": "2 days"
+      }
+    ]
+  },
+  "pyramid-pro": {
+    "summary": "A radionic device with a projector, 5 litres of plasma mix and a crystal Rodin coil. The base is 30 × 30 cm, the height 30 cm.",
+    "about": {
+      "title": "Built for work at a distance too",
+      "text": [
+        "The PRO pyramid works close to its plasma field and also at a distance, through the projector or with a DNA sample placed in the King's Chamber.",
+        "Inside are 5 litres of plasma mix, with gold, silver, zinc, CO₂, magnesium, sulphur and others. A third of the way up sits the coil of crystals and resin, wound with copper wire in different directions."
+      ],
+      "image": "/photos/pyramids/pro-projector-light.webp",
+      "width": 600,
+      "height": 600,
+      "alt": "The projector lighting the coil inside the PRO pyramid"
+    },
+    "closer": {
+      "title": "The projector, the chamber and the app",
+      "text": "The pyramid plugs into 220 V and uses 30 W.",
+      "items": [
+        {
+          "image": "/photos/pyramids/pro-projector-dark.webp",
+          "alt": "Light from the projector entering the pyramid",
+          "title": "The projector",
+          "text": "It connects to a laptop or desktop and sends a photo of a person or a place into the pyramid, for energising at a distance."
+        },
+        {
+          "image": "/photos/pyramids/pro-chamber.webp",
+          "alt": "The round opening of the King's Chamber",
+          "title": "The King's Chamber",
+          "text": "A tube a third of the way up, where you place the DNA sample. The projector mounts on its outside."
+        },
+        {
+          "image": "/photos/pyramids/pro-whole.webp",
+          "alt": "PlasmaThor PRO pyramid with the projector mounted",
+          "title": "Z-App",
+          "text": "The phone app sends the frequencies over Bluetooth to the Rodin coil."
+        }
+      ]
+    },
+    "details": [
+      {
+        "label": "Base",
+        "value": "30 × 30 cm"
+      },
+      {
+        "label": "Height",
+        "value": "30 cm"
+      },
+      {
+        "label": "Weight",
+        "value": "9 kg"
+      },
+      {
+        "label": "Coil",
+        "value": "Crystal Rodin coil"
+      },
+      {
+        "label": "Tip",
+        "value": "Amethyst wound with 24k gold-plated wire, Tachyon crystals"
+      },
+      {
+        "label": "Plasma mix",
+        "value": "5 litres"
+      },
+      {
+        "label": "Signal generator",
+        "value": "5 W"
+      },
+      {
+        "label": "Audio",
+        "value": "50 W, over Bluetooth"
+      },
+      {
+        "label": "Light",
+        "value": "RGB LEDs, 7 shades, 20 programs"
+      },
+      {
+        "label": "Power",
+        "value": "220 V, 30 W"
+      },
+      {
+        "label": "In the box",
+        "value": "Projector, RGB remote, removable crystal sphere, manual in Romanian"
+      }
+    ]
+  },
+  "plasma-bracelet": {
+    "summary": "A silicone tube filled with plasma, dressed in a braided mesh and hermetically sealed. 16 colours, seven sizes from 16 to 22 cm.",
+    "about": {
+      "title": "Plasma you wear on your wrist",
+      "text": [
+        "Each bracelet is made by hand from a silicone tube with a polypropylene mesh, filled with plasma and hermetically sealed with stainless steel ends.",
+        "Plasma works in favour of the info-energetic body and, in time, on the physical body too. As you wear the bracelet, your body will keep balancing itself and will handle stress and the daily routine more easily.",
+        "Plasma does not expire."
+      ],
+      "image": "/photos/bracelets/all-colours.webp",
+      "width": 600,
+      "height": 600,
+      "alt": "The plasma bracelets laid out in a circle in all their colours"
+    },
+    "closer": {
+      "title": "Three clasps",
+      "text": "The clasp differs from colour to colour: yours is the one in the photo at the top.",
+      "items": [
+        {
+          "image": "/photos/bracelets/clasp-steel-wide.webp",
+          "alt": "Stainless steel clasp on the purple bracelet",
+          "title": "Steel with a flap",
+          "text": "Polished metal, no stones."
+        },
+        {
+          "image": "/photos/bracelets/clasp-zirconium-wide.webp",
+          "alt": "White zirconium clasp on the black bracelet",
+          "title": "Zirconium stones",
+          "text": "Two ends covered in white or black stones."
+        },
+        {
+          "image": "/photos/bracelets/clasp-gold-wide.webp",
+          "alt": "Gold-toned clasp with black stones on the red bracelet",
+          "title": "Gold-toned, with a hook",
+          "text": "Black stones on gold-toned metal, on the red bracelet."
+        }
+      ],
+      "wide": true
+    },
+    "details": [
+      {
+        "label": "Circumference",
+        "value": "16–22 cm, seven sizes"
+      },
+      {
+        "label": "Inside",
+        "value": "Silicone tube filled with plasma"
+      },
+      {
+        "label": "Outside",
+        "value": "Braided polypropylene mesh"
+      },
+      {
+        "label": "Ends",
+        "value": "Stainless steel, with zirconium stones on some colours"
+      },
+      {
+        "label": "Plasma",
+        "value": "8 kinds to choose from"
+      },
+      {
+        "label": "Made",
+        "value": "By hand"
+      }
+    ],
+    "drawing": "bracelet",
+    "idea": {
+      "title": "The plasma stars are made of",
+      "text": [
+        "Plasma is the main state of the matter stars are built from, and so the prevailing state of matter in the whole Universe. Every entity, be it an atom, a planet, a star or a galaxy, has a gravitational field and a magnetic field.",
+        "The bracelet works with nanomaterials and liquid plasma, through which the plasma fields circulate. It is the primordial vibration of energy, which helps restore energetic balance."
+      ],
+      "people": [
+        {
+          "name": "The magnetic field",
+          "text": "Flows outward from the plasma. It is expansion."
+        },
+        {
+          "name": "The gravitational field",
+          "text": "Returns into the plasma. It is contraction, attraction."
+        },
+        {
+          "name": "Balance",
+          "text": "Plasma balances the emotions, the soul and the body."
+        }
+      ],
+      "note": "A companion for meditation, relaxation and balance. It is not a medical device."
+    },
+    "pairs": [
+      "pendant-magenta",
+      "plasma-vial",
+      "pyramid-thor-amethyst",
+      "pendant-flower-of-life"
+    ],
+    "wide": true
+  },
+  "h2-inhaler": {
+    "option": "Model",
+    "named": true,
+    "about": {
+      "title": "Water, electricity, hydrogen",
+      "text": [
+        "The device splits distilled water into hydrogen and oxygen by electrolysis, with nothing else added. Each gas has its own outlet: you breathe the hydrogen through a nasal cannula, alone or together with the oxygen.",
+        "Set the timer from 1 to 8 hours; night mode dims the display. Use it while you rest, watch television or work."
+      ],
+      "image": "/photos/hydrogen/inhaler-worn.webp",
+      "width": 1000,
+      "height": 800,
+      "alt": "A woman wearing the inhaler's nasal cannula"
+    },
+    "compare": {
+      "title": "900 or 1500 ml",
+      "text": "The same technology, two flow rates. The name is the total gas per minute.",
+      "rows": [
+        {
+          "label": "Hydrogen",
+          "values": {
+            "hydrogen-inhaler-900": "600 ml/min",
+            "hydrogen-inhaler-1500": "1000 ml/min"
+          }
+        },
+        {
+          "label": "Oxygen",
+          "values": {
+            "hydrogen-inhaler-900": "300 ml/min",
+            "hydrogen-inhaler-1500": "500 ml/min"
+          }
+        },
+        {
+          "label": "In drinking water",
+          "values": {
+            "hydrogen-inhaler-900": "900 ppb",
+            "hydrogen-inhaler-1500": "1500 ppb"
+          }
+        },
+        {
+          "label": "Dimensions",
+          "values": {
+            "hydrogen-inhaler-900": "300 × 193 × 285 mm",
+            "hydrogen-inhaler-1500": "235 × 253 × 360 mm"
+          }
+        },
+        {
+          "label": "Weight",
+          "values": {
+            "hydrogen-inhaler-900": "5.7 kg",
+            "hydrogen-inhaler-1500": "9 kg"
+          }
+        },
+        {
+          "label": "Power",
+          "values": {
+            "hydrogen-inhaler-900": "Under 200 W",
+            "hydrogen-inhaler-1500": "Under 300 W"
+          }
+        }
+      ]
+    },
+    "details": [
+      {
+        "label": "Purity",
+        "value": "99.9% hydrogen"
+      },
+      {
+        "label": "Water",
+        "value": "Distilled only, 3 ppm at most"
+      },
+      {
+        "label": "Tank",
+        "value": "2.8 litres"
+      },
+      {
+        "label": "Timer",
+        "value": "1, 2, 3, 5 or 8 hours"
+      },
+      {
+        "label": "Service life",
+        "value": "10,000 hours"
+      },
+      {
+        "label": "Water change",
+        "value": "Every 20 hours of use"
+      },
+      {
+        "label": "In the box",
+        "value": "Nasal cannulas, hydrogen goggles, attachment for drinking water, manual"
+      },
+      {
+        "label": "Guarantee",
+        "value": "2 years"
+      }
+    ],
+    "idea": {
+      "title": "How to use it",
+      "text": [
+        "Start with about half an hour a day. After a few days move to half an hour in the morning and half an hour in the evening, and after a week or two to an hour in the morning and an hour in the evening.",
+        "Molecular hydrogen is a powerful antioxidant that enters the body through the lungs. Oxygen is added with a Y-shaped tube, for example after exercise; half an hour is usually enough."
+      ],
+      "people": [
+        {
+          "name": "Safety",
+          "text": "The device protects itself against overheating, excess pressure and a wrong water level. Do not use it near flames or sources of ignition."
+        },
+        {
+          "name": "The right water",
+          "text": "A sensor measures the water quality all the time and stops the device when it is too poor."
+        },
+        {
+          "name": "For drinking too",
+          "text": "The water attachment connects to the device and enriches a glass of water or juice with hydrogen."
+        }
+      ],
+      "note": "It is not a medical device. If you have a medical condition or are under treatment, talk to your doctor first."
+    },
+    "drawing": "cell",
+    "pairs": [
+      "hydrogen-jug-h600",
+      "hydrogen-cup-h800"
+    ]
+  },
+  "hydrogen-inhaler-900": {
+    "summary": "Up to 600 ml of hydrogen and 300 ml of oxygen a minute, from distilled water alone."
+  },
+  "hydrogen-inhaler-1500": {
+    "summary": "Up to 1000 ml of hydrogen and 500 ml of oxygen a minute, from distilled water alone."
+  },
+  "hydrogen-jug-h600": {
+    "summary": "Two litres of hydrogen water in 10 or 20 minutes, with the plasma vial of your choice held in the lid.",
+    "about": {
+      "title": "Hydrogen water for the whole household",
+      "text": [
+        "Two electrolysis cells enrich up to 2 litres of water with hydrogen, without changing its taste or smell. Fill the jug, close the lid and press once for 10 minutes or twice for 20. It switches itself off at the end.",
+        "It runs on its battery or from the mains, so it can stand in the kitchen, at work or on the table. The airtight lid keeps the hydrogen concentration for up to 4 hours."
+      ],
+      "image": "/photos/hydrogen/jug-h600-wide.webp",
+      "width": 1500,
+      "height": 1000,
+      "alt": "The Molecular H600 jug full of water, with two plasma vials in its lid"
+    },
+    "closer": {
+      "title": "The jug up close",
+      "text": "The cells that make the hydrogen, the plasma vial and the display in the base.",
+      "wide": true,
+      "items": [
+        {
+          "title": "The electrolysis cells",
+          "text": "Two of them, platinum-coated titanium with a PEM membrane. The oxygen leaves separately, through the base.",
+          "image": "/photos/hydrogen/jug-cells.webp",
+          "alt": "The two cells at the bottom of the jug, with fine hydrogen bubbles"
+        },
+        {
+          "title": "The plasma vials",
+          "text": "They hold to the lid by magnet and can be changed at any time. You choose one when you order.",
+          "image": "/photos/hydrogen/jug-vials.webp",
+          "alt": "Two plasma vials held in the lid of the jug"
+        },
+        {
+          "title": "The display",
+          "text": "It shows the time left and the battery level.",
+          "image": "/photos/hydrogen/jug-display.webp",
+          "alt": "The display of the jug with the timer running"
+        }
+      ]
+    },
+    "details": [
+      {
+        "label": "Capacity",
+        "value": "2 litres"
+      },
+      {
+        "label": "Hydrogen",
+        "value": "2 ppm in 10 minutes, 3 ppm in 20"
+      },
+      {
+        "label": "ORP",
+        "value": "Between -450 and -650 mV"
+      },
+      {
+        "label": "Material",
+        "value": "Tritan, BPA-free"
+      },
+      {
+        "label": "Battery",
+        "value": "9000 mAh, charged by cable"
+      },
+      {
+        "label": "Dimensions",
+        "value": "235 × 235 × 280 mm"
+      },
+      {
+        "label": "In the box",
+        "value": "Jug, one plasma vial, cable, manual in Romanian; no power adapter"
+      },
+      {
+        "label": "Guarantee",
+        "value": "2 years"
+      }
+    ],
+    "idea": {
+      "title": "Why hydrogen in water",
+      "text": [
+        "Molecular hydrogen is a powerful antioxidant: it helps neutralise free radicals and supports the body's antioxidant protection. In ordinary water it is bound to oxygen; here it is free, dissolved in the water.",
+        "The plasma in the vial completes the water, for the body's energetic balance. You can drink it at any time, about 2 litres a day."
+      ],
+      "people": [
+        {
+          "name": "Cleans itself",
+          "text": "A long press starts a 3-minute programme that cleans the jug with ozone-enriched water."
+        },
+        {
+          "name": "Made to last",
+          "text": "It is designed for at least 5 years of use. Tritan withstands knocks and does not turn yellow."
+        },
+        {
+          "name": "Mineral filter",
+          "text": "The optional filter adds minerals and raises the pH of the water to 8.5."
+        }
+      ],
+      "note": "It is not a medical device."
+    },
+    "drawing": "jug",
+    "pairs": [
+      "filter-h600",
+      "plasma-vial",
+      "hydrogen-cup-h800"
+    ]
+  },
+  "hydrogen-cup-h800": {
+    "summary": "A portable 240 ml cup: hydrogen water in 5 or 10 minutes. With the adapter in the box, it becomes an inhaler.",
+    "about": {
+      "title": "One cup, two ways to use it",
+      "text": [
+        "Add water, press the button, and in 5 minutes you have water with 1500 ppb of hydrogen, or 3000 ppb in 10 minutes. It has no filters or costly parts.",
+        "To inhale, fit the adapter and the nasal cannula, cover the metal part with water and choose a 5 or 10 minute programme. It weighs 300 g and fits in a bag."
+      ],
+      "image": "/photos/hydrogen/cup-h800-reading.webp",
+      "width": 1400,
+      "height": 1050,
+      "alt": "A woman reading at a desk while inhaling hydrogen from the Life Cup H800"
+    },
+    "details": [
+      {
+        "label": "Capacity",
+        "value": "240 ml"
+      },
+      {
+        "label": "Hydrogen",
+        "value": "1500 ppb in 5 minutes, 3000 ppb in 10"
+      },
+      {
+        "label": "ORP",
+        "value": "Down to -800 mV"
+      },
+      {
+        "label": "Material",
+        "value": "Tritan, BPA-free"
+      },
+      {
+        "label": "Battery",
+        "value": "1800 mAh, charges in 3-4 hours"
+      },
+      {
+        "label": "Dimensions",
+        "value": "196 × 60 mm, 300 g"
+      },
+      {
+        "label": "In the box",
+        "value": "Inhaling adapter, nasal cannula, manual in Romanian; no power adapter"
+      },
+      {
+        "label": "Guarantee",
+        "value": "2 years"
+      }
+    ],
+    "idea": {
+      "title": "Why hydrogen",
+      "text": [
+        "Molecular hydrogen is a powerful antioxidant: it helps the body neutralise free radicals. In ordinary water it is bound to oxygen; here it is free, dissolved in the water or as a gas.",
+        "The cup works with platinum-coated titanium electrodes and an SPE/PEM membrane, which lets only hydrogen protons through."
+      ],
+      "people": [
+        {
+          "name": "Wherever you go",
+          "text": "It charges from a 5 V, 2 A phone charger."
+        },
+        {
+          "name": "Tritan, as in baby bottles",
+          "text": "It withstands knocks and does not turn yellow over time."
+        },
+        {
+          "name": "Cleans itself",
+          "text": "While it makes hydrogen, the blue light shows that the automatic cleaning is running too."
+        }
+      ],
+      "note": "It is not a medical device. If you have a medical condition or are under treatment, talk to your doctor before inhaling hydrogen."
+    },
+    "drawing": "cup",
+    "pairs": [
+      "hydrogen-jug-h600",
+      "hydrogen-inhaler-900",
+      "hydrogen-inhaler-1500"
+    ]
+  },
+  "filter-h600": {
+    "summary": "The refill for the Molecular H600 jug: it enriches the water with minerals and raises its pH to 8.5.",
+    "details": [
+      {
+        "label": "Fits",
+        "value": "The Molecular H600 jug"
+      },
+      {
+        "label": "Water pH",
+        "value": "8.5"
+      },
+      {
+        "label": "Replace",
+        "value": "After about 6-9 months"
+      }
+    ],
+    "pairs": [
+      "hydrogen-jug-h600",
+      "hydrogen-cup-h800"
+    ]
+  }
+}

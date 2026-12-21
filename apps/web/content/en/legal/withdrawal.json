@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "title": "Withdraw from your contract here | PlasmaThor",
+    "description": "Cancel a PlasmaThor order online within 14 days of receiving it. You get the confirmation by e-mail."
+  },
+  "title": "Withdraw from your contract here",
+  "intro": "You have 14 days from receiving the product to cancel the order, without giving a reason. Fill in the details below, check them and confirm. You get the confirmation by e-mail, with the date and time you sent it.",
+  "updatedLabel": "Updated on",
+  "updated": "2026-12-07",
+  "form": {
+    "title": "Withdrawal statement",
+    "name": "Your name",
+    "email": "E-mail",
+    "emailHint": "We send the confirmation of your withdrawal here.",
+    "order": "Order number",
+    "orderHint": "You find it in the order confirmation e-mail.",
+    "scope": "What you are cancelling",
+    "scopeAll": "The whole order",
+    "scopeSome": "Only some products",
+    "items": "Products you are cancelling",
+    "itemsHint": "Write the product names and how many.",
+    "iban": "Account (IBAN) for the refund",
+    "ibanHint": "Only if you paid cash on delivery. Card payments are refunded to the card.",
+    "note": "Message",
+    "noteHint": "You do not have to tell us why.",
+    "optional": "optional",
+    "review": "Continue",
+    "reviewTitle": "Check your statement",
+    "reviewText": "This is the statement you are sending us. If everything is right, confirm.",
+    "edit": "Edit",
+    "confirm": "Confirm withdrawal",
+    "sending": "Sending…",
+    "doneTitle": "We have received your withdrawal",
+    "doneText": "You sent it on {date}. The confirmation, with the full statement, is on its way to {email}. It also gives the address to send the product back to.",
+    "errorTitle": "Your statement could not be sent",
+    "errorText": "An error occurred on the site. You do not lose the deadline: send the same statement by e-mail with the button below, or call us on +40 766 320 211.",
+    "errorMail": "Send the statement by e-mail",
+    "mailSubject": "Withdrawal from contract, order",
+    "required": "Please fill in this field."
+  },
+  "sections": [
+    {
+      "id": "form",
+      "title": "Model withdrawal form",
+      "blocks": [
+        "If you prefer e-mail or post, you can copy the text below (the model form set by EU law) or write any clear message that you are cancelling the order.",
+        "To Davinci Security SRL, Str. Carei nr. 1, B.A11, Sector 2, Bucharest, Romania, [contact@plasmathor.ro](mailto:contact@plasmathor.ro):",
+        "I hereby give notice that I withdraw from my contract of sale of the following goods: …",
+        {
+          "list": [
+            "Ordered on … / received on …",
+            "Name of consumer: …",
+            "Address of consumer: …",
+            "Signature of consumer (only if this form is sent on paper): …",
+            "Date: …"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "title": "What happens next",
+      "blocks": [
+        "Send the product back within 14 days of withdrawing. You pay for sending it back, and you get your money, standard delivery included, within 14 days of the day we received your statement. All the details are on the [Returns](/en/returns) page."
+      ]
+    }
+  ]
+}

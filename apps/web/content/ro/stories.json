@@ -1,0 +1,1259 @@
+{
+  "_note": "The story under a product page's buy area, per product handle, or per family (colours without their own story use it). Every part is optional: a part shows only when it is here.",
+  "rodin-coil-t6-akasha-core": {
+    "showroom": true,
+    "summary": "Sârmă de cupru peste ametist și lapis lazuli, luminată din interior în orice culoare. 20 cm diametru.",
+    "mood": {
+      "image": "/photos/t6-rainbow-slate.webp",
+      "width": 1376,
+      "height": 768,
+      "alt": "Rodin Coil T6 luminată în culorile curcubeului, pe o placă de ardezie",
+      "line": "O sculptură din cupru și cristal care umple camera de lumină."
+    },
+    "handmade": "Fiecare T6 se asamblează manual, de la primul cristal până la bază.",
+    "light": [
+      "Violet",
+      "Albastru",
+      "Verde",
+      "Magenta",
+      "Curcubeu"
+    ],
+    "details": [
+      {
+        "label": "Diametru",
+        "value": "20 cm"
+      },
+      {
+        "label": "Cristale",
+        "value": "Ametist și lapis lazuli brut, în rășină"
+      },
+      {
+        "label": "Înfășurare",
+        "value": "Sârmă de cupru după modelul Rodin"
+      },
+      {
+        "label": "Lumină",
+        "value": "LED-uri integrate, orice culoare"
+      },
+      {
+        "label": "Control",
+        "value": "Aplicația Akasha Core pe telefon sau tabletă, 370 de programe"
+      },
+      {
+        "label": "Bobine",
+        "value": "3: două lucrează împreună, una separat"
+      },
+      {
+        "label": "Impedanța bobinei",
+        "value": "5 Ω"
+      },
+      {
+        "label": "Puterea semnalului",
+        "value": "50 W"
+      },
+      {
+        "label": "Se vând separat",
+        "value": "Trepied, husă, Plasma Core Vial"
+      }
+    ],
+    "measure": "20 cm",
+    "pairs": [
+      "plasma-core-vial",
+      "pyramid-a-new-earth",
+      "pyramid-thor-amethyst",
+      "pendant-magenta"
+    ]
+  },
+  "rodin-pendant": {
+    "summary": "O bobină Rodin mică, de purtat: fir de cupru bobinat manual pe un tor de 44 mm, în zece culori.",
+    "about": {
+      "title": "O bobină Rodin pe care o porți",
+      "text": [
+        "Aceeași formă de tor și aceeași bobinare Rodin ca la bobinele noastre mari, la o mărime pe care o porți în fiecare zi. Fiecare pandantiv este bobinat manual, cu fir de cupru.",
+        "Poartă-l ca bijuterie, ca simbol pe care îl ai mereu cu tine, sau ține-l aproape în meditație și în momentele de liniște. Zece culori, de la magenta aprins la negru: alege-o pe a ta sau una de dăruit."
+      ],
+      "image": "/photos/pendants/rodin-pendants-all-colours.webp",
+      "width": 1500,
+      "height": 1000,
+      "alt": "Pandantivele Rodin în toate cele zece culori"
+    },
+    "details": [
+      {
+        "label": "Diametru",
+        "value": "44 mm"
+      },
+      {
+        "label": "Corp",
+        "value": "PLA netoxic"
+      },
+      {
+        "label": "Bobinaj",
+        "value": "Fir de cupru, model Rodin"
+      },
+      {
+        "label": "Realizare",
+        "value": "Manual"
+      },
+      {
+        "label": "Șnur",
+        "value": "Șnur negru, cu inel în culoarea cuprului"
+      },
+      {
+        "label": "Culori",
+        "value": "10"
+      },
+      {
+        "label": "În cutie",
+        "value": "Manual de utilizare"
+      }
+    ],
+    "measure": "44 mm",
+    "idea": {
+      "title": "Ideea din spatele lui",
+      "text": [
+        "Pandantivul PlasmaThor Rodin nu este doar o bijuterie. Este gândit ca un instrument de armonizare, inspirat de munca unor minți care au explorat structura energetică a universului: o punte între cunoașterea veche și teoriile moderne, între știință și spiritualitate.",
+        "Forma lui este torusul, câmpul în care energia curge în spirală, din centru spre exterior și înapoi. Torusul este legat de Floarea Vieții, un simbol străvechi al armoniei, găsit în multe culturi, care amintește de legătura dintre toate lucrurile vii.",
+        "Câmpul electromagnetic generat de inimă este recunoscut ca fiind cel mai puternic câmp ritmic al corpului: înconjoară fiecare celulă și se extinde la câțiva metri în jur, în toate direcțiile. Prin cuplare inductivă, acest câmp interacționează și se armonizează cu energia amplificată a pandantivului. Pandantivul susține starea meditativă, menținerea echilibrului energetic al organismului și dezvoltarea spirituală și oferă protecție energetică."
+      ],
+      "people": [
+        {
+          "name": "Nikola Tesla",
+          "text": "Vizionar și inventator. Ne-a lăsat ideile sale despre energie, frecvență și rezonanță în univers."
+        },
+        {
+          "name": "Marko Rodin",
+          "text": "Prin matematica vortexului a arătat cum se organizează energia în spirale și vârtejuri. Bobinajul pandantivului îi poartă numele."
+        },
+        {
+          "name": "Ken L. Wheeler",
+          "text": "În cartea sa, The Secret of the Magnet, descrie felul în care energia se manifestă în lumea fizică."
+        }
+      ],
+      "note": "Un însoțitor pentru meditație, relaxare și echilibru. Nu este un dispozitiv medical."
+    },
+    "pairs": [
+      "rodin-coil-t6-akasha-core",
+      "pendant-seed-of-life-silver",
+      "pendant-flower-of-life",
+      "pendant-tree-of-life"
+    ]
+  },
+  "seed-of-life-pendant": {
+    "summary": "Simbolul celor șapte cercuri, pe un pandantiv din oțel inoxidabil marin de 40 mm, cu plasmă în interior.",
+    "about": {
+      "title": "Șapte cercuri, un început",
+      "text": [
+        "Sămânța Vieții este unul dintre simbolurile fundamentale ale geometriei sacre: șapte cercuri interconectate, care pornesc dintr-un centru și se extind armonios spre exterior. Simbolizează începutul creației, unitatea și dezvoltarea vieții.",
+        "În interiorul pandantivului este integrată tehnologia plasmatică PlasmaThor, într-un format pe care îl porți aproape de corp toată ziua. Este potrivit și pentru femei, și pentru bărbați, în trei culori: argintiu, aur roz și negru."
+      ],
+      "image": "/photos/pendants/seed-of-life-all-colours.webp",
+      "width": 1500,
+      "height": 1000,
+      "alt": "Pandantivele Sămânța Vieții în argintiu, aur roz și negru"
+    },
+    "details": [
+      {
+        "label": "Diametru",
+        "value": "40 mm"
+      },
+      {
+        "label": "Material",
+        "value": "Oțel inoxidabil marin, hipoalergenic"
+      },
+      {
+        "label": "Rezistă la",
+        "value": "Coroziune, transpirație, apă sărată"
+      },
+      {
+        "label": "Culori",
+        "value": "3"
+      },
+      {
+        "label": "Alimentare",
+        "value": "Fără baterii, fără încărcare"
+      },
+      {
+        "label": "Purtare",
+        "value": "Zilnic, la gât"
+      },
+      {
+        "label": "Potrivit pentru",
+        "value": "Femei și bărbați"
+      }
+    ],
+    "measure": "40 mm",
+    "drawing": "seed",
+    "idea": {
+      "title": "Ideea din spatele lui",
+      "text": [
+        "În tradițiile spirituale, Sămânța Vieții este asociată cu armonia și echilibrul, cu unitatea dintre corp, minte și spirit, cu începutul unui nou ciclu și cu legătura dintre om, natură și Univers.",
+        "Trăim înconjurați de telefoane mobile, Wi-Fi, Bluetooth, rețele 5G și alte surse de câmpuri electromagnetice. Pandantivul este gândit pentru armonizarea și echilibrul energetic personal în acest mediu, acasă, la birou sau în călătorii."
+      ],
+      "people": [
+        {
+          "name": "Împământare și centrare",
+          "text": "Susține echilibrul energetic și o stare de stabilitate de-a lungul zilei."
+        },
+        {
+          "name": "Meditație și relaxare",
+          "text": "Însoțește practica ta zilnică și susține concentrarea și starea de prezență."
+        },
+        {
+          "name": "Mereu activ",
+          "text": "Nu are nevoie de activare, baterii sau încărcare. Plasma nu expiră."
+        }
+      ],
+      "note": "Un accesoriu pentru practici de wellbeing și armonizare energetică. Nu este un dispozitiv medical."
+    },
+    "pairs": [
+      "pendant-flower-of-life",
+      "pendant-tree-of-life",
+      "pendant-magenta",
+      "bracelet-black"
+    ]
+  },
+  "pendant-flower-of-life": {
+    "summary": "Floarea Vieții în auriu, pe fond verde. În interiorul carcasei din oțel marin: plasmă lichidă, turmalină neagră și biluțe tahionizate.",
+    "about": {
+      "title": "Tiparul din care pornește totul",
+      "text": [
+        "Se crede că Floarea Vieții reprezintă ciclul creației: toată viața provine dintr-o singură sursă, cercul din mijlocul tiparului. Este văzută ca un plan pentru tot ce există, de la atomi la planete.",
+        "Pandantivul poartă simbolul pe față și plasma în interior. Carcasa este din oțel inoxidabil marin 316L, hipoalergenic, făcută să reziste toată viața. Lanțul este inclus."
+      ],
+      "image": "/photos/pendants/flower-of-life-dark.webp",
+      "width": 1500,
+      "height": 1000,
+      "alt": "Pandantivul Floarea Vieții pe fond închis"
+    },
+    "details": [
+      {
+        "label": "Diametru",
+        "value": "34 mm"
+      },
+      {
+        "label": "Grosime",
+        "value": "8 mm"
+      },
+      {
+        "label": "Carcasă",
+        "value": "Oțel inoxidabil marin 316L, hipoalergenic"
+      },
+      {
+        "label": "Plasmă",
+        "value": "CO₂, ZnO, Ca și Mg, lichidă"
+      },
+      {
+        "label": "Alături de plasmă",
+        "value": "Turmalină neagră și biluțe tahionizate"
+      },
+      {
+        "label": "Lanț",
+        "value": "Inclus"
+      },
+      {
+        "label": "În cutie",
+        "value": "Instrucțiuni în limba română"
+      }
+    ],
+    "measure": "34 mm",
+    "drawing": "flower",
+    "idea": {
+      "title": "Ce poartă în interior",
+      "text": [
+        "Pandantivul este gândit ca un protector personal, compact și elegant, împotriva radiațiilor EMF și 5G. Îl poți folosi și în meditație sau pentru echilibrarea chakrelor.",
+        "Tehnologia plasmatică se bazează pe principii asemănătoare cu cele din acupunctură. Pandantivul emite permanent câmpuri magnetice și gravitaționale, în mod natural, pentru echilibrarea corpului."
+      ],
+      "people": [
+        {
+          "name": "Plasma",
+          "text": "CO₂ pentru echilibrul energetic al corpului fizic, ZnO pentru corpul emoțional, Mg pentru sistemul muscular, Ca pentru sistemul osos."
+        },
+        {
+          "name": "Turmalina neagră",
+          "text": "Folosită din cele mai vechi timpuri pentru protecție și împământare. Absoarbe energia electromagnetică emisă de telefoane și computere."
+        },
+        {
+          "name": "Biluțele tahionizate",
+          "text": "Completează amestecul, pentru energie și protecție în fiecare zi. Plasma nu expiră."
+        }
+      ],
+      "note": "Un însoțitor pentru meditație, relaxare și echilibru. Nu este un dispozitiv medical."
+    },
+    "pairs": [
+      "pendant-tree-of-life",
+      "pendant-seed-of-life-rose-gold",
+      "pendant-magenta",
+      "bracelet-black"
+    ]
+  },
+  "pendant-tree-of-life": {
+    "summary": "Copacul Vieții în auriu, pe fond verde. În interiorul carcasei din oțel marin: plasmă lichidă, turmalină neagră și biluțe tahionizate.",
+    "about": {
+      "title": "Rădăcini, trunchi, coroană",
+      "text": [
+        "În toate civilizațiile lumii, copacul are un loc aparte: copacul vieții, pomul cunoașterii, axa lumii. Trunchiul lui unește energiile cerului cu cele ale pământului, iar ramurile, rădăcinile și nervurile frunzelor repetă, la scară mică, forma întregului.",
+        "Pandantivul poartă simbolul pe față și plasma în interior. Carcasa este din oțel inoxidabil marin 316L, hipoalergenic, făcută să reziste toată viața. Lanțul este inclus."
+      ],
+      "image": "/photos/pendants/tree-of-life-close.webp",
+      "width": 1350,
+      "height": 900,
+      "alt": "Pandantivul Copacul Vieții, văzut din față"
+    },
+    "details": [
+      {
+        "label": "Diametru",
+        "value": "30 mm"
+      },
+      {
+        "label": "Grosime",
+        "value": "8 mm"
+      },
+      {
+        "label": "Carcasă",
+        "value": "Oțel inoxidabil marin 316L, hipoalergenic"
+      },
+      {
+        "label": "Plasmă",
+        "value": "CO₂, ZnO, Ca și Mg, lichidă"
+      },
+      {
+        "label": "Alături de plasmă",
+        "value": "Turmalină neagră și biluțe tahionizate"
+      },
+      {
+        "label": "Lanț",
+        "value": "Inclus"
+      },
+      {
+        "label": "În cutie",
+        "value": "Instrucțiuni în limba română"
+      }
+    ],
+    "measure": "30 mm",
+    "drawing": "tree",
+    "idea": {
+      "title": "Ce poartă în interior",
+      "text": [
+        "Pandantivul este gândit ca un protector personal, compact și elegant, împotriva radiațiilor EMF și 5G. Îl poți folosi și în meditație sau pentru echilibrarea chakrelor.",
+        "Tehnologia plasmatică se bazează pe principii asemănătoare cu cele din acupunctură. Pandantivul emite permanent câmpuri magnetice și gravitaționale, în mod natural, pentru echilibrarea corpului."
+      ],
+      "people": [
+        {
+          "name": "Plasma",
+          "text": "CO₂ pentru echilibrul energetic al corpului fizic, ZnO pentru corpul emoțional, Mg pentru sistemul muscular, Ca pentru sistemul osos."
+        },
+        {
+          "name": "Turmalina neagră",
+          "text": "Folosită din cele mai vechi timpuri pentru protecție și împământare. Absoarbe energia electromagnetică emisă de telefoane și computere."
+        },
+        {
+          "name": "Biluțele tahionizate",
+          "text": "Completează amestecul, pentru energie și protecție în fiecare zi. Plasma nu expiră."
+        }
+      ],
+      "note": "Un însoțitor pentru meditație, relaxare și echilibru. Nu este un dispozitiv medical."
+    },
+    "pairs": [
+      "pendant-flower-of-life",
+      "pendant-seed-of-life-rose-gold",
+      "pendant-magenta",
+      "bracelet-black"
+    ]
+  },
+  "thor-pyramid": {
+    "summary": "O mică piramidă orgonică făcută manual: rășină cu plasmă lichidă, pirită și piatra pe care o alegi, în jurul unei fiole bobinate cu fir de cupru placat cu aur de 24k.",
+    "option": "Piatră",
+    "about": {
+      "title": "Plasmă, pirită și piatra ta",
+      "text": [
+        "Fiecare piramidă Thor este construită manual din rășină de cea mai bună calitate, în amestec cu plasmă lichidă, pirită și o piatră: ametist, turmalină neagră, citrin, agat mov, ochi de tigru sau amestecul Inima Atlantidei, plus Matrix, cu titan și shungit, și PYR, cu foiță de aur de 24k.",
+        "În centrul piramidei am așezat o fiolă încărcată cu mix plasmatic de CO₂, ZnO, Mg, Ag și Au, bobinată cu fir din cupru placat cu aur de 24k pentru captarea fluxului cosmic.",
+        "Piramida se conectează cu biocâmpurile noastre și ne echilibrează energetic atunci când ne aflăm în proximitatea emisiei ei, de aproximativ 6 m². Așaz-o acolo unde îți petreci mare parte din timp: pe birou, lângă pat, în sufragerie. Este ideală pentru orice spațiu în care vrei să amplifici vibrația energetică."
+      ],
+      "image": "/photos/pyramids/thor-pyramids-six-stones.webp",
+      "width": 1500,
+      "height": 1000,
+      "alt": "Șase piramide Thor văzute de sus: ametist, citrin, agat mov, ochi de tigru, Inima Atlantidei și turmalină neagră"
+    },
+    "choices": {
+      "title": "Alege-ți piatra",
+      "text": "Aceeași piramidă, opt amestecuri. Toate sunt făcute cu plasmă lichidă; pietrele le fac diferite.",
+      "items": {
+        "pyramid-thor-amethyst": {
+          "made": "Plasmă, pirită, ametist",
+          "text": "Ametistul promovează calmul și echilibrul, pacea interioară și eliminarea gândurilor negative, și este apreciat în întreaga lume pentru alinarea stresului și a anxietății."
+        },
+        "pyramid-thor-black-tourmaline": {
+          "made": "Plasmă, pirită, turmalină neagră",
+          "text": "O piatră extrem de puternică pentru cei care vor o „mantie” constantă de protecție. Turmalina neagră are capacitatea unică printre minerale de a absorbi radiațiile electromagnetice și de a le neutraliza."
+        },
+        "pyramid-thor-citrine": {
+          "made": "Plasmă, pirită, citrin",
+          "text": "Citrinul încurajează dezvoltarea psihologică și iubirea de sine, crește stima de sine și încrederea, îmbunătățește motivația și activează creativitatea și exprimarea de sine."
+        },
+        "pyramid-thor-purple-agate": {
+          "made": "Plasmă, pirită, agat mov",
+          "text": "Agatul mov armonizează yin și yang, forțele pozitive și negative care țin Universul în loc. O piatră liniștitoare, care lucrează lent, dar aduce o mare putere."
+        },
+        "pyramid-thor-tigers-eye": {
+          "made": "Plasmă, pirită, ochi de tigru",
+          "text": "Ochiul de tigru susține vitalitatea și acțiunea. Prin echilibrarea chakrei plexului solar te ajută să rămâi cu picioarele pe pământ, centrat, chiar și în mijlocul haosului, și aduce curaj în toate aspectele vieții."
+        },
+        "pyramid-thor-heart-of-atlantis": {
+          "made": "Plasmă, pirită, jasp dalmațian, carneol, coral",
+          "text": "Jaspul dalmațian pentru stabilitate, împământare și echilibru emoțional; carneolul, considerat sacru în Egiptul antic și în Tibet, pentru pace și armonie."
+        },
+        "pyramid-thor-matrix": {
+          "made": "Plasmă, pulbere de titan, shungit",
+          "text": "Titanul (TiO₂) în stare nano potențează și amplifică fluxul energetic al orgonului și al plasmei. Shungitul este un carbon rar, din cele mai vechi roci de pe pământ, de peste 2 miliarde de ani."
+        },
+        "pyramid-thor-pyr": {
+          "made": "Plasmă, pirită, foiță de aur de 24k",
+          "text": "Pirita, talisman de prosperitate și noroc, cu un puternic rol protector împotriva energiilor negative; aurul de 24k insuflă bucuria de a trăi, echilibru și protecție."
+        }
+      }
+    },
+    "details": [
+      {
+        "label": "Înălțime",
+        "value": "6 cm"
+      },
+      {
+        "label": "Greutate",
+        "value": "424 g"
+      },
+      {
+        "label": "Corp",
+        "value": "Rășină cu plasmă lichidă și pietre"
+      },
+      {
+        "label": "Centru",
+        "value": "Fiolă cu mix plasmatic de CO₂, ZnO, Mg, Ag, Au"
+      },
+      {
+        "label": "Bobină",
+        "value": "Fir de cupru placat cu aur de 24k"
+      },
+      {
+        "label": "Emisie",
+        "value": "Aproximativ 6 m²"
+      },
+      {
+        "label": "Realizare",
+        "value": "Manual"
+      }
+    ],
+    "measure": "9,5 cm",
+    "drawing": "pyramid",
+    "idea": {
+      "title": "Plasma, a patra stare a materiei",
+      "text": [
+        "Plasma este a patra stare a materiei și starea principală a materiei din care sunt construite stelele: starea preponderentă a materiei din întregul Univers. Orice entitate, fie ea un atom, o planetă, o stea sau o galaxie, are un câmp gravitațional și un câmp magnetic; împreună formează un sistem unitar, contracție și expansiune.",
+        "Elementele de bază ale acestei tehnologii sunt nanomaterialele și plasma lichidă, prin care circulă câmpurile plasmatice. Plasma echilibrează emoțiile, sufletul și corpul. Stând în preajma piramidei, corpul tău se echilibrează constant și poate gestiona mai ușor stresul și rutina zilnică."
+      ],
+      "people": [
+        {
+          "name": "Lângă tine",
+          "text": "Așaz-o în apropierea locului în care îți petreci cea mai mare parte a timpului. Emisia ei acoperă aproximativ 6 m²."
+        },
+        {
+          "name": "De la distanță",
+          "text": "Notează cu creionul, pe o bucată de hârtie, ce dorești să ți se îndeplinească, fără negații: Universul nu recunoaște „nu”. Pune alături o mostră ADN, a ta sau a mai multor persoane, și așază piramida peste ele."
+        },
+        {
+          "name": "Prin intenție",
+          "text": "Plasma din piramidă poate fi programată foarte ușor prin intenție, cu ajutorul formei-gând."
+        }
+      ],
+      "note": "Un însoțitor pentru meditație, relaxare și echilibru. Nu este un dispozitiv medical."
+    },
+    "pairs": [
+      "pyramid-a-new-earth",
+      "pyramid-home",
+      "rodin-coil-t6-akasha-core",
+      "pendant-flower-of-life"
+    ]
+  },
+  "plasmathor-pyramid": {
+    "option": "Model",
+    "named": true,
+    "compare": {
+      "title": "Home, Home Silver și PRO",
+      "text": "Toate trei au o bobină Rodin din cristal, generator de semnal de 5 W, audio Bluetooth de 50 W și lumini cu telecomandă.",
+      "rows": [
+        {
+          "label": "Bază",
+          "values": {
+            "pyramid-home": "30 × 30 cm",
+            "pyramid-home-silver": "30 × 30 cm",
+            "pyramid-pro": "30 × 30 cm"
+          }
+        },
+        {
+          "label": "Greutate",
+          "values": {
+            "pyramid-home": "9 kg",
+            "pyramid-home-silver": "3 kg",
+            "pyramid-pro": "9 kg"
+          }
+        },
+        {
+          "label": "Cristale",
+          "values": {
+            "pyramid-home": "Vârf de ametist, cristale Tahion",
+            "pyramid-home-silver": "Citrin și ametist",
+            "pyramid-pro": "Vârf de ametist, cristale Tahion"
+          }
+        },
+        {
+          "label": "Mix plasmatic",
+          "values": {
+            "pyramid-home": "CO₂, ZnO, Au, Ag",
+            "pyramid-home-silver": "CO₂, ZnO, Au, Ag, în fiola centrală",
+            "pyramid-pro": "5 litri"
+          }
+        },
+        {
+          "label": "Videoproiector",
+          "values": {
+            "pyramid-home": "Nu",
+            "pyramid-home-silver": "Nu",
+            "pyramid-pro": "Da"
+          }
+        }
+      ]
+    },
+    "pairs": [
+      "rodin-coil-t6-akasha-core",
+      "plasma-vial",
+      "pyramid-thor-amethyst",
+      "pyramid-a-new-earth"
+    ]
+  },
+  "pyramid-home": {
+    "summary": "O piramidă transparentă cu o bobină Rodin din cristal, un vârf de ametist și lumină în 7 nuanțe. Baza are 30 × 30 cm.",
+    "about": {
+      "title": "Protecție energetică pentru casa ta",
+      "text": [
+        "Piramida PlasmaThor Home armonizează și echilibrează corpurile energetice și oferă protecție energetică locuinței tale. Este gândită pentru meditație și relaxare.",
+        "În vârf are un cristal de ametist bobinat cu fir placat cu aur de 24k, iar deasupra o sferă de cristal detașabilă. Sunetul ajunge la ea prin Bluetooth.",
+        "Se potrivește acasă, la birou, în saloane de masaj, săli de yoga și cabinete de terapii alternative."
+      ],
+      "image": "/photos/pyramids/home-light-violet.webp",
+      "width": 600,
+      "height": 600,
+      "alt": "Piramida PlasmaThor Home luminată în violet"
+    },
+    "lights": {
+      "title": "Lumina din piramidă",
+      "text": "LED-urile din interior au 7 nuanțe și 20 de programe, pe care le schimbi din telecomandă. Alege o culoare ca să vezi piramida în ea.",
+      "label": "Culoarea luminii",
+      "width": 600,
+      "height": 600,
+      "frames": [
+        {
+          "image": "/photos/pyramids/home-light-blue.webp",
+          "name": "Albastru",
+          "led": "#4aa8f5"
+        },
+        {
+          "image": "/photos/pyramids/home-light-violet.webp",
+          "name": "Violet",
+          "led": "#7a3cf0"
+        },
+        {
+          "image": "/photos/pyramids/home-light-green.webp",
+          "name": "Verde",
+          "led": "#8fd98a"
+        },
+        {
+          "image": "/photos/pyramids/home-light-red.webp",
+          "name": "Roșu",
+          "led": "#f0452f"
+        },
+        {
+          "image": "/photos/pyramids/home-light-yellow.webp",
+          "name": "Galben",
+          "led": "#f5d640"
+        }
+      ]
+    },
+    "details": [
+      {
+        "label": "Bază",
+        "value": "30 × 30 cm"
+      },
+      {
+        "label": "Greutate",
+        "value": "9 kg"
+      },
+      {
+        "label": "Bobină",
+        "value": "Rodin Coil din cristal"
+      },
+      {
+        "label": "Vârf",
+        "value": "Ametist bobinat cu fir placat cu aur de 24k, cristale Tahion"
+      },
+      {
+        "label": "Mix plasmatic",
+        "value": "CO₂, ZnO, Au, Ag"
+      },
+      {
+        "label": "Generator de semnal",
+        "value": "5 W"
+      },
+      {
+        "label": "Audio",
+        "value": "50 W, prin Bluetooth"
+      },
+      {
+        "label": "Lumină",
+        "value": "LED-uri RGB, 7 nuanțe, 20 de programe"
+      },
+      {
+        "label": "În cutie",
+        "value": "Telecomandă RGB, sferă de cristal de 40 mm, manual în română"
+      },
+      {
+        "label": "Livrare",
+        "value": "2 săptămâni"
+      }
+    ]
+  },
+  "pyramid-home-silver": {
+    "summary": "Bază argintie, o bobină Rodin așezată pe cristale de citrin și ametist și câte un simbol pe fiecare față. Baza are 30 × 30 cm.",
+    "mood": {
+      "image": "/photos/pyramids/home-silver-smoke.webp",
+      "width": 2000,
+      "height": 1333,
+      "alt": "Piramida PlasmaThor Home Silver în fum, pe fundal întunecat",
+      "line": "Cristal, cupru și plasmă sub patru fețe transparente."
+    },
+    "about": {
+      "title": "Citrin și ametist sub bobină",
+      "text": [
+        "Bobina Rodin din cristal este înfășurată cu fir de cupru și stă pe un strat de citrin și ametist. Fiola din centru conține mixul plasmatic de CO₂, ZnO, Au și Ag.",
+        "Piramida armonizează și echilibrează corpurile energetice și oferă protecție energetică locuinței tale. Este gândită pentru meditație și relaxare."
+      ],
+      "image": "/photos/pyramids/home-silver-coil.webp",
+      "width": 1400,
+      "height": 933,
+      "alt": "Bobina Rodin din cristal, cu fir de cupru, pe cristale de citrin și ametist"
+    },
+    "lights": {
+      "title": "Lumina din piramidă",
+      "text": "LED-urile din interior au 7 nuanțe și 20 de programe, pe care le schimbi din telecomandă. Alege o culoare ca să vezi piramida în ea.",
+      "label": "Culoarea luminii",
+      "width": 1400,
+      "height": 933,
+      "dark": true,
+      "frames": [
+        {
+          "image": "/photos/pyramids/home-silver-light-magenta.webp",
+          "name": "Magenta",
+          "led": "#e23cf0"
+        },
+        {
+          "image": "/photos/pyramids/home-silver-light-white.webp",
+          "name": "Alb rece",
+          "led": "#c9d6ff"
+        },
+        {
+          "image": "/photos/pyramids/home-silver-light-azure.webp",
+          "name": "Azur",
+          "led": "#2aa6e8"
+        },
+        {
+          "image": "/photos/pyramids/home-silver-light-indigo.webp",
+          "name": "Indigo",
+          "led": "#5a4cf5"
+        },
+        {
+          "image": "/photos/pyramids/home-silver-light-red.webp",
+          "name": "Roșu",
+          "led": "#ff2a1f"
+        },
+        {
+          "image": "/photos/pyramids/home-silver-light-lime.webp",
+          "name": "Lime",
+          "led": "#c8ee7a"
+        }
+      ]
+    },
+    "closer": {
+      "title": "De aproape",
+      "text": "Sub fețele transparente se vede fiecare piesă.",
+      "items": [
+        {
+          "image": "/photos/pyramids/home-silver-symbol.webp",
+          "alt": "Simbol din cercuri întrepătrunse pe o față a piramidei",
+          "title": "Simbolurile",
+          "text": "Soarele, tripla spirală, Om și floarea din cercuri, câte unul pe fiecare față."
+        },
+        {
+          "image": "/photos/pyramids/home-silver-winding.webp",
+          "alt": "Firele de cupru care se încrucișează pe bobină",
+          "title": "Înfășurarea",
+          "text": "Firul de cupru se încrucișează peste cristal după modelul Rodin."
+        },
+        {
+          "image": "/photos/pyramids/home-silver-sphere.webp",
+          "alt": "Sfera de cristal din vârful piramidei",
+          "title": "Sfera",
+          "text": "O sferă de cristal de 40 mm în vârf, pe care o poți scoate."
+        }
+      ]
+    },
+    "details": [
+      {
+        "label": "Bază",
+        "value": "30 × 30 cm"
+      },
+      {
+        "label": "Greutate",
+        "value": "3 kg"
+      },
+      {
+        "label": "Bobină",
+        "value": "Rodin Coil din cristal"
+      },
+      {
+        "label": "Cristale",
+        "value": "Citrin și ametist"
+      },
+      {
+        "label": "Mix plasmatic",
+        "value": "CO₂, ZnO, Au, Ag, în fiola centrală"
+      },
+      {
+        "label": "Generator de semnal",
+        "value": "5 W"
+      },
+      {
+        "label": "Audio",
+        "value": "50 W, prin Bluetooth"
+      },
+      {
+        "label": "Lumină",
+        "value": "LED-uri RGB, 7 nuanțe, 20 de programe"
+      },
+      {
+        "label": "În cutie",
+        "value": "Telecomandă RGB, sferă de cristal de 40 mm, manual în română"
+      },
+      {
+        "label": "Livrare",
+        "value": "2 zile"
+      }
+    ]
+  },
+  "pyramid-pro": {
+    "summary": "Dispozitiv radionic cu videoproiector, 5 litri de mix plasmatic și o bobină Rodin din cristal. Baza are 30 × 30 cm, înălțimea 30 cm.",
+    "about": {
+      "title": "Construită și pentru lucrul la distanță",
+      "text": [
+        "Piramida PRO lucrează în apropierea câmpului ei plasmatic, dar și la distanță, prin videoproiector sau cu o mostră de ADN așezată în Camera Regelui.",
+        "În interior se află 5 litri de mix plasmatic, din aur, argint, zinc, CO₂, magneziu, sulf și altele. La o treime de bază stă bobina din cristale și rășină, înfășurată cu fir de cupru în sensuri diferite."
+      ],
+      "image": "/photos/pyramids/pro-projector-light.webp",
+      "width": 600,
+      "height": 600,
+      "alt": "Videoproiectorul luminează bobina din piramida PRO"
+    },
+    "closer": {
+      "title": "Proiectorul, camera și aplicația",
+      "text": "Piramida se conectează la 220 V și consumă 30 W.",
+      "items": [
+        {
+          "image": "/photos/pyramids/pro-projector-dark.webp",
+          "alt": "Lumina videoproiectorului intră în piramidă",
+          "title": "Videoproiectorul",
+          "text": "Se leagă la un laptop sau desktop și trimite în piramidă poza unei persoane sau a unui spațiu, pentru energizarea de la distanță."
+        },
+        {
+          "image": "/photos/pyramids/pro-chamber.webp",
+          "alt": "Deschiderea rotundă a Camerei Regelui",
+          "title": "Camera Regelui",
+          "text": "Un tub la o treime de bază, în care așezi mostra de ADN. Proiectorul se montează la exteriorul lui."
+        },
+        {
+          "image": "/photos/pyramids/pro-whole.webp",
+          "alt": "Piramida PlasmaThor PRO cu videoproiectorul montat",
+          "title": "Z-App",
+          "text": "Aplicația de pe telefon trimite frecvențele prin Bluetooth către bobina Rodin."
+        }
+      ]
+    },
+    "details": [
+      {
+        "label": "Bază",
+        "value": "30 × 30 cm"
+      },
+      {
+        "label": "Înălțime",
+        "value": "30 cm"
+      },
+      {
+        "label": "Greutate",
+        "value": "9 kg"
+      },
+      {
+        "label": "Bobină",
+        "value": "Rodin Coil din cristal"
+      },
+      {
+        "label": "Vârf",
+        "value": "Ametist bobinat cu fir placat cu aur de 24k, cristale Tahion"
+      },
+      {
+        "label": "Mix plasmatic",
+        "value": "5 litri"
+      },
+      {
+        "label": "Generator de semnal",
+        "value": "5 W"
+      },
+      {
+        "label": "Audio",
+        "value": "50 W, prin Bluetooth"
+      },
+      {
+        "label": "Lumină",
+        "value": "LED-uri RGB, 7 nuanțe, 20 de programe"
+      },
+      {
+        "label": "Alimentare",
+        "value": "220 V, 30 W"
+      },
+      {
+        "label": "În cutie",
+        "value": "Videoproiector, telecomandă RGB, sferă de cristal detașabilă, manual în română"
+      }
+    ]
+  },
+  "plasma-bracelet": {
+    "summary": "Tub de silicon încărcat cu plasmă, îmbrăcat într-o plasă împletită și închis ermetic. 16 culori, șapte mărimi, de la 16 la 22 cm.",
+    "about": {
+      "title": "Plasma pe care o porți la mână",
+      "text": [
+        "Fiecare brățară este făcută manual dintr-un tub siliconic cu plasă din polipropilenă, încărcat cu plasmă și închis ermetic cu capete din inox.",
+        "Plasma acționează în favoarea corpului info-energetic, iar în timp și asupra corpului fizic. Purtând brățara, corpul tău se va echilibra constant și va putea gestiona mai ușor stresul și rutina zilnică.",
+        "Plasma nu expiră."
+      ],
+      "image": "/photos/bracelets/all-colours.webp",
+      "width": 600,
+      "height": 600,
+      "alt": "Brățările cu plasmă, așezate în cerc, în toate culorile"
+    },
+    "closer": {
+      "title": "Trei închizătoare",
+      "text": "Închizătoarea diferă de la o culoare la alta: o vezi pe a ta în fotografia de sus.",
+      "items": [
+        {
+          "image": "/photos/bracelets/clasp-steel-wide.webp",
+          "alt": "Închizătoare din inox pe brățara mov",
+          "title": "Inox cu clapetă",
+          "text": "Metal lucios, fără pietre."
+        },
+        {
+          "image": "/photos/bracelets/clasp-zirconium-wide.webp",
+          "alt": "Închizătoare cu zirconiu alb pe brățara neagră",
+          "title": "Pietre din zirconiu",
+          "text": "Două capete acoperite cu pietre albe sau negre."
+        },
+        {
+          "image": "/photos/bracelets/clasp-gold-wide.webp",
+          "alt": "Închizătoare aurie cu pietre negre pe brățara roșie",
+          "title": "Aurie, cu cârlig",
+          "text": "Pietre negre pe metal auriu, la brățara roșie."
+        }
+      ],
+      "wide": true
+    },
+    "details": [
+      {
+        "label": "Circumferință",
+        "value": "16–22 cm, șapte mărimi"
+      },
+      {
+        "label": "Interior",
+        "value": "Tub de silicon încărcat cu plasmă"
+      },
+      {
+        "label": "Exterior",
+        "value": "Plasă împletită din polipropilenă"
+      },
+      {
+        "label": "Capete",
+        "value": "Inox, la unele culori cu pietre din zirconiu"
+      },
+      {
+        "label": "Plasmă",
+        "value": "8 tipuri, la alegere"
+      },
+      {
+        "label": "Realizare",
+        "value": "Manual"
+      }
+    ],
+    "drawing": "bracelet",
+    "idea": {
+      "title": "Plasma din care sunt făcute stelele",
+      "text": [
+        "Plasma este starea principală a materiei din care sunt construite stelele, deci starea preponderentă a materiei din întregul Univers. Orice entitate, fie ea un atom, o planetă, o stea sau o galaxie, are un câmp gravitațional și un câmp magnetic.",
+        "Brățara lucrează cu nanomateriale și plasmă lichidă, prin care circulă câmpurile plasmatice. Este vibrația primordială a energiei, care ajută la redresarea energetică."
+      ],
+      "people": [
+        {
+          "name": "Câmpul magnetic",
+          "text": "Curge în afară din plasmă. Este expansiunea."
+        },
+        {
+          "name": "Câmpul gravitațional",
+          "text": "Revine în plasmă. Este contracția, atracția."
+        },
+        {
+          "name": "Echilibrul",
+          "text": "Plasma echilibrează emoțiile, sufletul și corpul."
+        }
+      ],
+      "note": "Un însoțitor pentru meditație, relaxare și echilibru. Nu este un dispozitiv medical."
+    },
+    "pairs": [
+      "pendant-magenta",
+      "plasma-vial",
+      "pyramid-thor-amethyst",
+      "pendant-flower-of-life"
+    ],
+    "wide": true
+  },
+  "h2-inhaler": {
+    "option": "Model",
+    "named": true,
+    "about": {
+      "title": "Apă, electricitate, hidrogen",
+      "text": [
+        "Aparatul desparte apa distilată în hidrogen și oxigen, prin electroliză, fără alte substanțe. Fiecare gaz iese pe canalul lui: respiri hidrogenul printr-o canulă nazală, singur sau împreună cu oxigenul.",
+        "Setezi cronometrul de la 1 la 8 ore, iar modul de noapte estompează lumina ecranului. Îl poți folosi când te odihnești, când te uiți la televizor sau când lucrezi."
+      ],
+      "image": "/photos/hydrogen/inhaler-worn.webp",
+      "width": 1000,
+      "height": 800,
+      "alt": "O femeie care poartă canula nazală a inhalatorului"
+    },
+    "compare": {
+      "title": "900 sau 1500 ml",
+      "text": "Aceeași tehnologie, două debite. Numele vine din totalul de gaz pe minut.",
+      "rows": [
+        {
+          "label": "Hidrogen",
+          "values": {
+            "hydrogen-inhaler-900": "600 ml/min",
+            "hydrogen-inhaler-1500": "1000 ml/min"
+          }
+        },
+        {
+          "label": "Oxigen",
+          "values": {
+            "hydrogen-inhaler-900": "300 ml/min",
+            "hydrogen-inhaler-1500": "500 ml/min"
+          }
+        },
+        {
+          "label": "În apa de băut",
+          "values": {
+            "hydrogen-inhaler-900": "900 ppb",
+            "hydrogen-inhaler-1500": "1500 ppb"
+          }
+        },
+        {
+          "label": "Dimensiuni",
+          "values": {
+            "hydrogen-inhaler-900": "300 × 193 × 285 mm",
+            "hydrogen-inhaler-1500": "235 × 253 × 360 mm"
+          }
+        },
+        {
+          "label": "Greutate",
+          "values": {
+            "hydrogen-inhaler-900": "5,7 kg",
+            "hydrogen-inhaler-1500": "9 kg"
+          }
+        },
+        {
+          "label": "Putere",
+          "values": {
+            "hydrogen-inhaler-900": "Sub 200 W",
+            "hydrogen-inhaler-1500": "Sub 300 W"
+          }
+        }
+      ]
+    },
+    "details": [
+      {
+        "label": "Puritate",
+        "value": "Hidrogen 99,9%"
+      },
+      {
+        "label": "Apă",
+        "value": "Numai distilată, cel mult 3 ppm"
+      },
+      {
+        "label": "Rezervor",
+        "value": "2,8 litri"
+      },
+      {
+        "label": "Cronometru",
+        "value": "1, 2, 3, 5 sau 8 ore"
+      },
+      {
+        "label": "Durată de viață",
+        "value": "10.000 de ore"
+      },
+      {
+        "label": "Schimbarea apei",
+        "value": "La fiecare 20 de ore de funcționare"
+      },
+      {
+        "label": "În cutie",
+        "value": "Canule nazale, ochelari pentru hidrogen, accesoriu pentru apa de băut, manual"
+      },
+      {
+        "label": "Garanție",
+        "value": "2 ani"
+      }
+    ],
+    "idea": {
+      "title": "Cum îl folosești",
+      "text": [
+        "Începe cu aproximativ o jumătate de oră pe zi. După câteva zile treci la o jumătate de oră dimineața și una seara, iar după o săptămână sau două, la o oră dimineața și o oră seara.",
+        "Hidrogenul molecular este un antioxidant puternic, care ajunge în organism prin plămâni. Oxigenul se adaugă cu un furtun în Y, de exemplu după efort fizic; de obicei ajunge o jumătate de oră."
+      ],
+      "people": [
+        {
+          "name": "Siguranță",
+          "text": "Aparatul se protejează singur la supraîncălzire, la presiune prea mare și la nivel greșit al apei. Nu îl folosi lângă flăcări sau surse de aprindere."
+        },
+        {
+          "name": "Apa potrivită",
+          "text": "Un senzor măsoară permanent calitatea apei și oprește aparatul când aceasta este prea slabă."
+        },
+        {
+          "name": "Și pentru băut",
+          "text": "Accesoriul pentru apă se conectează la aparat și îmbogățește cu hidrogen apa sau sucul din pahar."
+        }
+      ],
+      "note": "Nu este un dispozitiv medical. Dacă ai o afecțiune sau urmezi un tratament, vorbește întâi cu medicul tău."
+    },
+    "drawing": "cell",
+    "pairs": [
+      "hydrogen-jug-h600",
+      "hydrogen-cup-h800"
+    ]
+  },
+  "hydrogen-inhaler-900": {
+    "summary": "Până la 600 ml de hidrogen și 300 ml de oxigen pe minut, numai din apă distilată."
+  },
+  "hydrogen-inhaler-1500": {
+    "summary": "Până la 1000 ml de hidrogen și 500 ml de oxigen pe minut, numai din apă distilată."
+  },
+  "hydrogen-jug-h600": {
+    "summary": "Doi litri de apă cu hidrogen în 10 sau 20 de minute, cu fiola de plasmă la alegere, prinsă în capac.",
+    "about": {
+      "title": "Apă cu hidrogen, pentru toată casa",
+      "text": [
+        "Două celule de electroliză îmbogățesc cu hidrogen până la 2 litri de apă, fără să îi schimbe gustul sau mirosul. Umpli cana, închizi capacul și apeși o dată pentru 10 minute sau de două ori pentru 20. La final se oprește singură.",
+        "Merge pe baterie sau la priză, așa că o poți ține în bucătărie, la birou sau pe masă. Capacul ermetic păstrează concentrația de hidrogen până la 4 ore."
+      ],
+      "image": "/photos/hydrogen/jug-h600-wide.webp",
+      "width": 1500,
+      "height": 1000,
+      "alt": "Cana Molecular H600 plină cu apă, cu două fiole de plasmă în capac"
+    },
+    "closer": {
+      "title": "Cana de aproape",
+      "text": "Celulele care fac hidrogenul, fiola cu plasmă și ecranul din bază.",
+      "wide": true,
+      "items": [
+        {
+          "title": "Celulele de electroliză",
+          "text": "Două, din titan placat cu platină, cu membrană PEM. Oxigenul iese separat, pe la baza cănii.",
+          "image": "/photos/hydrogen/jug-cells.webp",
+          "alt": "Cele două celule de pe fundul cănii, cu bule fine de hidrogen"
+        },
+        {
+          "title": "Fiolele cu plasmă",
+          "text": "Se prind magnetic de capac și se schimbă oricând. Alegi una la comandă.",
+          "image": "/photos/hydrogen/jug-vials.webp",
+          "alt": "Două fiole cu plasmă prinse în capacul cănii"
+        },
+        {
+          "title": "Ecranul",
+          "text": "Arată timpul rămas și nivelul bateriei.",
+          "image": "/photos/hydrogen/jug-display.webp",
+          "alt": "Ecranul cănii, cu cronometrul pornit"
+        }
+      ]
+    },
+    "details": [
+      {
+        "label": "Capacitate",
+        "value": "2 litri"
+      },
+      {
+        "label": "Hidrogen",
+        "value": "2 ppm în 10 minute, 3 ppm în 20"
+      },
+      {
+        "label": "ORP",
+        "value": "Între -450 și -650 mV"
+      },
+      {
+        "label": "Material",
+        "value": "Tritan, fără BPA"
+      },
+      {
+        "label": "Baterie",
+        "value": "9000 mAh, cu încărcare prin cablu"
+      },
+      {
+        "label": "Dimensiuni",
+        "value": "235 × 235 × 280 mm"
+      },
+      {
+        "label": "În cutie",
+        "value": "Cană, o fiolă cu plasmă, cablu, manual în română; fără alimentator"
+      },
+      {
+        "label": "Garanție",
+        "value": "2 ani"
+      }
+    ],
+    "idea": {
+      "title": "De ce hidrogen în apă",
+      "text": [
+        "Hidrogenul molecular este un antioxidant puternic: ajută la neutralizarea radicalilor liberi și susține protecția antioxidantă a organismului. În apa obișnuită este legat de oxigen; aici este liber, dizolvat în apă.",
+        "Plasma din fiolă completează apa, pentru echilibrul energetic al corpului. Apa se poate bea oricând, aproximativ 2 litri pe zi."
+      ],
+      "people": [
+        {
+          "name": "Se curăță singură",
+          "text": "O apăsare lungă pornește programul de 3 minute, care curăță cana cu apă îmbogățită cu ozon."
+        },
+        {
+          "name": "Făcută să țină",
+          "text": "Este gândită pentru cel puțin 5 ani de folosire. Tritanul rezistă la lovituri și nu se îngălbenește."
+        },
+        {
+          "name": "Filtru mineral",
+          "text": "Filtrul opțional adaugă minerale și crește pH-ul apei la 8,5."
+        }
+      ],
+      "note": "Nu este un dispozitiv medical."
+    },
+    "drawing": "jug",
+    "pairs": [
+      "filter-h600",
+      "plasma-vial",
+      "hydrogen-cup-h800"
+    ]
+  },
+  "hydrogen-cup-h800": {
+    "summary": "Pahar portabil de 240 ml: apă cu hidrogen în 5 sau 10 minute. Cu adaptorul din cutie, devine inhalator.",
+    "about": {
+      "title": "Un pahar, două feluri de a-l folosi",
+      "text": [
+        "Pui apă, apeși butonul și în 5 minute ai apă cu 1500 ppb de hidrogen, iar în 10 minute cu 3000 ppb. Nu are filtre sau piese costisitoare.",
+        "Pentru inhalare, montezi adaptorul și canula nazală, acoperi partea metalică cu apă și alegi un program de 5 sau 10 minute. Cântărește 300 g și intră în geantă."
+      ],
+      "image": "/photos/hydrogen/cup-h800-reading.webp",
+      "width": 1400,
+      "height": 1050,
+      "alt": "O femeie care citește la birou și inhalează hidrogen din paharul Life Cup H800"
+    },
+    "details": [
+      {
+        "label": "Capacitate",
+        "value": "240 ml"
+      },
+      {
+        "label": "Hidrogen",
+        "value": "1500 ppb în 5 minute, 3000 ppb în 10"
+      },
+      {
+        "label": "ORP",
+        "value": "Până la -800 mV"
+      },
+      {
+        "label": "Material",
+        "value": "Tritan, fără BPA"
+      },
+      {
+        "label": "Baterie",
+        "value": "1800 mAh, se încarcă în 3-4 ore"
+      },
+      {
+        "label": "Dimensiuni",
+        "value": "196 × 60 mm, 300 g"
+      },
+      {
+        "label": "În cutie",
+        "value": "Adaptor pentru inhalare, canulă nazală, manual în română; fără alimentator"
+      },
+      {
+        "label": "Garanție",
+        "value": "2 ani"
+      }
+    ],
+    "idea": {
+      "title": "De ce hidrogen",
+      "text": [
+        "Hidrogenul molecular este un antioxidant puternic: ajută organismul să neutralizeze radicalii liberi. În apa obișnuită este legat de oxigen; aici este liber, dizolvat în apă sau sub formă de gaz.",
+        "Paharul lucrează cu electrozi din titan placați cu platină și cu o membrană SPE/PEM, prin care trec numai protonii de hidrogen."
+      ],
+      "people": [
+        {
+          "name": "Oriunde mergi",
+          "text": "Se încarcă de la un încărcător de telefon de 5 V și 2 A."
+        },
+        {
+          "name": "Tritan, ca la biberoane",
+          "text": "Rezistă la lovituri și nu se îngălbenește în timp."
+        },
+        {
+          "name": "Se curăță singur",
+          "text": "În timp ce face hidrogen, lumina albastră arată că merge și curățarea automată."
+        }
+      ],
+      "note": "Nu este un dispozitiv medical. Dacă ai o afecțiune sau urmezi un tratament, vorbește cu medicul tău înainte de a inhala hidrogen."
+    },
+    "drawing": "cup",
+    "pairs": [
+      "hydrogen-jug-h600",
+      "hydrogen-inhaler-900",
+      "hydrogen-inhaler-1500"
+    ]
+  },
+  "filter-h600": {
+    "summary": "Rezerva cănii Molecular H600: îmbogățește apa cu minerale și îi crește pH-ul la 8,5.",
+    "details": [
+      {
+        "label": "Se potrivește la",
+        "value": "Cana Molecular H600"
+      },
+      {
+        "label": "pH-ul apei",
+        "value": "8,5"
+      },
+      {
+        "label": "Se înlocuiește",
+        "value": "După aproximativ 6-9 luni"
+      }
+    ],
+    "pairs": [
+      "hydrogen-jug-h600",
+      "hydrogen-cup-h800"
+    ]
+  }
+}

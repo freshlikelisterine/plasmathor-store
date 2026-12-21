@@ -1,0 +1,421 @@
+/* Split hero on white. Left: two-tone headline + one button. Right: the lit T6 photo on white, blended
+   (multiply) into a wash of its own LED colours, so the white vanishes and the wash shows through the hole. The wash runs off the top and right edges (behind the see-through nav bar).
+   Phones: stacked and centred. */
+.hero {
+  position: relative;
+  overflow-x: clip;
+  display: grid;
+  gap: 2.5rem;
+  padding: 9rem var(--gutter) 2rem;
+  color: var(--ink);
+  text-align: center;
+}
+
+.copy {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  justify-items: center;
+  gap: 2rem;
+}
+
+.display {
+  margin: 0;
+  max-width: 23ch;
+  font-size: clamp(2.1rem, 4vw, 3.5rem);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+}
+
+/* Second half of the headline: drifts slowly through deep shades of the pendant colours
+   (pink, violet, turquoise, green), dark enough to read on white. Static for reduced motion. */
+.soft {
+  color: var(--muted-light);
+}
+
+@supports (background-clip: text) or (-webkit-background-clip: text) {
+  .soft {
+    background: linear-gradient(90deg, #c0267a, #6a3cc2, #12808e, #3f8a1c) 0 0 / 300% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+    animation: drift 14s ease-in-out infinite alternate;
+  }
+}
+
+@keyframes drift {
+  to {
+    background-position: 100% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .soft {
+    animation: none;
+  }
+}
+
+/* The button itself lives in components/Button.module.css; the dark band turns it white below. */
+.cta {
+  composes: button from "../../components/Button.module.css";
+}
+
+.cta.ctaLight {
+  background: var(--button-on-dark);
+  color: var(--button-on-dark-text);
+}
+
+.cta.ctaLight:hover,
+.cta.ctaLight:focus-visible {
+  background: var(--button-on-dark-hover);
+}
+
+.visual {
+  position: relative;
+  display: grid;
+  justify-items: center;
+}
+
+/* The glow: the coil's violet (left) and turquoise (right), the pendants' magenta and lime lower down, faded into the white. */
+.wash {
+  position: absolute;
+  inset: -12% calc(-1 * var(--gutter));
+  background:
+    radial-gradient(38% 42% at 38% 40%, rgb(139 92 246 / 0.4), transparent 70%),
+    radial-gradient(36% 40% at 68% 46%, rgb(45 200 210 / 0.38), transparent 70%),
+    radial-gradient(42% 46% at 80% 14%, rgb(167 110 240 / 0.36), transparent 70%),
+    radial-gradient(40% 38% at 26% 80%, rgb(150 225 60 / 0.3), transparent 70%),
+    radial-gradient(44% 40% at 62% 86%, rgb(236 72 153 / 0.3), transparent 70%),
+    radial-gradient(46% 44% at 94% 74%, rgb(45 200 210 / 0.28), transparent 70%);
+  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 22%, #000 72%, transparent);
+  mask-image: linear-gradient(to bottom, transparent, #000 22%, #000 72%, transparent);
+  pointer-events: none;
+}
+
+.product {
+  position: relative;
+  height: min(58svh, 30rem);
+}
+
+.productImg {
+  position: relative;
+  display: block;
+  width: auto;
+  height: 100%;
+  mix-blend-mode: multiply; /* the photo's white takes the wash's colour; its own soft shadows stay */
+}
+
+@media (min-width: 900px) {
+  .hero {
+    grid-template-columns: 1.2fr 1fr; /* a bit more room for the headline */
+    align-items: center;
+    gap: clamp(2.5rem, 5vw, 5rem);
+    text-align: left;
+  }
+
+  .copy {
+    justify-items: start;
+  }
+
+  /* Desktop: the wash belongs to the whole hero and bleeds off the top and right edges. */
+  .visual {
+    position: static;
+  }
+
+  .wash {
+    inset: 0 0 0 auto;
+    width: 62%;
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 38%), linear-gradient(to bottom, #000 70%, transparent);
+    -webkit-mask-composite: source-in;
+    mask-image: linear-gradient(to right, transparent, #000 38%), linear-gradient(to bottom, #000 70%, transparent);
+    mask-composite: intersect;
+  }
+
+  .product {
+    height: min(70svh, 38rem);
+  }
+}
+
+/* Desktop: the hero starts at the very top, under the see-through sticky bar, and fills the first screen. */
+@media (min-width: 1200px) {
+  .hero {
+    min-height: 100svh;
+    margin-top: -4.75rem;
+    padding-top: calc(4.75rem + 2rem);
+  }
+}
+
+/* The words in the two dark bands (components/CoilShow, components/RoomLight). */
+.darkTitle {
+  font-size: clamp(2.1rem, 4vw, 3.5rem);
+  font-weight: 300;
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+
+.darkText {
+  max-width: 32rem;
+  color: rgb(255 255 255 / 0.78);
+}
+
+.darkPrice {
+  font-size: 1.75rem;
+  font-weight: 300;
+  letter-spacing: -0.01em;
+}
+
+.buy {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.25rem 1.75rem;
+  margin-top: 0.5rem;
+}
+
+/* Made by hand: tint band after the dark one. Phones: tall photos in a swipe row with a peek; from 900px three across. */
+.hand {
+  padding: 4.5rem 0;
+  background: var(--tint);
+  color: var(--ink);
+}
+
+.handHead {
+  padding: 0 var(--gutter);
+  margin-bottom: 1.75rem;
+}
+
+.handText {
+  max-width: 34rem;
+  margin-top: 0.75rem;
+  color: var(--muted-light);
+}
+
+/* The section's title is bigger than the row titles: it opens the brand story after the dark band. */
+.handHead .handTitle {
+  font-size: clamp(2.25rem, 4.6vw, 3.75rem);
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+}
+
+@media (min-width: 900px) {
+  .handText {
+    margin-top: 1.1rem;
+    font-size: 1.125rem;
+  }
+}
+
+.handWide {
+  padding: 0 var(--gutter);
+  margin-bottom: 1.75rem;
+}
+
+/* The workshop with finished pieces: wide on desktop, cropped to 4:3 on phones (the left edge goes first). */
+.handWideImg {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: 60% 50%;
+  border-radius: 16px;
+}
+
+@media (min-width: 700px) {
+  .handWideImg {
+    aspect-ratio: 16 / 9;
+  }
+}
+
+/* Desktop: title and text on the left, the photo on the right at about half the row, so it stays a picture, not a wall. */
+@media (min-width: 900px) {
+  .handTop {
+    display: grid;
+    grid-template-columns: 1fr 1.25fr;
+    align-items: center;
+    gap: clamp(2rem, 5vw, 4.5rem);
+    padding: 0 var(--gutter);
+    margin-bottom: 2.5rem;
+  }
+
+  .handTop .handHead,
+  .handTop .handWide {
+    padding: 0;
+    margin: 0;
+  }
+}
+
+.handList {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: min(20rem, 78vw);
+  gap: 1rem;
+  margin: 0;
+  padding: 0 var(--gutter) 0.5rem;
+  list-style: none;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: var(--gutter);
+  scrollbar-width: none;
+}
+
+.handList::-webkit-scrollbar {
+  display: none;
+}
+
+.handList li {
+  scroll-snap-align: start;
+}
+
+.handItemTitle {
+  margin: 1.1rem 0 0.35rem;
+  font-size: 1.125rem;
+  font-weight: 450;
+}
+
+.handItemText {
+  max-width: 34ch;
+  font-size: 0.9375rem;
+  color: var(--muted-light);
+}
+
+.handImg {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+@media (min-width: 900px) {
+  .handList {
+    grid-auto-flow: row;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.75rem;
+    overflow: visible;
+  }
+}
+
+/* Product rows: a title with "view all" on the page grid, then the cards. */
+.row,
+.rowTint {
+  padding: 4.5rem 0;
+  background: var(--white);
+  color: var(--ink);
+}
+
+.rowTint {
+  background: var(--tint);
+}
+
+.rowHead {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0 var(--gutter);
+  margin-bottom: 1.75rem;
+}
+
+.rowTitle {
+  font-size: clamp(1.6rem, 2.6vw, 2.25rem);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.viewAll {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  flex: none;
+  font-size: 0.9375rem;
+  color: var(--accent);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.viewAll:hover {
+  color: var(--ink);
+}
+
+
+/* Phones: about 1.6 cards in view, so the cut-off one says the row goes on. */
+.cards {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: min(16rem, (100vw - var(--pad) - 1rem) / 1.6);
+  gap: 1rem;
+  margin: 0;
+  padding: 0 var(--gutter) 0.5rem;
+  list-style: none;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: var(--gutter);
+  scrollbar-width: none;
+}
+
+.cards::-webkit-scrollbar {
+  display: none;
+}
+
+.cards li {
+  scroll-snap-align: start;
+}
+
+/* Desktop: four across on the page grid, no sideways scroll. */
+@media (min-width: 1200px) {
+  .cards {
+    grid-auto-flow: row;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+    overflow: visible;
+  }
+}
+
+/* The showroom text. */
+.showroomText {
+  max-width: 34rem;
+  color: var(--muted-light);
+}
+
+/* Showroom, on white: photo and words side by side from 900px, stacked on phones. */
+.showroom {
+  display: grid;
+  gap: 2.25rem;
+  align-items: center;
+  padding: 4.5rem var(--gutter);
+  background: var(--white);
+  color: var(--ink);
+}
+
+.showroomImg {
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+}
+
+.showroomCopy {
+  display: grid;
+  gap: 1.25rem;
+  justify-items: start;
+}
+
+.showroomActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.75rem;
+  margin-top: 0.5rem;
+}
+
+@media (min-width: 900px) {
+  .showroom {
+    grid-template-columns: 1.15fr 1fr;
+    gap: clamp(2.5rem, 6vw, 6rem);
+  }
+}

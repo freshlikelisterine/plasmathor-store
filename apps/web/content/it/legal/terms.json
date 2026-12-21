@@ -1,0 +1,118 @@
+{
+  "meta": {
+    "title": "Termini e condizioni | PlasmaThor",
+    "description": "Chi vende, come si conclude l'ordine, prezzi, pagamento, consegna, recesso, garanzia e reclami su PlasmaThor."
+  },
+  "title": "Termini e condizioni",
+  "intro": "Questi termini valgono per gli ordini fatti su questo sito dai consumatori. Li abbiamo scritti nel modo più semplice possibile; i diritti che ti dà la legge restano interi, qualunque cosa sia scritta qui.",
+  "updatedLabel": "Aggiornato il",
+  "updated": "2026-12-07",
+  "tocLabel": "In questa pagina",
+  "sections": [
+    {
+      "id": "venditore",
+      "title": "Chi vende",
+      "blocks": [
+        "Il negozio PlasmaThor è gestito da Davinci Security SRL, Str. Carei nr. 1, B.A11, Sector 2, Bucarest, Romania, iscritta al Registro del Commercio con il n. J40/4290/2013, partita IVA RO31449272.",
+        {
+          "list": [
+            "Telefono e WhatsApp: [+40 766 320 211](tel:+40766320211), dal lunedì al venerdì, dalle 8:00 alle 16:00 (ora di Bucarest)",
+            "E-mail: [contact@plasmathor.ro](mailto:contact@plasmathor.ro)",
+            "Showroom a Bucarest, visite solo su appuntamento"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prodotti",
+      "title": "I prodotti",
+      "blocks": [
+        "Ogni pagina prodotto dice di cosa è fatto il prodotto, le sue dimensioni e cosa contiene la confezione. Le foto mostrano il prodotto reale, ma i colori possono apparire leggermente diversi da uno schermo all'altro, e i cristalli naturali non sono mai identici da un pezzo all'altro.",
+        "I nostri prodotti sono oggetti decorativi e di rilassamento. Non sono dispositivi medici e non sostituiscono una diagnosi o una cura medica."
+      ]
+    },
+    {
+      "id": "prezzi",
+      "title": "Prezzi",
+      "blocks": [
+        "I prezzi sono in lei rumeni e comprendono l'IVA. La spedizione si aggiunge a parte e ne vedi il costo nel carrello prima di inviare l'ordine. A un ordine si applica il prezzo mostrato nel momento in cui è stato fatto.",
+        "Quando un prodotto è scontato, il prezzo precedente indicato è il prezzo più basso che abbiamo applicato nei 30 giorni prima dello sconto."
+      ]
+    },
+    {
+      "id": "ordine",
+      "title": "L'ordine e il contratto",
+      "blocks": [
+        "Scegli i prodotti, inserisci i dati di consegna e premi il pulsante d'ordine, che comporta l'obbligo di pagare. Subito dopo ricevi un'e-mail che conferma che abbiamo ricevuto l'ordine, con i prodotti, i prezzi e il costo della spedizione.",
+        "Il contratto si conclude quando ti confermiamo via e-mail che accettiamo l'ordine. Se un prodotto non è più disponibile, ti avvisiamo e ti rimborsiamo per intero quanto hai pagato per esso, entro al massimo 14 giorni.",
+        "Il contratto si conclude nella lingua che hai usato sul sito. Conserviamo l'ordine nei nostri archivi e ne trovi una copia nell'e-mail di conferma."
+      ]
+    },
+    {
+      "id": "pagamento",
+      "title": "Pagamento",
+      "blocks": [
+        {
+          "list": [
+            "In contanti alla consegna, al corriere.",
+            "Online con carta. I dati della carta li inserisci presso il gestore dei pagamenti; noi non li vediamo e non li conserviamo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "consegna",
+      "title": "Consegna",
+      "blocks": [
+        "Consegniamo in tutta la Romania e all'estero. Il corriere, il costo e i tempi di consegna stimati per il tuo indirizzo compaiono nel carrello prima di inviare l'ordine.",
+        "Salvo diverso accordo, consegniamo entro 30 giorni dalla conclusione del contratto. Se non riusciamo a rispettare il termine, ti avvisiamo e puoi annullare l'ordine, con il rimborso integrale di quanto pagato.",
+        "Il prodotto passa sotto la tua responsabilità dal momento in cui lo ricevi tu o una persona da te indicata, diversa dal corriere. Se il pacco arriva danneggiato, fai una foto e avvisaci il prima possibile, così risolviamo con il corriere."
+      ]
+    },
+    {
+      "id": "recesso",
+      "title": "Recesso entro 14 giorni",
+      "blocks": [
+        "Come consumatore puoi cambiare idea entro 14 giorni dalla ricezione del prodotto, senza dare motivazioni. Il modo più rapido: [recedi dal contratto qui](/it/withdrawal). Tutti i dettagli, compreso chi paga la spedizione di ritorno e quando ricevi il rimborso, sono nella pagina [Resi](/it/returns)."
+      ]
+    },
+    {
+      "id": "garanzia",
+      "title": "Garanzia",
+      "blocks": [
+        "Rispondiamo di qualsiasi difetto di conformità che si manifesta entro 2 anni dalla consegna (garanzia legale di conformità). La riparazione o la sostituzione sono gratuite. Dettagli nella pagina [Garanzia](/it/warranty)."
+      ]
+    },
+    {
+      "id": "raee",
+      "title": "Prodotti elettrici ed elettronici",
+      "blocks": [
+        "I prodotti con parti elettriche o elettroniche (per esempio le bobine con LED e i generatori) non vanno gettati nei rifiuti domestici, ma consegnati a un centro di raccolta differenziata dei rifiuti di apparecchiature elettriche ed elettroniche (RAEE). Il simbolo del bidone barrato sul prodotto o sulla confezione significa la stessa cosa.",
+        "Quando acquisti da noi un'apparecchiatura nuova, possiamo ritirare gratuitamente un'apparecchiatura usata dello stesso tipo e nella stessa quantità. Scrivici prima, per concordare come arriva a noi."
+      ]
+    },
+    {
+      "id": "reclami",
+      "title": "Reclami e controversie",
+      "blocks": [
+        "Se qualcosa non va, scrivici a [contact@plasmathor.ro](mailto:contact@plasmathor.ro) o chiamaci. Rispondiamo il prima possibile nei giorni lavorativi.",
+        "Se non troviamo un accordo, puoi rivolgerti all'Autorità nazionale rumena per la tutela dei consumatori ([anpc.ro](https://anpc.ro)) o usare la risoluzione alternativa delle controversie ([reclamatiisal.anpc.ro](https://reclamatiisal.anpc.ro/)). Puoi anche rivolgerti al giudice.",
+        "Il contratto è regolato dalla legge rumena. Se vivi in un altro paese, mantieni la tutela che ti danno le norme imperative a protezione dei consumatori del tuo paese."
+      ]
+    },
+    {
+      "id": "dati",
+      "title": "I tuoi dati personali",
+      "blocks": [
+        "Usiamo i tuoi dati solo per consegnare l'ordine, emettere la fattura e risponderti. Tutto è spiegato nell'[Informativa sulla privacy](/it/privacy) e nella [Cookie policy](/it/cookies)."
+      ]
+    },
+    {
+      "id": "modifiche",
+      "title": "Modifiche ai termini",
+      "blocks": [
+        "Possiamo aggiornare questi termini; la data dell'ultima modifica è indicata in alto. A un ordine si applicano i termini in vigore nel momento in cui lo hai fatto."
+      ]
+    }
+  ]
+}

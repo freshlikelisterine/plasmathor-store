@@ -1,0 +1,77 @@
+/* A product card, on the home rows and the category pages. */
+.card {
+  position: relative;
+}
+
+.link {
+  display: grid;
+  gap: 0.35rem;
+  text-decoration: none;
+}
+
+/* The add button sits on the photo's bottom-right corner: a square box the size of the photo. */
+.addSlot {
+  position: absolute;
+  inset: 0 0 auto;
+  aspect-ratio: 1;
+  pointer-events: none;
+}
+
+.add {
+  position: absolute;
+  right: 0.65rem;
+  bottom: 0.65rem;
+  pointer-events: auto;
+}
+
+/* With a mouse it shows when the card is hovered or focused; on touch screens it is always there. */
+@media (hover: hover) {
+  .add:not([data-done="true"]) {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+
+  .card:hover .add,
+  .card:focus-within .add {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  margin-bottom: 0.5rem;
+  border-radius: 12px;
+  background: #fff;
+  outline: 1px solid rgb(0 0 0 / 0.06);
+  outline-offset: -1px;
+  transition: transform 0.4s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.card:hover .img {
+  transform: scale(1.02);
+}
+
+.name {
+  font-size: 0.9375rem;
+  line-height: 1.35;
+  color: var(--ink);
+  transition: color 0.2s;
+}
+
+.card:hover .name {
+  color: var(--accent);
+}
+
+.price {
+  font-size: 0.9375rem;
+  color: var(--muted-light);
+}
+
+.soldOut {
+  color: var(--muted-light);
+}

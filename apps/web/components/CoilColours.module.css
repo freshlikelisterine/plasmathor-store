@@ -1,0 +1,49 @@
+/* Lets the glow colour fade between frames (a gradient alone cannot transition). */
+@property --led {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #9b5cff;
+}
+
+.wrap {
+  position: relative;
+  width: 100%;
+  height: min(60svh, 26rem);
+  transition: --led 1.6s ease;
+}
+
+/* The LED colour spills onto the dark band behind the coil. */
+.glow {
+  position: absolute;
+  inset: 0 -10%;
+  background: radial-gradient(45% 42% at 50% 45%, color-mix(in srgb, var(--led) 26%, transparent), transparent 72%);
+  filter: blur(14px);
+  pointer-events: none;
+}
+
+/* All frames stacked and centred; the current one fades in over the previous, the rest wait hidden underneath. */
+.frame {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: auto;
+  height: 100%;
+  opacity: 0;
+}
+
+.frame[data-state="prev"] {
+  opacity: 1;
+  z-index: 1;
+}
+
+.frame[data-state="cur"] {
+  opacity: 1;
+  z-index: 2;
+  transition: opacity 1.6s ease;
+}
+
+@media (min-width: 900px) {
+  .wrap {
+    height: min(78svh, 38rem);
+  }
+}

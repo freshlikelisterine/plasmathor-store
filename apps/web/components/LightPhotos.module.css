@@ -1,0 +1,121 @@
+/* Photos of one piece in its light colours and the picker beside them; stacked on phones. */
+.wrap {
+  --chip: rgb(28 26 29 / 0.05);
+  --chip-on: rgb(91 52 176 / 0.1);
+  --ring: var(--accent);
+  --quiet: var(--muted-light);
+  display: grid;
+  gap: 2.25rem;
+}
+
+.dark {
+  --chip: rgb(255 255 255 / 0.08);
+  --chip-on: rgb(255 255 255 / 0.16);
+  --ring: #fff;
+  --quiet: rgb(255 255 255 / 0.6);
+}
+
+.photos {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 1.5rem;
+}
+
+/* The chosen photo fades in over the one before, so the picture never dips. */
+.photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+}
+
+.photo[data-state="prev"] {
+  opacity: 1;
+  z-index: 1;
+}
+
+.photo[data-state="cur"] {
+  opacity: 1;
+  z-index: 2;
+  transition: opacity 0.7s ease;
+}
+
+.picker {
+  min-width: 0;
+  margin: 1.75rem 0 0;
+  padding: 0;
+  border: 0;
+}
+
+.label {
+  margin-bottom: 0.8rem;
+  padding: 0;
+  font-size: 0.875rem;
+  color: var(--quiet);
+}
+
+.swatches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.swatch {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 2.5rem;
+  padding: 0.4rem 0.95rem 0.4rem 0.6rem;
+  border-radius: 999px;
+  background: var(--chip);
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.swatch:hover {
+  background: var(--chip-on);
+}
+
+.swatch input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.swatch:has(input:checked) {
+  background: var(--chip-on);
+  outline: 1.5px solid var(--ring);
+}
+
+.swatch:has(input:focus-visible) {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+.dot {
+  width: 1.1rem;
+  height: 1.1rem;
+  border-radius: 50%;
+  background: var(--dot);
+  box-shadow: inset 0 0 0 1px rgb(0 0 0 / 0.08);
+}
+
+@media (min-width: 900px) {
+  .wrap {
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+    gap: clamp(3rem, 6vw, 6rem);
+    align-items: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .photo[data-state="cur"] {
+    transition: none;
+  }
+}

@@ -1,0 +1,107 @@
+/* Colour swatches on a product page: round photo crops; the chosen one wears a violet ring. */
+.swatches {
+  margin-top: 1.5rem;
+}
+
+.label {
+  font-size: 0.9375rem;
+  color: var(--muted-light);
+}
+
+.name {
+  color: var(--ink);
+}
+
+/* Five to a row, so ten colours make two even rows; the swatches shrink on narrow phones. */
+.list {
+  display: grid;
+  grid-template-columns: repeat(var(--cols, 5), minmax(0, 3.75rem));
+  gap: 0.75rem;
+  margin: 0.75rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.many {
+  gap: 0.75rem 0.55rem;
+}
+
+.swatch {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 0 1px rgb(14 16 26 / 0.1);
+  transition: box-shadow 0.2s;
+}
+
+/* Swatch photos are square crops centred on the piece. */
+.photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.swatch:hover {
+  box-shadow: 0 0 0 1px rgb(14 16 26 / 0.1), 0 0 0 3px var(--tint), 0 0 0 4px rgb(91 52 176 / 0.35);
+}
+
+.swatch:hover .photo {
+  transform: scale(1.08);
+}
+
+.swatch:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--tint), 0 0 0 4px var(--accent);
+}
+
+.current {
+  box-shadow: 0 0 0 2px var(--tint), 0 0 0 4px var(--accent);
+}
+
+/* Models: pills with a small photo and the name. */
+.named {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.named .swatch {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  width: auto;
+  aspect-ratio: auto;
+  padding: 0.3rem 1.1rem 0.3rem 0.35rem;
+  border-radius: 999px;
+  color: var(--ink);
+  font-size: 0.9375rem;
+  text-decoration: none;
+}
+
+.named .photo {
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 50%;
+}
+
+.text {
+  white-space: nowrap;
+}
+
+.soldOut .photo {
+  opacity: 0.4;
+}
+
+.hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

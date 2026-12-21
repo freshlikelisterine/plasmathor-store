@@ -1,0 +1,1210 @@
+/* Product page: a simple top on the tint (photo on a soft glow, name, price, buying), then the story sections,
+   the row of other products and the service strip. Bands: tint, photo, white, dark, tint, white, tint. */
+/* Three layouts: phones (one column), tablets from 700px (photo and text side by side, rows of three), desktop from
+   900-1000px (roomier). `--band` = the space above and below a section. */
+.page {
+  --band: 3.75rem;
+}
+
+@media (min-width: 700px) {
+  .page {
+    --band: 5rem;
+  }
+}
+
+.top {
+  display: grid;
+  gap: 1.5rem;
+  padding: 8.5rem var(--gutter) 3.5rem; /* clears the large mark, which ends at 8rem */
+  background: var(--tint);
+  color: var(--ink);
+}
+
+.title {
+  font-size: clamp(2rem, 3vw, 2.75rem);
+  font-weight: 300;
+  line-height: 1.06;
+  letter-spacing: -0.025em;
+}
+
+.summary {
+  max-width: 30rem;
+  margin-top: 1rem;
+  font-size: 1.0625rem;
+  line-height: 1.5;
+  color: var(--muted-light);
+}
+
+.price {
+  margin-top: 1.5rem;
+  font-size: 1.5rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.buy {
+  margin-top: 1.5rem;
+}
+
+.note {
+  max-width: 30rem;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--muted-light);
+}
+
+.whatsapp {
+  composes: button from "../../../../components/Button.module.css";
+  margin-top: 1.25rem;
+}
+
+/* Delivery, returns and the guarantee: one row each under the button, hairlines between, full column width. */
+.perks {
+  margin: 1.75rem 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.9375rem;
+  color: var(--ink);
+}
+
+.perks li + li {
+  border-top: 1px solid rgb(14 16 26 / 0.08);
+}
+
+.perk {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.8rem 0;
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.perkIcon {
+  flex: none;
+  font-size: 1rem;
+  color: var(--accent);
+}
+
+.perkArrow {
+  margin-left: auto;
+  color: var(--muted-light);
+  transition: color 0.2s;
+}
+
+a.perk:hover,
+a.perk:hover .perkArrow {
+  color: var(--accent);
+}
+
+.showroom {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: 1rem;
+  font-size: 0.9375rem;
+  color: var(--accent);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.showroom:hover {
+  color: var(--ink);
+}
+
+/* Tablets: the photo beside the buying column and in view while that scrolls (below the docked mark and cart). */
+@media (min-width: 700px) {
+  .top {
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1fr);
+    gap: 2.5rem;
+    align-items: start;
+    padding-bottom: 4.5rem;
+  }
+}
+
+@media (min-width: 700px) and (max-width: 999px) {
+  .top > :first-child {
+    position: sticky;
+    top: 6rem;
+  }
+}
+
+/* Wide screens: photo left (stays in view while the right column scrolls), buying right. */
+@media (min-width: 1000px) {
+  .top {
+    /* A square photo, and the info in one column of fixed width: title, swatches, button and rows share its edges. */
+    grid-template-columns: minmax(0, 1fr) minmax(20rem, 29rem);
+    gap: clamp(3rem, 6vw, 6.5rem);
+    align-items: center;
+  }
+}
+
+/* Desktop: the bar is in the page flow, so less room on top. */
+@media (min-width: 1200px) {
+  .top {
+    padding-top: 2.5rem;
+  }
+}
+
+/* Shared story headings. */
+.sectionTitle {
+  font-size: clamp(1.9rem, 3.4vw, 2.75rem);
+  font-weight: 300;
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+}
+
+.lead {
+  max-width: 34rem;
+  margin-top: 0.9rem;
+  font-size: 1.0625rem;
+  line-height: 1.55;
+  color: var(--muted-light);
+}
+
+.lead a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.lead a:hover {
+  color: var(--ink);
+}
+
+/* Mood: one wide photo with one line over its darker side. Phones crop it taller so the line fits. */
+.mood {
+  position: relative;
+  display: grid;
+  align-items: end;
+  min-height: min(80svh, 40rem);
+  background: var(--black);
+  overflow: hidden;
+}
+
+.moodImg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.mood::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, rgb(11 10 12 / 0.75), rgb(11 10 12 / 0) 60%);
+}
+
+.moodLine {
+  position: relative;
+  z-index: 1;
+  max-width: 14em;
+  padding: 0 var(--gutter) clamp(2.5rem, 7vw, 5rem);
+  font-size: clamp(1.75rem, 3.6vw, 3rem);
+  font-weight: 300;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: #fff;
+  box-sizing: content-box;
+}
+
+@media (min-width: 900px) {
+  .mood::after {
+    background: linear-gradient(90deg, rgb(11 10 12 / 0.75), rgb(11 10 12 / 0) 55%);
+  }
+}
+
+/* What it is, on white: the photo and the text side by side from 700px, photo first on phones. */
+.about {
+  display: grid;
+  gap: 2rem;
+  padding: var(--band) var(--gutter);
+  background: var(--white);
+  color: var(--ink);
+}
+
+.aboutImg {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 1.5rem;
+}
+
+.aboutCopy .lead + .lead {
+  margin-top: 1rem;
+}
+
+@media (min-width: 700px) {
+  .about {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 2.5rem;
+    align-items: center;
+  }
+}
+
+@media (min-width: 900px) {
+  .about {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    gap: clamp(3rem, 6vw, 6.5rem);
+    padding-block: 6.5rem;
+  }
+}
+
+/* Made by hand, on white: three tall photos, a swipe row on phones. */
+.hand {
+  padding: var(--band) 0;
+  background: var(--white);
+  color: var(--ink);
+}
+
+.hand > .sectionTitle,
+.hand > .lead {
+  padding: 0 var(--gutter);
+}
+
+.handList {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: min(20rem, 78vw);
+  gap: 1rem;
+  margin: 2.5rem 0 0;
+  padding: 0 var(--gutter) 0.5rem;
+  list-style: none;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: var(--gutter);
+  scrollbar-width: none;
+}
+
+.handList::-webkit-scrollbar {
+  display: none;
+}
+
+.handList li {
+  scroll-snap-align: start;
+}
+
+.handImg {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+/* Pieces wider than tall (clasps). */
+.handWide .handImg {
+  aspect-ratio: 4 / 3;
+}
+
+.handItemTitle {
+  margin: 1.1rem 0 0.35rem;
+  font-size: 1.125rem;
+  font-weight: 450;
+}
+
+.handItemText {
+  max-width: 34ch;
+  font-size: 0.9375rem;
+  color: var(--muted-light);
+}
+
+@media (min-width: 700px) {
+  .handList {
+    grid-auto-flow: row;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+    overflow: visible;
+  }
+}
+
+@media (min-width: 900px) {
+  .hand {
+    padding-block: 6.5rem;
+  }
+
+  .handList {
+    gap: 1.75rem;
+  }
+}
+
+/* The light: the one dark band, like the home page's T6 band. */
+.light {
+  padding: var(--band) var(--gutter);
+  background: var(--black);
+  color: #f3eef2;
+  overflow: hidden; /* the coil's glow reaches past its box */
+}
+
+.lightText {
+  max-width: 34rem;
+  font-size: 1.0625rem;
+  line-height: 1.55;
+  color: var(--muted-dark);
+}
+
+.groupsLabel {
+  margin-bottom: 0.7rem;
+  font-size: 0.875rem;
+  font-weight: 400;
+  color: rgb(255 255 255 / 0.6);
+}
+
+.groups {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.groups li {
+  padding: 0.4rem 0.85rem;
+  border-radius: 999px;
+  background: rgb(255 255 255 / 0.08);
+  font-size: 0.875rem;
+}
+
+@media (min-width: 900px) {
+  .light {
+    padding-block: 7rem;
+  }
+}
+
+/* The family side by side, on the tint: a card per piece (its stone, what it is made with, a line about it), linking
+   to it; the one shown has the violet ring. One column on phones, two on tablets, four on desktop. */
+.choices {
+  padding: var(--band) var(--gutter);
+  background: var(--tint);
+  color: var(--ink);
+}
+
+.choiceList {
+  display: grid;
+  gap: 1rem;
+  max-width: 76rem;
+  margin: 3rem auto 0;
+  padding: 0;
+  list-style: none;
+}
+
+.choiceList > li {
+  --stone: var(--accent);
+}
+
+.choice {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: 4.5rem minmax(0, 1fr);
+  column-gap: 1.1rem;
+  row-gap: 0.2rem;
+  height: 100%;
+  padding: 1.25rem;
+  border-radius: 1.25rem;
+  background: var(--white);
+  box-shadow: 0 0 0 1px rgb(14 16 26 / 0.06), 0 6px 18px rgb(14 16 26 / 0.04);
+  color: inherit;
+  text-decoration: none;
+  transition: box-shadow 0.3s, transform 0.3s;
+}
+
+/* A light in the stone's own colour runs round the edge of the card shown and the one pointed at. */
+@property --angle {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+
+.choice::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  padding: 2px;
+  border-radius: inherit;
+  background: conic-gradient(
+    from var(--angle),
+    transparent 0 50%,
+    color-mix(in srgb, var(--stone) 35%, transparent) 70%,
+    var(--stone) 92%,
+    transparent 100%
+  );
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+  opacity: 0;
+  animation: orbit 3.2s linear infinite paused;
+  transition: opacity 0.35s;
+}
+
+/* Its colour, soft, behind the stone. */
+.choice::after {
+  content: "";
+  position: absolute;
+  top: -1rem;
+  left: -1rem;
+  z-index: -1;
+  width: 9rem;
+  height: 9rem;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, color-mix(in srgb, var(--stone) 22%, transparent), transparent);
+  opacity: 0;
+  transform: scale(0.6);
+  transition: opacity 0.4s, transform 0.5s;
+  pointer-events: none;
+}
+
+a.choice:hover,
+a.choice:focus-visible {
+  outline: none;
+  transform: translateY(-3px);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--stone) 25%, transparent),
+    0 14px 32px color-mix(in srgb, var(--stone) 18%, transparent);
+}
+
+a.choice:hover::before,
+a.choice:focus-visible::before,
+.choiceCurrent::before {
+  opacity: 1;
+  animation-play-state: running;
+}
+
+a.choice:hover::after,
+a.choice:focus-visible::after,
+.choiceCurrent::after {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.choiceCurrent {
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--stone) 30%, transparent),
+    0 14px 32px color-mix(in srgb, var(--stone) 16%, transparent);
+}
+
+.choiceCurrent::after {
+  animation: breathe 3.2s ease-in-out infinite;
+}
+
+@keyframes orbit {
+  to {
+    --angle: 360deg;
+  }
+}
+
+@keyframes breathe {
+  50% {
+    opacity: 0.55;
+    transform: scale(0.85);
+  }
+}
+
+/* The stone: turns a little and grows when pointed at; the one shown sends out a slow ring in its colour. */
+.choiceStone {
+  position: relative;
+  grid-row: 1 / span 3;
+  width: 4.5rem;
+  height: 4.5rem;
+  border-radius: 50%;
+}
+
+.choiceStone::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  box-shadow: 0 0 0 0 color-mix(in srgb, var(--stone) 45%, transparent);
+  pointer-events: none;
+}
+
+.choiceCurrent .choiceStone::after {
+  animation: ripple 2.4s ease-out infinite;
+}
+
+@keyframes ripple {
+  to {
+    box-shadow: 0 0 0 14px transparent;
+  }
+}
+
+.choiceImg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 0 0 1px rgb(14 16 26 / 0.08);
+  transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.3s;
+}
+
+a.choice:hover .choiceImg,
+a.choice:focus-visible .choiceImg {
+  transform: scale(1.1) rotate(12deg);
+}
+
+a.choice:hover .choiceImg,
+a.choice:focus-visible .choiceImg,
+.choiceCurrent .choiceImg {
+  box-shadow: 0 0 0 2px var(--white), 0 0 0 4px var(--stone);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .choice,
+  .choiceImg {
+    transition: none;
+  }
+
+  a.choice:hover,
+  a.choice:hover .choiceImg {
+    transform: none;
+  }
+
+  .choice::before,
+  .choiceCurrent::after,
+  .choiceCurrent .choiceStone::after {
+    animation: none;
+  }
+
+  /* Still: the whole edge in the stone's colour instead of a running light. */
+  .choice::before {
+    background: var(--stone);
+  }
+}
+
+.choiceName {
+  font-size: 1.125rem;
+  letter-spacing: -0.01em;
+}
+
+.choiceMade {
+  font-size: 0.8125rem;
+  color: var(--accent);
+}
+
+.choiceText {
+  margin-top: 0.4rem;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  color: var(--muted-light);
+}
+
+@media (min-width: 640px) {
+  .choiceList {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1100px) {
+  .choiceList {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  /* Four across: the stone on top, the words under it. */
+  .choice {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 1.5rem;
+  }
+
+  .choiceStone {
+    grid-row: auto;
+    width: 5rem;
+    height: 5rem;
+    margin-bottom: 0.9rem;
+  }
+}
+
+.choices + .details {
+  background: var(--white);
+}
+
+/* The models side by side, on the tint: the one shown stands on a white column. Phones: each row's label on its own
+   line, the three values under it. */
+.compare {
+  padding: var(--band) var(--gutter);
+  background: var(--tint);
+  color: var(--ink);
+}
+
+.compareTable {
+  display: block;
+  max-width: 68rem;
+  margin: 2.5rem auto 0;
+  text-align: center;
+}
+
+.compareTable thead,
+.compareTable tbody {
+  display: block;
+}
+
+.compareTable tr {
+  display: grid;
+  grid-template-columns: repeat(var(--models), minmax(0, 1fr));
+  column-gap: 0.4rem;
+}
+
+.compareTable .compareCorner {
+  display: none;
+}
+
+.compareTable th,
+.compareTable td {
+  min-width: 0;
+  padding: 0.6rem 0.4rem;
+  border-radius: 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.4;
+  overflow-wrap: break-word;
+}
+
+.compareTable thead th {
+  display: grid;
+  align-content: start;
+  gap: 0.2rem;
+  padding-bottom: 0.8rem;
+}
+
+.compareTable tbody th {
+  grid-column: 1 / -1;
+  padding: 1rem 0 0.3rem;
+  font-size: 0.8125rem;
+  color: var(--muted-light);
+}
+
+.compareTable .compareHere {
+  background: var(--white);
+  box-shadow: 0 0 0 1px rgb(91 52 176 / 0.18);
+}
+
+.compareImg {
+  width: 100%;
+  max-width: 12rem;
+  height: auto;
+  aspect-ratio: 1;
+  margin: 0 auto 0.4rem;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+
+.compareName {
+  font-size: 1rem;
+  line-height: 1.25;
+}
+
+a.compareName {
+  color: var(--accent);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+a.compareName:hover {
+  color: var(--ink);
+}
+
+.comparePrice {
+  font-variant-numeric: tabular-nums;
+  color: var(--muted-light);
+}
+
+/* Desktop: labels in a first column, the shown model one unbroken white column. */
+@media (min-width: 900px) {
+  .compare {
+    padding-block: 6.5rem;
+  }
+
+  .compareTable tr {
+    grid-template-columns: 10rem repeat(var(--models), minmax(0, 1fr));
+    column-gap: 1rem;
+  }
+
+  .compareTable .compareCorner {
+    display: block;
+  }
+
+  .compareTable tbody th {
+    grid-column: auto;
+    align-self: center;
+    padding: 1rem 0;
+    font-size: 0.9375rem;
+    text-align: left;
+  }
+
+  .compareTable tbody td {
+    display: grid;
+    place-content: center;
+    padding: 1rem;
+    font-size: 0.9375rem;
+  }
+
+  .compareTable .compareHere {
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .compareTable thead .compareHere {
+    border-radius: 1.25rem 1.25rem 0 0;
+  }
+
+  .compareTable tbody tr:last-child .compareHere {
+    border-radius: 0 0 1.25rem 1.25rem;
+  }
+
+  .compareName {
+    font-size: 1.125rem;
+  }
+}
+
+/* The light colours on white, for photos taken on white (the dark ones use the dark band). */
+.lightsWhite {
+  padding: var(--band) var(--gutter);
+  background: var(--white);
+  color: var(--ink);
+}
+
+.lightsText {
+  max-width: 34rem;
+  margin-top: 0.9rem;
+  font-size: 1.0625rem;
+  line-height: 1.55;
+  color: var(--muted-dark);
+}
+
+@media (min-width: 900px) {
+  .lightsWhite {
+    padding-block: 6.5rem;
+  }
+}
+
+/* Details, on the tint: a centred title, then the drawing in the middle with the facts split on either side.
+   Phones: the drawing on top, then one list, a line per fact with the label on the left. Tablets: the drawing on top,
+   the two halves side by side under it. */
+.details {
+  padding: var(--band) var(--gutter);
+  background: var(--tint);
+  color: var(--ink);
+}
+
+.detailsHead {
+  max-width: 36rem;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.detailsHead .lead {
+  margin-inline: auto;
+}
+
+.spec {
+  --w: min(19rem, 80vw); /* the drawing's width */
+  display: grid;
+  max-width: 68rem;
+  margin: 2.5rem auto 0;
+}
+
+.drawing {
+  margin-bottom: 2rem;
+  grid-column: 1 / -1;
+  order: -2;
+  justify-self: center;
+  width: var(--w);
+  height: auto;
+  color: var(--accent);
+  background: radial-gradient(closest-side, rgb(91 52 176 / 0.1), transparent);
+}
+
+/* The windings turn slowly; the rims stay still. */
+.drawing > g:first-child {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: turn 60s linear infinite;
+}
+
+@keyframes turn {
+  to {
+    transform: rotate(1turn);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .drawing > g:first-child {
+    animation: none;
+  }
+}
+
+/* Its size across: a dimension line as wide as the circle, the figure under it. */
+.measure {
+  grid-column: 1 / -1;
+  order: -1;
+  justify-self: center;
+  width: calc(var(--w) * 0.9);
+  margin: -1rem 0 1.75rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--accent);
+  position: relative;
+  text-align: center;
+  font-size: 1.0625rem;
+  color: var(--accent);
+}
+
+.measure::before,
+.measure::after {
+  content: "";
+  position: absolute;
+  top: -7px;
+  width: 1px;
+  height: 13px;
+  background: var(--accent);
+}
+
+.measure::before {
+  left: 0;
+}
+
+.measure::after {
+  right: 0;
+}
+
+.facts {
+  display: grid;
+  margin: 0;
+}
+
+.fact {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: 1rem;
+  align-items: baseline;
+  padding: 0.85rem 0;
+  border-top: 1px solid rgb(14 16 26 / 0.08);
+}
+
+.right .fact:last-child {
+  border-bottom: 1px solid rgb(14 16 26 / 0.08);
+}
+
+.fact dt {
+  font-size: 0.9375rem;
+  color: var(--muted-light);
+}
+
+.fact dd {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+@media (min-width: 700px) {
+  .spec {
+    --w: 23rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 2.5rem;
+    margin-top: 3rem;
+  }
+
+  .facts {
+    grid-template-rows: repeat(var(--rows), 1fr);
+  }
+
+  .fact {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    align-items: stretch;
+  }
+
+  .fact:last-child {
+    border-bottom: 1px solid rgb(14 16 26 / 0.08);
+  }
+
+  .fact dt {
+    font-size: 0.8125rem;
+  }
+
+  .fact dd {
+    font-size: 1.125rem;
+    line-height: 1.35;
+    letter-spacing: -0.01em;
+  }
+}
+
+@media (min-width: 1000px) {
+  .details {
+    padding-block: 6.5rem;
+  }
+
+  .drawing {
+    margin-bottom: 0;
+  }
+
+  .fact,
+  .fact:last-child,
+  .right .fact:last-child {
+    justify-content: center;
+    border: 0;
+  }
+
+  .spec.withDrawing {
+    --w: 21rem;
+    --gap: 3.5rem;
+    grid-template-columns: minmax(0, 1fr) var(--w) minmax(0, 1fr);
+    column-gap: var(--gap);
+    row-gap: 0;
+  }
+
+  .withDrawing .drawing,
+  .withDrawing .measure {
+    order: 0;
+  }
+
+  .withDrawing .drawing {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .withDrawing .facts {
+    grid-row: 1;
+    height: var(--w);
+  }
+
+  .withDrawing .measure {
+    grid-column: 2;
+    grid-row: 2;
+    margin: 0.5rem 0 0;
+  }
+
+  /* The pyramid is wider than tall (9.5 by 6): a wider drawing, the facts as tall as it. */
+  .spec.withDrawing.pyramidSpec {
+    --w: 25rem;
+  }
+
+  .pyramidSpec.withDrawing .facts {
+    height: calc(var(--w) * 0.59);
+  }
+
+  /* The bracelet lies flat: three facts a side, as tall as its ring. */
+  .spec.withDrawing.braceletSpec {
+    --w: 27rem;
+    --gap: 2.5rem;
+  }
+
+  .braceletSpec.withDrawing .facts {
+    height: calc(var(--w) * 0.62);
+  }
+
+  .withDrawing .fact {
+    padding: 0;
+  }
+
+  .withDrawing .left .fact {
+    align-items: flex-end;
+    text-align: right;
+  }
+
+  /* The leader: from just past the text to the rim of the circle, a dot where it lands. */
+  .withDrawing .fact::before,
+  .withDrawing .fact::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    background: var(--accent);
+  }
+
+  .withDrawing .fact::before {
+    width: calc(var(--gap) + var(--inset) * var(--w) - 1rem);
+    height: 1px;
+    opacity: 0.35;
+  }
+
+  .withDrawing .fact::after {
+    width: 5px;
+    height: 5px;
+    margin-top: -2px;
+    border-radius: 50%;
+  }
+
+  .withDrawing .left .fact::before {
+    left: calc(100% + 1rem);
+  }
+
+  .withDrawing .left .fact::after {
+    left: calc(100% + var(--gap) + var(--inset) * var(--w) - 2.5px);
+  }
+
+  .withDrawing .right .fact::before {
+    right: calc(100% + 1rem);
+  }
+
+  .withDrawing .right .fact::after {
+    right: calc(100% + var(--gap) + var(--inset) * var(--w) - 2.5px);
+  }
+}
+
+/* The idea behind it: the dark band. A large torus drawing sits faintly behind, clipped to the band. */
+.idea {
+  position: relative;
+  display: grid;
+  gap: 2.5rem;
+  padding: var(--band) var(--gutter);
+  background: var(--black);
+  color: #f3eef2;
+  overflow: hidden; /* not clip: the drawing is wider than a phone and must never widen the page (see globals.css) */
+}
+
+.ideaTorus {
+  position: absolute;
+  top: 50%;
+  right: -12rem;
+  width: 44rem;
+  height: auto;
+  color: var(--accent-light);
+  opacity: 0.14;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.ideaPyramid {
+  right: -8rem;
+  width: 48rem;
+  opacity: 0.12;
+}
+
+.ideaBracelet {
+  right: -14rem;
+  width: 54rem;
+  opacity: 0.12;
+  --clasp: var(--black);
+}
+
+.ideaCopy {
+  position: relative;
+  max-width: 38rem;
+}
+
+.ideaText {
+  margin-top: 1rem;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  color: var(--muted-dark);
+}
+
+.people {
+  position: relative;
+  display: grid;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.person {
+  padding: 1.4rem 1.5rem 1.5rem;
+  border: 1px solid rgb(243 238 242 / 0.12);
+  border-radius: 1rem;
+  background: rgb(243 238 242 / 0.04);
+  backdrop-filter: blur(6px);
+}
+
+.personName {
+  font-size: 1.125rem;
+  font-weight: 400;
+  color: var(--accent-light);
+}
+
+.personText {
+  margin-top: 0.5rem;
+  font-size: 0.9375rem;
+  line-height: 1.55;
+  color: var(--muted-dark);
+}
+
+.ideaNote {
+  position: relative;
+  font-size: 0.875rem;
+  color: var(--muted-dark);
+}
+
+@media (min-width: 700px) {
+  .people {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 900px) {
+  .idea {
+    padding-block: 6.5rem;
+  }
+}
+
+/* Other products, on white (the service strip after it is on the tint). */
+.related {
+  padding: var(--band) 0;
+  background: var(--white);
+  color: var(--ink);
+}
+
+.relatedHead {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0 var(--gutter);
+  margin-bottom: 1.75rem;
+}
+
+.relatedTitle {
+  font-size: clamp(1.6rem, 2.6vw, 2.25rem);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.viewAll {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  flex: none;
+  font-size: 0.9375rem;
+  color: var(--accent);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.viewAll:hover {
+  color: var(--ink);
+}
+
+/* Phones: about 1.6 cards in view; desktop: four across. */
+.cards {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: min(16rem, (100vw - var(--pad) - 1rem) / 1.6);
+  gap: 1rem;
+  margin: 0;
+  padding: 0 var(--gutter) 0.5rem;
+  list-style: none;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: var(--gutter);
+  scrollbar-width: none;
+}
+
+.cards::-webkit-scrollbar {
+  display: none;
+}
+
+.cards li {
+  scroll-snap-align: start;
+}
+
+@media (min-width: 1200px) {
+  .cards {
+    grid-auto-flow: row;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+    overflow: visible;
+  }
+}

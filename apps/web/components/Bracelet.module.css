@@ -1,0 +1,6 @@
+/* The moving light is animated inside the drawing itself; people who ask for less motion get the bracelet without it. */
+@media (prefers-reduced-motion: reduce) {
+  .light {
+    display: none;
+  }
+}

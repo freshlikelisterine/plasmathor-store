@@ -1,0 +1,93 @@
+/* Product photo and its thumbnails, on the tint of the product top. */
+.media {
+  display: grid;
+  gap: 1rem;
+}
+
+.frame {
+  position: relative;
+}
+
+/* The product's own colours spill softly behind it; photos on white multiply onto the tint. */
+.glow {
+  position: absolute;
+  inset: 6% 8%;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgb(192 38 170 / 0.16), rgb(106 60 194 / 0.08) 55%, transparent);
+  filter: blur(8px);
+  pointer-events: none;
+}
+
+.photo {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: contain;
+  border-radius: 1.5rem;
+  mix-blend-mode: multiply;
+  animation: appear 0.25s ease-out;
+}
+
+@media (max-width: 999px) {
+  .wide .photo {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+  }
+}
+
+@keyframes appear {
+  from {
+    opacity: 0.4;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .photo {
+    animation: none;
+  }
+}
+
+.thumbs {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.thumb {
+  display: block;
+  width: 4.5rem;
+  height: 4.5rem;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: 0.85rem;
+  background: #fff;
+  box-shadow: 0 0 0 1px rgb(14 16 26 / 0.08);
+  cursor: pointer;
+  transition: box-shadow 0.2s;
+}
+
+.thumb:hover {
+  box-shadow: 0 0 0 1px rgb(14 16 26 / 0.08), 0 0 0 3px var(--tint), 0 0 0 4px rgb(91 52 176 / 0.35);
+}
+
+.thumb:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--tint), 0 0 0 4px var(--accent);
+}
+
+.current {
+  box-shadow: 0 0 0 2px var(--tint), 0 0 0 4px var(--accent);
+}
+
+.thumbImg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

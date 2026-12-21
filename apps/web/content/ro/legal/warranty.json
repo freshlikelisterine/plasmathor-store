@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "title": "Garanție | PlasmaThor",
+    "description": "Garanția legală de conformitate de 2 ani: ce acoperă, cum o ceri și în cât timp rezolvăm."
+  },
+  "title": "Garanție",
+  "intro": "Fiecare produs cumpărat de la noi are garanția legală de conformitate de 2 ani de la livrare (OUG 140/2021). Este gratuită și nu trebuie activată.",
+  "updatedLabel": "Actualizat la",
+  "updated": "2026-12-07",
+  "tocLabel": "Pe această pagină",
+  "sections": [
+    {
+      "id": "acopera",
+      "title": "Ce acoperă",
+      "blocks": [
+        "Răspundem dacă produsul nu corespunde descrierii de pe site, nu funcționează cum ar trebui sau are un defect care exista deja la livrare și apare în cei 2 ani.",
+        "Dacă defectul apare în primul an de la livrare, se presupune că exista deja la livrare: nu tu trebuie să dovedești asta. După primul an, tu trebuie să arăți că defectul exista la livrare.",
+        "Garanția nu acoperă uzura normală și nici stricăciunile produse după livrare prin lovire, cădere, umezeală sau folosire contrar instrucțiunilor."
+      ]
+    },
+    {
+      "id": "cum",
+      "title": "Cum ceri garanția",
+      "blocks": [
+        "Scrie-ne la [contact@plasmathor.ro](mailto:contact@plasmathor.ro) sau sună-ne la [+40 766 320 211](tel:+40766320211). Spune-ne numărul comenzii și ce s-a întâmplat; o fotografie sau un video scurt ne ajută să rezolvăm mai repede.",
+        "Nu există un termen de câteva ore sau zile în care să ne anunți: ne poți scrie oricând în cei 2 ani, iar cu cât ne spui mai devreme, cu atât rezolvăm mai ușor."
+      ]
+    },
+    {
+      "id": "rezolvare",
+      "title": "Cum rezolvăm",
+      "blocks": [
+        {
+          "list": [
+            "Alegi între reparație și înlocuire. Le facem gratuit, inclusiv transportul, într-un termen stabilit împreună cu tine, de cel mult 15 zile calendaristice de la data la care ne-ai anunțat.",
+            "Dacă defectul apare în primele 30 de zile de la livrare, poți cere înlocuirea produsului.",
+            "Dacă reparația sau înlocuirea nu sunt posibile, nu le facem la timp, defectul reapare ori este atât de grav încât nu mai are rost, poți cere o reducere de preț sau poți renunța la contract și primești banii înapoi. Pentru un defect minor, poți cere reducerea de preț, dar nu renunțarea la contract."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "retur",
+      "title": "Garanție și retur sunt lucruri diferite",
+      "blocks": [
+        "Retragerea în 14 zile este pentru când te-ai răzgândit, chiar dacă produsul este în perfectă stare. Garanția este pentru produsele cu probleme și durează 2 ani. Vezi [Retururi](/ro/returns)."
+      ]
+    }
+  ]
+}

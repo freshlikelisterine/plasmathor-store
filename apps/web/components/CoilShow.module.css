@@ -1,0 +1,96 @@
+/* The T6 band. Phones: the coil on top, then the words; from 900px the coil fills the left half, words on the right. */
+
+/* Lets the light's colour fade between frames (a gradient alone cannot transition). */
+@property --glow {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #9b5cff;
+}
+
+.show {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  gap: 1.5rem;
+  padding: 3rem var(--gutter) 4.5rem;
+  overflow: clip;
+  background: var(--black);
+  color: #f3eef2;
+  transition: --glow 1.6s ease;
+}
+
+.visual {
+  position: relative;
+  display: grid;
+  justify-items: center;
+}
+
+/* The colour spilling onto the dark round the coil, centred on the ring. */
+.light {
+  position: absolute;
+  z-index: -1;
+  top: 45%;
+  left: 50%;
+  width: max(48rem, 80vw);
+  aspect-ratio: 1;
+  translate: -50% -50%;
+  background: radial-gradient(closest-side, color-mix(in srgb, var(--glow) 26%, transparent), color-mix(in srgb, var(--glow) 7%, transparent) 55%, transparent);
+  pointer-events: none;
+}
+
+/* The photos have a black ground: "lighten" keeps whichever is brighter, so the light behind shows round the coil.
+   The blend is on the stack, not on each photo, so two colours never mix. */
+.coil {
+  position: relative;
+  height: 30rem;
+  max-width: 100%;
+  aspect-ratio: 2 / 3;
+  mix-blend-mode: lighten;
+}
+
+/* The new one fades in over the one before, so the light never dips. */
+.frame {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  opacity: 0;
+}
+
+.frame[data-state="prev"] {
+  z-index: 1;
+  opacity: 1;
+}
+
+.frame[data-state="cur"] {
+  z-index: 2;
+  opacity: 1;
+  transition: opacity 1.6s ease;
+}
+
+.copy {
+  display: grid;
+  gap: 1.9rem;
+  align-content: center;
+}
+
+@media (min-width: 900px) {
+  .show {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    align-items: center;
+    gap: clamp(1.5rem, 4vw, 4rem);
+    padding-block: 3.5rem;
+  }
+
+  .coil {
+    height: min(49rem, 62vw);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .show,
+  .frame[data-state="cur"] {
+    transition: none;
+  }
+}

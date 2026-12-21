@@ -1,0 +1,549 @@
+/* The cart drawer: a white panel that slides in from the right over a softly dimmed page; full width on phones.
+   Lines fade up one after another as it opens; the subtotal and the checkout button stay pinned at the bottom
+   on the cool tint. Opening and closing animate the <dialog> itself (display and overlay as discrete steps). */
+.drawer {
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  position: fixed;
+  inset: 0 0 0 auto;
+  width: min(27rem, 100vw);
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  overflow: visible;
+  transform: translateX(100%);
+  transition:
+    transform 0.45s var(--ease),
+    display 0.45s allow-discrete,
+    overlay 0.45s allow-discrete;
+}
+
+.drawer[open] {
+  transform: none;
+}
+
+@starting-style {
+  .drawer[open] {
+    transform: translateX(100%);
+  }
+}
+
+.drawer::backdrop {
+  background: rgb(11 10 12 / 0);
+  -webkit-backdrop-filter: blur(0);
+  backdrop-filter: blur(0);
+  transition:
+    background-color 0.4s ease,
+    backdrop-filter 0.4s ease,
+    display 0.4s allow-discrete,
+    overlay 0.4s allow-discrete;
+}
+
+.drawer[open]::backdrop {
+  background: rgb(11 10 12 / 0.32);
+  -webkit-backdrop-filter: blur(3px);
+  backdrop-filter: blur(3px);
+}
+
+@starting-style {
+  .drawer[open]::backdrop {
+    background: rgb(11 10 12 / 0);
+    -webkit-backdrop-filter: blur(0);
+    backdrop-filter: blur(0);
+  }
+}
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: var(--white);
+  box-shadow: -24px 0 60px -30px rgb(28 26 29 / 0.45);
+}
+
+@media (min-width: 700px) {
+  .drawer {
+    padding: 0.75rem;
+  }
+
+  .panel {
+    border-radius: 20px;
+    overflow: hidden;
+  }
+}
+
+/* ---------- Head ---------- */
+.head {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  padding: 1.5rem 1.25rem 1rem 1.75rem;
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+.count {
+  font-size: 0.9375rem;
+  color: var(--muted-light);
+}
+
+.close {
+  align-self: center;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  margin-left: auto;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: var(--ink);
+  cursor: pointer;
+  transition:
+    background-color 0.2s,
+    color 0.2s;
+}
+
+.close:hover {
+  background: rgb(28 26 29 / 0.055);
+  color: var(--accent);
+}
+
+/* ---------- Lines ---------- */
+.lines {
+  flex: 1;
+  display: grid;
+  align-content: start;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0.25rem 1rem 1.5rem;
+  list-style: none;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.line {
+  display: grid;
+  grid-template-columns: 88px 1fr auto;
+  gap: 1rem;
+  align-items: start;
+  padding: 0.75rem;
+  border-radius: 16px;
+  transition: background-color 0.25s;
+}
+
+.line:hover {
+  background: var(--tint);
+}
+
+.drawer[open] .line {
+  animation: rise 0.5s var(--ease) both;
+  animation-delay: calc(0.12s + var(--i, 0) * 0.05s);
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+
+.thumb {
+  display: block;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+  outline: 1px solid rgb(0 0 0 / 0.06);
+  outline-offset: -1px;
+}
+
+.thumb img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  transition: transform 0.4s var(--ease);
+}
+
+.line:hover .thumb img {
+  transform: scale(1.04);
+}
+
+.info {
+  display: grid;
+  gap: 0.15rem;
+  min-width: 0;
+}
+
+.name {
+  font-size: 0.9375rem;
+  line-height: 1.35;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.name:hover {
+  color: var(--accent);
+}
+
+.unit {
+  font-size: 0.875rem;
+  color: var(--muted-light);
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  margin-top: 0.55rem;
+}
+
+/* Quantity: a soft pill with a minus, the number and a plus. */
+.stepper {
+  display: inline-flex;
+  align-items: center;
+  height: 36px;
+  border-radius: 999px;
+  background: #fff;
+  box-shadow: inset 0 0 0 1px rgb(28 26 29 / 0.12);
+}
+
+.stepper button {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: var(--ink);
+  cursor: pointer;
+  transition:
+    background-color 0.2s,
+    color 0.2s;
+}
+
+.stepper button:hover:not(:disabled) {
+  background: rgb(91 52 176 / 0.08);
+  color: var(--accent);
+}
+
+.stepper button:disabled {
+  color: rgb(28 26 29 / 0.25);
+  cursor: default;
+}
+
+.stepper output {
+  min-width: 1.6rem;
+  font-size: 0.9375rem;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+
+.remove {
+  padding: 0.25rem 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-size: 0.8125rem;
+  color: var(--muted-light);
+  cursor: pointer;
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-underline-offset: 3px;
+  transition:
+    color 0.2s,
+    text-decoration-color 0.2s;
+}
+
+.remove:hover {
+  color: var(--accent);
+  text-decoration-color: currentColor;
+}
+
+.total {
+  font-size: 0.9375rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* ---------- Foot ---------- */
+.foot {
+  display: grid;
+  gap: 0.4rem;
+  padding: 1.35rem 1.75rem calc(1.5rem + env(safe-area-inset-bottom));
+  background: var(--tint);
+  box-shadow: 0 -1px 0 rgb(28 26 29 / 0.05);
+}
+
+.sum {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  font-size: 1rem;
+}
+
+.sumValue {
+  font-size: 1.5rem;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  font-variant-numeric: tabular-nums;
+}
+
+.note {
+  font-size: 0.8125rem;
+  color: var(--muted-light);
+}
+
+.button {
+  composes: button from "./Button.module.css";
+}
+
+.checkout {
+  justify-content: center;
+  margin-top: 0.85rem;
+}
+
+/* ---------- Empty ---------- */
+.empty {
+  flex: 1;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 1.25rem;
+  padding: 2rem 1.75rem 5rem;
+  text-align: center;
+}
+
+.emptyIcon {
+  display: grid;
+  place-items: center;
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  background: var(--tint);
+  color: var(--accent);
+}
+
+.emptyIcon svg {
+  width: 26px;
+  height: 26px;
+}
+
+.emptyText {
+  margin-top: 0.75rem;
+  font-size: 1.125rem;
+  color: var(--muted-light);
+}
+
+/* ---------- Add button on product cards ---------- */
+.add {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #fff;
+  color: var(--ink);
+  box-shadow:
+    0 0 0 1px rgb(28 26 29 / 0.06),
+    0 8px 20px -10px rgb(28 26 29 / 0.5);
+  cursor: pointer;
+  transition:
+    background-color 0.25s,
+    color 0.25s,
+    box-shadow 0.3s,
+    opacity 0.25s,
+    transform 0.25s;
+}
+
+.add:hover,
+.add:focus-visible {
+  background: var(--button);
+  color: #fff;
+  box-shadow: 0 10px 22px -10px rgb(91 52 176 / 0.6);
+}
+
+.add[data-done="true"] {
+  background: var(--accent);
+  color: #fff;
+}
+
+.plus,
+.check {
+  transition:
+    opacity 0.2s,
+    transform 0.25s;
+  transform-origin: center;
+  transform-box: fill-box;
+}
+
+.check {
+  opacity: 0;
+  transform: scale(0.6);
+}
+
+.add[data-done="true"] .plus {
+  opacity: 0;
+  transform: rotate(90deg) scale(0.6);
+}
+
+.add[data-done="true"] .check {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .drawer,
+  .drawer::backdrop {
+    transition: none;
+  }
+
+  .drawer[open] .line {
+    animation: none;
+  }
+}
+
+/* ---------- "Added to cart" notice ---------- */
+/* Under the cart icon: top right on desktop, across the top on phones (below the floating mark and cart). */
+.noticeRegion {
+  position: fixed;
+  z-index: 40;
+  top: 4.9rem;
+  left: 0.75rem;
+  right: 0.75rem;
+  display: grid;
+  justify-items: end;
+  pointer-events: none;
+}
+
+@media (min-width: 700px) {
+  .noticeRegion {
+    left: auto;
+    right: clamp(1.25rem, 5vw, 4.5rem); /* the nav bar's own side padding: lines up under the cart */
+    width: 22rem;
+  }
+}
+
+.notice {
+  position: relative;
+  display: grid;
+  grid-template-columns: 56px 1fr;
+  gap: 0.9rem;
+  align-items: center;
+  width: 100%;
+  padding: 0.75rem 2.75rem 0.75rem 0.75rem;
+  border-radius: 18px;
+  background: rgb(255 255 255 / 0.92);
+  -webkit-backdrop-filter: blur(14px) saturate(1.4);
+  backdrop-filter: blur(14px) saturate(1.4);
+  box-shadow:
+    0 0 0 1px rgb(28 26 29 / 0.06),
+    0 18px 40px -18px rgb(28 26 29 / 0.45),
+    0 10px 30px -20px rgb(91 52 176 / 0.45);
+  pointer-events: auto;
+  animation: drop 0.45s cubic-bezier(0.2, 0.9, 0.25, 1.15);
+}
+
+@keyframes drop {
+  from {
+    opacity: 0;
+    transform: translateY(-10px) scale(0.97);
+  }
+}
+
+.noticeImg {
+  width: 56px;
+  height: 56px;
+  border-radius: 10px;
+  object-fit: cover;
+  background: #fff;
+  outline: 1px solid rgb(0 0 0 / 0.06);
+  outline-offset: -1px;
+}
+
+.noticeText {
+  display: grid;
+  gap: 0.1rem;
+  min-width: 0;
+}
+
+.noticeLabel {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.8125rem;
+  color: var(--accent);
+}
+
+.noticeName {
+  overflow: hidden;
+  font-size: 0.9375rem;
+  line-height: 1.35;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.noticeView {
+  justify-self: start;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 0.15rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.noticeView:hover {
+  color: var(--accent);
+}
+
+.noticeClose {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: var(--muted-light);
+  cursor: pointer;
+  transition:
+    background-color 0.2s,
+    color 0.2s;
+}
+
+.noticeClose:hover {
+  background: rgb(28 26 29 / 0.055);
+  color: var(--ink);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .notice {
+    animation: none;
+  }
+}

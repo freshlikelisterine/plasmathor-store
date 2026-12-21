@@ -1,0 +1,6 @@
+/* The bubbles are animated inside the drawing itself; people who ask for less motion get the device without them. */
+@media (prefers-reduced-motion: reduce) {
+  .bubbles {
+    display: none;
+  }
+}

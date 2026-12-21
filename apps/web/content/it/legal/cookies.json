@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "title": "Cookie policy | PlasmaThor",
+    "description": "Cosa salva il sito PlasmaThor nel tuo browser e come puoi controllarlo."
+  },
+  "title": "Cookie policy",
+  "intro": "I cookie sono piccoli file che un sito salva nel tuo browser. Qui sotto trovi esattamente cosa usiamo.",
+  "updatedLabel": "Aggiornato il",
+  "updated": "2026-12-07",
+  "tocLabel": "In questa pagina",
+  "sections": [
+    {
+      "id": "oggi",
+      "title": "Cosa usiamo oggi",
+      "blocks": [
+        "In questo momento il sito non salva alcun cookie né altro nel tuo browser. Non usiamo strumenti di analisi del traffico né pixel pubblicitari. I caratteri e le immagini arrivano dal nostro server, non da altre aziende.",
+        "La lingua che scegli si vede nell'indirizzo della pagina (/ro, /en, /it), quindi non ci serve un cookie per ricordarla."
+      ]
+    },
+    {
+      "id": "necessari",
+      "title": "Cookie strettamente necessari",
+      "blocks": [
+        "Alcune funzioni non possono funzionare senza salvare qualcosa nel browser, come il carrello o la pagina di pagamento con carta. Per questi la legge non richiede il tuo consenso. Quando li aggiungeremo, li elencheremo qui, ciascuno con nome, funzione e durata."
+      ]
+    },
+    {
+      "id": "consenso",
+      "title": "Cookie di analisi e pubblicitari",
+      "blocks": [
+        "Se un giorno useremo cookie che misurano il traffico o servono alla pubblicità (per esempio di Google o Meta), si attiveranno solo dopo il tuo consenso, in una finestra dove rifiutare è facile quanto accettare. Potrai revocare il consenso in qualsiasi momento da questa pagina."
+      ]
+    },
+    {
+      "id": "browser",
+      "title": "Controllo dal browser",
+      "blocks": [
+        "Puoi vedere e cancellare i cookie in qualsiasi momento dalle impostazioni del browser. Se blocchi quelli strettamente necessari, il carrello e il pagamento potrebbero non funzionare."
+      ]
+    },
+    {
+      "id": "domande",
+      "title": "Domande",
+      "blocks": [
+        "Scrivi a [contact@plasmathor.ro](mailto:contact@plasmathor.ro). Come usiamo i dati personali in generale è spiegato nell'[Informativa sulla privacy](/it/privacy)."
+      ]
+    }
+  ]
+}

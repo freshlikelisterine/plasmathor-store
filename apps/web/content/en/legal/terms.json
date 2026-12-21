@@ -1,0 +1,118 @@
+{
+  "meta": {
+    "title": "Terms and conditions | PlasmaThor",
+    "description": "Who sells, how an order becomes a contract, prices, payment, delivery, withdrawal, warranty and complaints at PlasmaThor."
+  },
+  "title": "Terms and conditions",
+  "intro": "These terms apply to orders placed on this site by consumers. We kept them as plain as we could; the rights the law gives you stay whole, whatever is written here.",
+  "updatedLabel": "Updated on",
+  "updated": "2026-12-07",
+  "tocLabel": "On this page",
+  "sections": [
+    {
+      "id": "seller",
+      "title": "Who sells",
+      "blocks": [
+        "The PlasmaThor shop is run by Davinci Security SRL, Str. Carei nr. 1, B.A11, Sector 2, Bucharest, Romania, registered with the Trade Register under no. J40/4290/2013, VAT number RO31449272.",
+        {
+          "list": [
+            "Phone and WhatsApp: [+40 766 320 211](tel:+40766320211), Monday to Friday, 8:00 to 16:00 (Bucharest time)",
+            "E-mail: [contact@plasmathor.ro](mailto:contact@plasmathor.ro)",
+            "Showroom in Bucharest, visits by appointment only"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "products",
+      "title": "About the products",
+      "blocks": [
+        "Each product page says what the product is made of, its size and what comes in the box. The photos show the real product, but colours can look slightly different from one screen to another, and natural crystals are never identical from one piece to the next.",
+        "Our products are decorative and relaxation objects. They are not medical devices and do not replace a medical diagnosis or treatment."
+      ]
+    },
+    {
+      "id": "prices",
+      "title": "Prices",
+      "blocks": [
+        "Prices are in Romanian lei and include VAT. Delivery is added separately and you see its cost in the cart before you send the order. An order is charged at the price shown when it was placed.",
+        "When a product is reduced, the earlier price shown is the lowest price we charged in the 30 days before the reduction."
+      ]
+    },
+    {
+      "id": "order",
+      "title": "The order and the contract",
+      "blocks": [
+        "You choose the products, fill in the delivery details and press the order button, which commits you to pay. Right after that you get an e-mail confirming we received the order, with the products, prices and delivery cost.",
+        "The contract is made when we confirm by e-mail that we accept the order. If a product is no longer available, we tell you and refund in full anything you paid for it, within 14 days at most.",
+        "The contract is concluded in the language you used on the site. We keep the order in our records, and you have a copy of it in the confirmation e-mail."
+      ]
+    },
+    {
+      "id": "payment",
+      "title": "Payment",
+      "blocks": [
+        {
+          "list": [
+            "Cash on delivery, paid to the courier.",
+            "Online by card. You enter the card details with the payment processor; we never see or store them."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "delivery",
+      "title": "Delivery",
+      "blocks": [
+        "We deliver across Romania and abroad. The courier, the cost and the estimated delivery time for your address appear in the cart before you send the order.",
+        "Unless we agree otherwise, we deliver within 30 days of the contract. If we cannot keep to that, we tell you and you may cancel the order and get back everything you paid.",
+        "The product is in your care from the moment you, or someone you named other than the courier, receive it. If the parcel arrives damaged, take a photo and tell us as soon as you can, so we can sort it out with the courier."
+      ]
+    },
+    {
+      "id": "withdrawal",
+      "title": "Withdrawing within 14 days",
+      "blocks": [
+        "As a consumer you can change your mind within 14 days of receiving the product, without giving a reason. The quickest way: [withdraw from your contract here](/en/withdrawal). All the details, including who pays for the return and when you get your money back, are on the [Returns](/en/returns) page."
+      ]
+    },
+    {
+      "id": "warranty",
+      "title": "Warranty",
+      "blocks": [
+        "We are liable for any lack of conformity that shows up within 2 years of delivery (the legal guarantee of conformity, Romanian Emergency Ordinance 140/2021). Repair or replacement is free. Details on the [Warranty](/en/warranty) page."
+      ]
+    },
+    {
+      "id": "weee",
+      "title": "Electrical and electronic products",
+      "blocks": [
+        "Products with electrical or electronic parts (for example the coils with LEDs and the generators) must not go in household waste; take them to a separate collection point for waste electrical and electronic equipment. The crossed-out bin symbol on the product or its box means the same.",
+        "When you buy new equipment from us, we can take back an old piece of the same kind and quantity free of charge. Write to us first so we can agree how it reaches us."
+      ]
+    },
+    {
+      "id": "complaints",
+      "title": "Complaints and disputes",
+      "blocks": [
+        "If something is wrong, write to [contact@plasmathor.ro](mailto:contact@plasmathor.ro) or call us. We answer as quickly as we can on working days.",
+        "If we cannot reach an agreement, you can turn to the Romanian National Authority for Consumer Protection ([anpc.ro](https://anpc.ro)) or use alternative dispute resolution ([reclamatiisal.anpc.ro](https://reclamatiisal.anpc.ro/)). You may also go to court.",
+        "The contract is governed by Romanian law. If you live in another country, you keep the protection that the mandatory consumer rules of your country give you."
+      ]
+    },
+    {
+      "id": "data",
+      "title": "Your personal data",
+      "blocks": [
+        "We use your data only to deliver the order, issue the invoice and answer you. It is all explained in the [Privacy policy](/en/privacy) and the [Cookie policy](/en/cookies)."
+      ]
+    },
+    {
+      "id": "changes",
+      "title": "Changes to these terms",
+      "blocks": [
+        "We may update these terms; the date of the last change is shown at the top. An order is governed by the terms in force when you placed it."
+      ]
+    }
+  ]
+}

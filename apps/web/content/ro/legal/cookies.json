@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "title": "Politica de cookie-uri | PlasmaThor",
+    "description": "Ce stochează site-ul PlasmaThor în browserul tău și cum poți controla asta."
+  },
+  "title": "Politica de cookie-uri",
+  "intro": "Cookie-urile sunt fișiere mici pe care un site le salvează în browserul tău. Mai jos găsești exact ce folosim noi.",
+  "updatedLabel": "Actualizat la",
+  "updated": "2026-12-07",
+  "tocLabel": "Pe această pagină",
+  "sections": [
+    {
+      "id": "acum",
+      "title": "Ce folosim acum",
+      "blocks": [
+        "În acest moment site-ul nu salvează niciun cookie și nimic altceva în browserul tău. Nu folosim programe de analiză a traficului și nici pixeli de publicitate. Fonturile și imaginile vin de pe serverul nostru, nu de la alte firme.",
+        "Limba pe care o alegi se vede în adresa paginii (/ro, /en, /it), așa că nu avem nevoie de un cookie pentru ea."
+      ]
+    },
+    {
+      "id": "necesare",
+      "title": "Cookie-uri strict necesare",
+      "blocks": [
+        "Unele funcții nu merg fără să salveze ceva în browser, de exemplu coșul de cumpărături sau pagina de plată cu cardul. Pentru acestea legea nu cere acordul tău (Legea 506/2004). Când le adăugăm, le trecem aici, fiecare cu numele, rolul și durata lui."
+      ]
+    },
+    {
+      "id": "acord",
+      "title": "Cookie-uri de analiză și de publicitate",
+      "blocks": [
+        "Dacă vom folosi vreodată cookie-uri care măsoară traficul sau ajută la reclame (de exemplu de la Google sau Meta), ele vor porni doar după ce îți dai acordul într-o fereastră în care poți refuza la fel de ușor cum accepți. Îți vei putea retrage acordul oricând, de pe această pagină."
+      ]
+    },
+    {
+      "id": "browser",
+      "title": "Controlul din browser",
+      "blocks": [
+        "Poți vedea și șterge oricând cookie-urile din setările browserului tău. Dacă le blochezi pe cele strict necesare, coșul și plata s-ar putea să nu funcționeze."
+      ]
+    },
+    {
+      "id": "intrebari",
+      "title": "Întrebări",
+      "blocks": [
+        "Scrie-ne la [contact@plasmathor.ro](mailto:contact@plasmathor.ro). Cum folosim datele personale în general este explicat în [Politica de confidențialitate](/ro/privacy)."
+      ]
+    }
+  ]
+}

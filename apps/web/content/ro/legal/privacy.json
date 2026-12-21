@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "title": "Politica de confidențialitate | PlasmaThor",
+    "description": "Ce date personale folosim la PlasmaThor, de ce, cât timp le păstrăm și ce drepturi ai."
+  },
+  "title": "Politica de confidențialitate",
+  "intro": "Folosim cât mai puține date despre tine: doar ce ne trebuie ca să livrăm comanda, să emitem factura și să-ți răspundem. Aici găsești tot ce cere Regulamentul (UE) 2016/679 (GDPR).",
+  "updatedLabel": "Actualizat la",
+  "updated": "2026-12-07",
+  "tocLabel": "Pe această pagină",
+  "sections": [
+    {
+      "id": "operator",
+      "title": "Cine răspunde de date",
+      "blocks": [
+        "Operatorul datelor este Davinci Security SRL, Str. Carei nr. 1, B.A11, Sector 2, București, cod fiscal RO31449272. Pentru orice întrebare despre datele tale, scrie-ne la [contact@plasmathor.ro](mailto:contact@plasmathor.ro). Nu avem un responsabil cu protecția datelor desemnat; îți răspundem direct noi."
+      ]
+    },
+    {
+      "id": "scopuri",
+      "title": "Ce date folosim și de ce",
+      "blocks": [
+        {
+          "table": {
+            "head": ["Pentru ce", "Ce date", "Temeiul legal"],
+            "rows": [
+              ["Plasarea și livrarea comenzii", "Nume, telefon, e-mail, adresa de livrare și de facturare, produsele comandate, starea plății", "Contractul cu tine (art. 6 alin. 1 lit. b GDPR)"],
+              ["Factura și evidența contabilă", "Datele de facturare și ale comenzii", "Obligație legală (art. 6 alin. 1 lit. c)"],
+              ["Retragere, retur, garanție, reclamații", "Datele comenzii, mesajele tale, contul bancar dacă îți returnăm bani prin transfer", "Obligație legală și contractul (art. 6 alin. 1 lit. c și b)"],
+              ["Răspunsuri la telefon, e-mail sau WhatsApp", "Numele, datele de contact și ce ne scrii", "Pașii dinaintea unei comenzi și interesul nostru legitim de a-ți răspunde (art. 6 alin. 1 lit. b și f)"],
+              ["Funcționarea și siguranța site-ului", "Adresa IP, tipul de browser, paginile cerute, în jurnalele serverului", "Interesul nostru legitim de a ține site-ul sigur (art. 6 alin. 1 lit. f)"]
+            ]
+          }
+        },
+        "Nu folosim datele tale pentru decizii automate sau pentru profilare. Nu îți trimitem reclame pe e-mail fără acordul tău."
+      ]
+    },
+    {
+      "id": "destinatari",
+      "title": "Cui le transmitem",
+      "blocks": [
+        "Nu vindem date. Le transmitem doar celor fără de care comanda nu se poate face, fiecare doar cu datele de care are nevoie:",
+        {
+          "list": [
+            "firma de curierat care livrează coletul (nume, telefon, adresă, suma de încasat la ramburs);",
+            "procesatorul de plăți cu cardul;",
+            "furnizorii care găzduiesc site-ul și e-mailul și cei de facturare și contabilitate;",
+            "autoritățile, doar când legea ne obligă."
+          ]
+        },
+        "Dacă ne scrii pe WhatsApp, conversația trece și prin serviciul WhatsApp, după regulile acestuia."
+      ]
+    },
+    {
+      "id": "transfer",
+      "title": "Date în afara Uniunii Europene",
+      "blocks": [
+        "Unii furnizori pot prelucra date și în afara Spațiului Economic European. Atunci transferul se face doar cu garanțiile prevăzute de GDPR: o decizie de adecvare a Comisiei Europene sau clauzele contractuale standard aprobate de aceasta. Dacă livrăm în afara Uniunii, adresa ta ajunge și la curierii din țara de destinație."
+      ]
+    },
+    {
+      "id": "pastrare",
+      "title": "Cât timp le păstrăm",
+      "blocks": [
+        {
+          "list": [
+            "Facturile și documentele contabile: cât cere legislația contabilă și fiscală.",
+            "Datele comenzii: pe durata garanției legale de 2 ani și apoi încă 3 ani, termenul general de prescripție, ca să putem răspunde la orice reclamație.",
+            "Mesajele care nu țin de o comandă: cât durează discuția, apoi cel mult un an.",
+            "Jurnalele serverului: câteva săptămâni."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drepturi",
+      "title": "Drepturile tale",
+      "blocks": [
+        "Ai dreptul să afli ce date avem despre tine, să le corectezi, să ceri ștergerea sau restricționarea lor, să le primești într-un format pe care îl poți folosi în altă parte și să te opui prelucrării bazate pe interesul nostru legitim. Dacă ți-ai dat acordul pentru ceva, îl poți retrage oricând.",
+        "Scrie-ne la [contact@plasmathor.ro](mailto:contact@plasmathor.ro) și îți răspundem în cel mult o lună. Datele pe care legea ne obligă să le păstrăm (de exemplu facturile) nu le putem șterge înainte de termen.",
+        "Te poți plânge și la Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal, B-dul G-ral. Gheorghe Magheru nr. 28-30, Sector 1, București, [dataprotection.ro](https://www.dataprotection.ro), sau la autoritatea din țara în care locuiești."
+      ]
+    },
+    {
+      "id": "siguranta",
+      "title": "Siguranță",
+      "blocks": [
+        "Site-ul folosește doar conexiuni criptate (HTTPS). Datele cardului nu trec prin serverele noastre. Accesul la comenzi îl au doar oamenii care se ocupă de ele."
+      ]
+    },
+    {
+      "id": "cookie",
+      "title": "Cookie-uri",
+      "blocks": [
+        "Ce stocăm în browserul tău este explicat în [Politica de cookie-uri](/ro/cookies)."
+      ]
+    }
+  ]
+}

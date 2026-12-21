@@ -1,0 +1,35 @@
+/* A short glint of light climbs the coil's wire from the base to the tip, fades out there, rests, then starts again.
+   Its dash and the two ends of its run (--from, --to) are set in Pyramid.tsx. Its halo is a wider faint stroke, not a
+   filter: Safari can leave traces of a filtered line that moves. */
+.glint {
+  stroke-dashoffset: var(--from);
+  opacity: 0;
+  animation: climb 5s linear infinite;
+}
+
+@keyframes climb {
+  0% {
+    stroke-dashoffset: var(--from);
+    opacity: 0;
+  }
+  8% {
+    opacity: 1;
+  }
+  72% {
+    opacity: 1;
+  }
+  84% {
+    stroke-dashoffset: var(--to);
+    opacity: 0;
+  }
+  100% {
+    stroke-dashoffset: var(--to);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .glint {
+    display: none;
+  }
+}

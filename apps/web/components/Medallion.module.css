@@ -1,0 +1,6 @@
+/* The light is animated inside the drawing itself; people who ask for less motion get the pendant without it. */
+@media (prefers-reduced-motion: reduce) {
+  .light {
+    display: none;
+  }
+}
