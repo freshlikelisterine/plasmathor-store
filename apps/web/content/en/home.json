@@ -101,6 +101,48 @@
       "alt": "The workshop bench with finished pyramids, the Rodin Coil T6 and pendants"
     }
   },
+  "places": {
+    "title": "Where will you keep it?",
+    "items": [
+      {
+        "title": "Worn with you",
+        "text": "Rodin pendants, wound by hand from copper wire.",
+        "image": "/photos/pendants/rodin-pendants-all-colours.webp",
+        "alt": "Ten coloured Rodin pendants laid out on white",
+        "href": "/en/collections/plasma-pendants",
+        "cheapest": "pendant-magenta"
+      },
+      {
+        "title": "On a desk or bedside table",
+        "text": "Thor pyramids with plasma, pyrite and a stone of your choice.",
+        "image": "/photos/pyramids/pyramid-thor-amethyst-1.webp",
+        "alt": "The Thor pyramid with amethyst",
+        "href": "/en/collections/plasma-pyramids",
+        "cheapest": "pyramid-thor-matrix"
+      },
+      {
+        "title": "In a practice or yoga studio",
+        "text": "Lit Rodin coils, with hundreds of programs in the app.",
+        "image": "/photos/coils/t5-dark-angle.webp",
+        "alt": "The Rodin T5 Aurum coil on black",
+        "href": "/en/collections/rodin-coils",
+        "cheapest": "rodin-coil-t5-aurum"
+      }
+    ]
+  },
+  "wall": {
+    "title": "Shungite paintings",
+    "text": "Round, 58 cm across, with plasma and a golden symbol in relief.",
+    "cta": "See the paintings",
+    "href": "/en/collections/plasma-paintings",
+    "products": [
+      "painting-triskelion-purple-blue",
+      "painting-tree-of-life-green",
+      "painting-seed-of-life-brown-copper",
+      "painting-triskelion-gold",
+      "painting-triskelion-purple-green"
+    ]
+  },
   "pendants": {
     "title": "Which colour will you wear?",
     "text": "A small Rodin coil to wear: copper wire wound by hand around a 44 mm torus.",

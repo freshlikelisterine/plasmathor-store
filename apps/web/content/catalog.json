@@ -208,8 +208,9 @@
     "rodin-coil-t6-akasha-core": {
       "price": 13000,
       "category": "rodin-coils",
-      "image": "/photos/products/rodin-coil-t6-akasha-core.webp",
+      "image": "/photos/coils/t6-front.webp",
       "size": 1000,
+      "gallery": ["/photos/coils/t6-front.webp", "/photos/coils/t6-violet.webp", "/photos/coils/t6-blue.webp", "/photos/coils/t6-dark.webp"],
       "source": "https://plasmathor.ro/products/bobina-rodin-coil-t5-akasha-core-370-terapii-copy-1",
       "name": {
         "ro": "Bobina Rodin Coil T6, Akasha Core",
@@ -220,7 +221,8 @@
     "rodin-coil-t5-aurum": {
       "price": 7500,
       "category": "rodin-coils",
-      "image": "/photos/products/rodin-coil-t5-aurum.webp",
+      "image": "/photos/coils/t5-front.webp",
+      "gallery": ["/photos/coils/t5-front.webp", "/photos/coils/t5-lit.webp", "/photos/coils/t5-angle.webp", "/photos/coils/t5-side.webp"],
       "size": 1000,
       "source": "https://plasmathor.ro/products/bobina-rodin-coil",
       "name": {
@@ -232,7 +234,7 @@
     "plasma-core-vial": {
       "price": 500,
       "category": "rodin-coils",
-      "image": "/photos/products/plasma-core-vial.webp",
+      "image": "/photos/vials/core-vial.webp",
       "size": 1000,
       "source": "https://plasmathor.ro/products/plasma-core-vial",
       "name": {
@@ -326,8 +328,9 @@
     "pyramid-a-new-earth": {
       "price": 3900,
       "category": "pyramids",
-      "image": "/photos/products/pyramid-a-new-earth.webp",
-      "size": 1000,
+      "image": "/photos/pyramids/new-earth-stand.webp",
+      "gallery": ["/photos/pyramids/new-earth-stand.webp", "/photos/pyramids/new-earth-top.webp", "/photos/pyramids/new-earth-back.webp", "/photos/pyramids/new-earth-table.webp"],
+      "size": 1200,
       "source": "https://plasmathor.ro/products/piramida-plasmathor-a-new-earth",
       "name": {
         "ro": "Piramida A New Earth 5D",
@@ -1014,7 +1017,7 @@
     "plasma-vial": {
       "price": 200,
       "category": "vials",
-      "image": "/photos/products/plasma-vial.webp",
+      "image": "/photos/vials/vial-glass.webp",
       "size": 1000,
       "source": "https://plasmathor.ro/products/fiola-plasmatica-plasmathor",
       "name": {
@@ -1026,8 +1029,10 @@
     "statuette-archangel-michael": {
       "price": 490,
       "category": "statuettes",
-      "image": "/photos/products/statuette-archangel-michael.webp",
+      "image": "/photos/statuettes/archangel-michael.webp",
       "size": 1000,
+      "family": "statuette",
+      "label": { "ro": "Arhanghelul Mihail", "en": "Archangel Michael", "it": "Arcangelo Michele" },
       "source": "https://plasmathor.ro/products/statueta-armonizator-cu-plasma-arhanghelul-mihail-43-cm",
       "name": {
         "ro": "Statuetă cu plasmă Arhanghelul Mihail, 43 cm",
@@ -1038,8 +1043,10 @@
     "statuette-zeus": {
       "price": 500,
       "category": "statuettes",
-      "image": "/photos/products/statuette-zeus.webp",
+      "image": "/photos/statuettes/zeus.webp",
       "size": 1000,
+      "family": "statuette",
+      "label": "Zeus",
       "source": "https://plasmathor.ro/products/statueta-armonizator-cu-plasma-zeus-40-cm-plasmathor",
       "name": {
         "ro": "Statuetă cu plasmă Zeus, 40 cm",
@@ -1050,8 +1057,10 @@
     "statuette-anubis": {
       "price": 529,
       "category": "statuettes",
-      "image": "/photos/products/statuette-anubis.webp",
+      "image": "/photos/statuettes/anubis.webp",
       "size": 1000,
+      "family": "statuette",
+      "label": { "ro": "Anubis", "en": "Anubis", "it": "Anubi" },
       "source": "https://plasmathor.ro/products/statueta-armonizator-cu-plasma-zeul-anubis-30-cm",
       "name": {
         "ro": "Statuetă cu plasmă Anubis, 30 cm",
@@ -1062,8 +1071,10 @@
     "statuette-ra": {
       "price": 440,
       "category": "statuettes",
-      "image": "/photos/products/statuette-ra.webp",
+      "image": "/photos/statuettes/ra.webp",
       "size": 1000,
+      "family": "statuette",
+      "label": "Ra",
       "source": "https://plasmathor.ro/products/statueta-armonizator-cu-plasma-zeul-ra-27-cm",
       "name": {
         "ro": "Statuetă cu plasmă Ra, 27 cm",
@@ -1074,8 +1085,10 @@
     "statuette-virgin-mary": {
       "price": 390,
       "category": "statuettes",
-      "image": "/photos/products/statuette-virgin-mary.webp",
+      "image": "/photos/statuettes/virgin-mary.webp",
       "size": 1000,
+      "family": "statuette",
+      "label": { "ro": "Fecioara Maria", "en": "Virgin Mary", "it": "Vergine Maria" },
       "source": "https://plasmathor.ro/products/statueta-armonizator-cu-plasma-fecioara-maria-25-cm",
       "name": {
         "ro": "Statuetă cu plasmă Fecioara Maria, 25 cm",
@@ -1086,8 +1099,10 @@
     "statuette-archangel-uriel": {
       "price": 340,
       "category": "statuettes",
-      "image": "/photos/products/statuette-archangel-uriel.webp",
+      "image": "/photos/statuettes/archangel-uriel.webp",
       "size": 1000,
+      "family": "statuette",
+      "label": { "ro": "Arhanghelul Uriel", "en": "Archangel Uriel", "it": "Arcangelo Uriele" },
       "source": "https://plasmathor.ro/products/statueta-armonizator-cu-plasma-arhanghelul-uriel-25-cm",
       "name": {
         "ro": "Statuetă cu plasmă Arhanghelul Uriel, 25 cm",
@@ -1098,8 +1113,10 @@
     "statuette-archangel-metatron": {
       "price": 490,
       "category": "statuettes",
-      "image": "/photos/products/statuette-archangel-metatron.webp",
+      "image": "/photos/statuettes/archangel-metatron.webp",
       "size": 1000,
+      "family": "statuette",
+      "label": { "ro": "Arhanghelul Metatron", "en": "Archangel Metatron", "it": "Arcangelo Metatron" },
       "source": "https://plasmathor.ro/products/statueta-armonizator-cu-plasma-arhanghelul-metatron-25cm",
       "name": {
         "ro": "Statuetă cu plasmă Arhanghelul Metatron, 25 cm",
@@ -1110,8 +1127,10 @@
     "statuette-jesus-christ": {
       "price": 490,
       "category": "statuettes",
-      "image": "/photos/products/statuette-jesus-christ.webp",
+      "image": "/photos/statuettes/jesus-christ.webp",
       "size": 1000,
+      "family": "statuette",
+      "label": { "ro": "Isus Hristos", "en": "Jesus Christ", "it": "Gesù Cristo" },
       "source": "https://plasmathor.ro/products/statueta-armonizator-cu-plasma-isus-hristos-24-cm",
       "name": {
         "ro": "Statuetă cu plasmă Isus Hristos, 24 cm",
@@ -1122,8 +1141,10 @@
     "statuette-themis": {
       "price": 390,
       "category": "statuettes",
-      "image": "/photos/products/statuette-themis.webp",
+      "image": "/photos/statuettes/themis.webp",
       "size": 1000,
+      "family": "statuette",
+      "label": { "ro": "Themis", "en": "Themis", "it": "Temi" },
       "source": "https://plasmathor.ro/products/statueta-armonizator-cu-plasma-zeița-dreptații-themis-23-cm",
       "name": {
         "ro": "Statuetă cu plasmă Themis, 23 cm",
@@ -1131,23 +1152,29 @@
         "it": "Statuetta al plasma Themis, 23 cm"
       }
     },
-    "painting-seed-of-life-gold": {
+    "painting-triskelion-purple-blue": {
       "price": 800,
       "category": "paintings",
-      "image": "/photos/products/painting-seed-of-life-gold.webp",
-      "size": 600,
-      "source": "https://plasmathor.ro/products/tablou-cu-shungit-și-plasma-plasmathor-gold-samanța-vieții-58-cm",
+      "image": "/photos/paintings/triskelion-purple-blue.webp",
+      "round": "/photos/paintings/triskelion-purple-blue-round.webp",
+      "size": 1000,
+      "family": "painting",
+      "label": { "ro": "Triskelion, mov și albastru", "en": "Triskelion, purple and blue", "it": "Triskelion, viola e blu" },
+      "source": "https://plasmathor.ro/products/tablou-cu-shungit-și-plasma-plasmathor-triskelion-58-cm-mov-cu-verde-copy",
       "name": {
-        "ro": "Tablou cu shungit și plasmă, Gold, Sămânța Vieții, 58 cm",
-        "en": "Shungite and plasma painting, Gold, Seed of Life, 58 cm",
-        "it": "Quadro con shungite e plasma, Gold, Seme della Vita, 58 cm"
+        "ro": "Tablou cu shungit și plasmă, Triskelion, mov cu albastru, 58 cm",
+        "en": "Shungite and plasma painting, Triskelion, purple and blue, 58 cm",
+        "it": "Quadro con shungite e plasma, Triskelion, viola e blu, 58 cm"
       }
     },
     "painting-triskelion-gold": {
       "price": 800,
       "category": "paintings",
-      "image": "/photos/products/painting-triskelion-gold.webp",
-      "size": 604,
+      "image": "/photos/paintings/triskelion-gold.webp",
+      "round": "/photos/paintings/triskelion-gold-round.webp",
+      "size": 1000,
+      "family": "painting",
+      "label": { "ro": "Triskelion, auriu", "en": "Triskelion, gold", "it": "Triskelion, oro" },
       "source": "https://plasmathor.ro/products/tablou-cu-shungit-și-plasma-plasmathor-gold-triskelion-58-cm",
       "name": {
         "ro": "Tablou cu shungit și plasmă, Gold, Triskelion, 58 cm",
@@ -1158,8 +1185,11 @@
     "painting-seed-of-life-brown-copper": {
       "price": 800,
       "category": "paintings",
-      "image": "/photos/products/painting-seed-of-life-brown-copper.webp",
+      "image": "/photos/paintings/seed-of-life-brown-copper.webp",
+      "round": "/photos/paintings/seed-of-life-brown-copper-round.webp",
       "size": 1000,
+      "family": "painting",
+      "label": { "ro": "Sămânța Vieții, maro și cupru", "en": "Seed of Life, brown and copper", "it": "Seme della Vita, marrone e rame" },
       "source": "https://plasmathor.ro/products/tablou-cu-shungit-și-plasma-plasmathor-samanța-vieții-58-cm-mov",
       "name": {
         "ro": "Tablou cu shungit și plasmă, Sămânța Vieții, maro și cupru, 58 cm",
@@ -1170,8 +1200,11 @@
     "painting-tree-of-life-green": {
       "price": 800,
       "category": "paintings",
-      "image": "/photos/products/painting-tree-of-life-green.webp",
+      "image": "/photos/paintings/tree-of-life-green.webp",
+      "round": "/photos/paintings/tree-of-life-green-round.webp",
       "size": 1000,
+      "family": "painting",
+      "label": { "ro": "Copacul Vieții, verde", "en": "Tree of Life, green", "it": "Albero della Vita, verde" },
       "source": "https://plasmathor.ro/products/tablou-cu-shungit-și-plasma-plasmathor-triskelion-58-cm-multicolor-copy",
       "name": {
         "ro": "Tablou cu shungit și plasmă, Copacul Vieții, verde, 58 cm",
@@ -1179,28 +1212,33 @@
         "it": "Quadro con shungite e plasma, Albero della Vita, verde, 58 cm"
       }
     },
-    "painting-triskelion-purple-blue": {
-      "price": 800,
-      "category": "paintings",
-      "image": "/photos/products/painting-triskelion-purple-blue.webp",
-      "size": 1000,
-      "source": "https://plasmathor.ro/products/tablou-cu-shungit-și-plasma-plasmathor-triskelion-58-cm-mov-cu-verde-copy",
-      "name": {
-        "ro": "Tablou cu shungit și plasmă, Triskelion, mov cu albastru, 58 cm",
-        "en": "Shungite and plasma painting, Triskelion, purple and blue, 58 cm",
-        "it": "Quadro con shungite e plasma, Triskelion, viola e blu, 58 cm"
-      }
-    },
     "painting-triskelion-purple-green": {
       "price": 800,
       "category": "paintings",
-      "image": "/photos/products/painting-triskelion-purple-green.webp",
-      "size": 609,
+      "image": "/photos/paintings/triskelion-purple-green.webp",
+      "round": "/photos/paintings/triskelion-purple-green-round.webp",
+      "size": 1000,
+      "family": "painting",
+      "label": { "ro": "Triskelion, mov și verde", "en": "Triskelion, purple and green", "it": "Triskelion, viola e verde" },
       "source": "https://plasmathor.ro/products/tablou-cu-shungit-și-plasma-plasmathor-triskelion-58-cm-verde",
       "name": {
         "ro": "Tablou cu shungit și plasmă, Triskelion, mov cu verde, 58 cm",
         "en": "Shungite and plasma painting, Triskelion, purple and green, 58 cm",
         "it": "Quadro con shungite e plasma, Triskelion, viola e verde, 58 cm"
+      }
+    },
+    "painting-seed-of-life-gold": {
+      "price": 800,
+      "category": "paintings",
+      "image": "/photos/paintings/seed-of-life-gold.webp",
+      "size": 600,
+      "family": "painting",
+      "label": { "ro": "Sămânța Vieții, auriu", "en": "Seed of Life, gold", "it": "Seme della Vita, oro" },
+      "source": "https://plasmathor.ro/products/tablou-cu-shungit-și-plasma-plasmathor-gold-samanța-vieții-58-cm",
+      "name": {
+        "ro": "Tablou cu shungit și plasmă, Gold, Sămânța Vieții, 58 cm",
+        "en": "Shungite and plasma painting, Gold, Seed of Life, 58 cm",
+        "it": "Quadro con shungite e plasma, Gold, Seme della Vita, 58 cm"
       }
     },
     "plasma-compress": {
@@ -1315,8 +1353,8 @@
     "grounding-tester": {
       "price": 130,
       "category": "grounding",
-      "image": "/photos/products/grounding-tester.webp",
-      "size": 1000,
+      "image": "/photos/grounding/tester.webp",
+      "size": 800,
       "source": "https://plasmathor.ro/products/tester-conductiv-plasma-thor-pentru-impamantare",
       "name": {
         "ro": "Tester de conductivitate pentru împământare",

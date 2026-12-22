@@ -1,27 +1,29 @@
 {
   "_note": "Categories in menu order. slug = address per language (Romanian keeps the current store's addresses). A category with children shows the products of all of them.",
   "collections": [
-    { "id": "all", "slug": { "ro": "all", "en": "all", "it": "all" }, "all": true },
+    { "id": "all", "slug": { "ro": "all", "en": "all", "it": "all" }, "photo": { "src": "/photos/t6-rainbow-slate.webp", "width": 1376, "height": 768 }, "all": true },
     {
       "id": "plasma",
       "slug": { "ro": "produse-plasmatice", "en": "plasma-products", "it": "prodotti-al-plasma" },
+      "photo": { "src": "/photos/t6-rainbow-slate.webp", "width": 1376, "height": 768 },
       "children": ["rodin-coils", "pyramids", "pendants", "bracelets", "vials", "statuettes", "compresses", "paintings"]
     },
-    { "id": "rodin-coils", "slug": { "ro": "bobine-rodin-coil", "en": "rodin-coils", "it": "bobine-rodin" } },
-    { "id": "pyramids", "slug": { "ro": "piramide-terapeutice", "en": "plasma-pyramids", "it": "piramidi-al-plasma" } },
-    { "id": "pendants", "slug": { "ro": "pandative-plasmatice", "en": "plasma-pendants", "it": "ciondoli" } },
-    { "id": "bracelets", "slug": { "ro": "bratari-plasmatice", "en": "plasma-bracelets", "it": "bracciali" } },
+    { "id": "rodin-coils", "slug": { "ro": "bobine-rodin-coil", "en": "rodin-coils", "it": "bobine-rodin" }, "photo": { "src": "/photos/coils/t5-dark-angle.webp", "width": 2000, "height": 1333 } },
+    { "id": "pyramids", "slug": { "ro": "piramide-terapeutice", "en": "plasma-pyramids", "it": "piramidi-al-plasma" }, "photo": { "src": "/photos/pyramids/home-silver-smoke.webp", "width": 2000, "height": 1333 } },
+    { "id": "pendants", "slug": { "ro": "pandative-plasmatice", "en": "plasma-pendants", "it": "ciondoli" }, "photo": { "src": "/photos/pendants/rodin-pendants-all-colours.webp", "width": 1500, "height": 1000 } },
+    { "id": "bracelets", "slug": { "ro": "bratari-plasmatice", "en": "plasma-bracelets", "it": "bracciali" }, "photo": { "src": "/photos/heads/bracelets-all.webp", "width": 960, "height": 600 } },
     { "id": "vials", "slug": { "ro": "fiole-plasmatice", "en": "plasma-vials", "it": "fiale" } },
-    { "id": "statuettes", "slug": { "ro": "statuete-armonizatoare", "en": "plasma-statuettes", "it": "statuette" } },
+    { "id": "statuettes", "slug": { "ro": "statuete-armonizatoare", "en": "plasma-statuettes", "it": "statuette" }, "photo": { "src": "/photos/heads/statuettes.webp", "width": 998, "height": 665 } },
     { "id": "compresses", "slug": { "ro": "comprese-plasmatice", "en": "plasma-compresses", "it": "impacchi" } },
-    { "id": "paintings", "slug": { "ro": "tablouri-plasmatice", "en": "plasma-paintings", "it": "quadri" } },
-    { "id": "grounding", "slug": { "ro": "produse-impamantare", "en": "grounding", "it": "grounding" } },
+    { "id": "paintings", "slug": { "ro": "tablouri-plasmatice", "en": "plasma-paintings", "it": "quadri" }, "photo": { "src": "/photos/heads/paintings.webp", "width": 1500, "height": 1000 } },
+    { "id": "grounding", "slug": { "ro": "produse-impamantare", "en": "grounding", "it": "grounding" }, "photo": { "src": "/photos/heads/grounding.webp", "width": 800, "height": 533 } },
     {
       "id": "generators",
       "slug": { "ro": "generatoare", "en": "generators", "it": "generatori" },
+      "photo": { "src": "/photos/hydrogen/jug-h600-wide.webp", "width": 1500, "height": 1000 },
       "children": ["hydrogen", "ozone"]
     },
-    { "id": "hydrogen", "slug": { "ro": "generatoare-cu-hidrogen", "en": "hydrogen-generators", "it": "generatori-idrogeno" } },
+    { "id": "hydrogen", "slug": { "ro": "generatoare-cu-hidrogen", "en": "hydrogen-generators", "it": "generatori-idrogeno" }, "photo": { "src": "/photos/hydrogen/cup-h800-reading.webp", "width": 1400, "height": 1050 } },
     { "id": "ozone", "slug": { "ro": "generatoare-ozon", "en": "ozone-generators", "it": "generatori-ozono" } }
   ]
 }

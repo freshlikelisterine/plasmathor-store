@@ -299,6 +299,45 @@
   }
 }
 
+/* Where a piece goes: three landscape photos, a swipe row on phones. */
+.places {
+  composes: handList;
+}
+
+.place {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.placeImg {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 16px;
+  transition: transform 0.4s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.place:hover .placeImg {
+  transform: scale(1.02);
+}
+
+.placeTitle {
+  composes: handItemTitle;
+  transition: color 0.2s;
+}
+
+.placePrice {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: 0.75rem;
+  font-size: 0.9375rem;
+  color: var(--accent);
+}
+
 /* Product rows: a title with "view all" on the page grid, then the cards. */
 .row,
 .rowTint {

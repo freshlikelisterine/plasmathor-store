@@ -1,0 +1,14 @@
+{
+  "meta": {
+    "title": "Contact | PlasmaThor",
+    "description": "PlasmaThor phone, WhatsApp, email and showroom in Bucharest."
+  },
+  "title": "Contact",
+  "phone": "Phone",
+  "whatsapp": "WhatsApp",
+  "whatsappCta": "Message us on WhatsApp",
+  "email": "Email",
+  "showroom": "Showroom",
+  "company": "Company details",
+  "order": "Already ordered? Include your order number."
+}

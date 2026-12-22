@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { languages } from "@/lib/i18n";
+import { inLanguage } from "@/lib/in-language";
 import type { FooterContent } from "@/lib/content";
 import { Mark } from "./Mark";
 import s from "./SiteFooter.module.css";
@@ -12,7 +13,6 @@ import s from "./SiteFooter.module.css";
 // Client component only for the language links (same page, other language).
 export function SiteFooter({ footer, locale }: { footer: FooterContent; locale: string }) {
   const pathname = usePathname();
-  const inLanguage = (code: string) => pathname.replace(new RegExp(`^/${locale}(?=/|$)`), `/${code}`);
   const { contact } = footer;
 
   return (
@@ -73,7 +73,7 @@ export function SiteFooter({ footer, locale }: { footer: FooterContent; locale: 
           {languages.map((lang) => (
             <li key={lang.code}>
               <Link
-                href={inLanguage(lang.code)}
+                href={inLanguage(pathname, lang.code)}
                 hrefLang={lang.code}
                 lang={lang.code}
                 className={s.language}

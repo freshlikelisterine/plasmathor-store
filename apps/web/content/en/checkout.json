@@ -85,5 +85,12 @@
     "payment": "Choose how you pay.",
     "review": "Check everything and send the order."
   },
-  "view": "Show"
+  "view": "Show",
+  "doneNumber": "Your order number: {number}.",
+  "quoteFirst": "For this country we first confirm the delivery cost by email. You pay after that.",
+  "changedTitle": "Prices have changed",
+  "changedText": "A product in your cart has a new price or is out of stock. Reload the page to see your order as it stands today.",
+  "changedReload": "Reload the page",
+  "unpaidTitle": "The payment was not completed",
+  "unpaidText": "No money was taken. Your details and cart are kept: you can try again or choose another way to pay."
 }

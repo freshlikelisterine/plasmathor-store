@@ -1,0 +1,130 @@
+/* A pale violet-grey wall lit from the top left; the paintings' shadows fall to the bottom right. */
+.wall {
+  padding: 5rem 0;
+  background: linear-gradient(155deg, #f0eef6, #d8d2e6);
+  color: var(--ink);
+}
+
+.head {
+  display: grid;
+  gap: 1rem;
+  justify-items: start;
+  padding: 0 var(--gutter);
+}
+
+.title {
+  font-size: clamp(2.25rem, 4.6vw, 3.75rem);
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+}
+
+.text {
+  max-width: 34rem;
+  margin-top: 0.75rem;
+  color: #55505f;
+}
+
+.all {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: var(--accent);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.all:hover {
+  color: var(--ink);
+}
+
+.list {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: min(17rem, 62vw);
+  gap: 1.5rem;
+  margin: 1.5rem 0 0;
+  padding: 1rem var(--gutter) 2.5rem;
+  list-style: none;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: var(--gutter);
+  scrollbar-width: none;
+}
+
+.list::-webkit-scrollbar {
+  display: none;
+}
+
+.list li {
+  scroll-snap-align: start;
+}
+
+.painting {
+  display: grid;
+  gap: 1.25rem;
+  text-align: center;
+  text-decoration: none;
+}
+
+.photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(8px 18px 16px rgb(44 36 66 / 0.35));
+  transition: transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.painting:hover .photo {
+  transform: scale(1.03);
+}
+
+.name {
+  font-size: 0.9375rem;
+  color: var(--ink);
+  transition: color 0.2s;
+}
+
+.painting:hover .name {
+  color: var(--accent);
+}
+
+@media (min-width: 900px) {
+  .wall {
+    padding-block: 6.5rem;
+  }
+
+  .head {
+    grid-template-columns: 1fr auto;
+    align-items: end;
+  }
+
+  .text {
+    font-size: 1.125rem;
+  }
+
+  .list {
+    grid-auto-flow: row;
+    grid-template-columns: 1.15fr 0.95fr 1.3fr 0.9fr 1.1fr;
+    align-items: center;
+    gap: clamp(1rem, 1.8vw, 2.25rem);
+    margin-top: 1rem;
+    padding: 0 clamp(1.25rem, 2.5vw, 4rem);
+    overflow: visible;
+  }
+
+  .list li:nth-child(2) {
+    margin-top: 7rem;
+  }
+
+  .list li:nth-child(4) {
+    margin-top: -4rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .photo {
+    transition: none;
+  }
+}

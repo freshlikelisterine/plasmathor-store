@@ -95,10 +95,12 @@ export function Medallion({
   symbol,
   className,
   still = false,
+  loop = true,
 }: {
   symbol: MedallionSymbol;
   className?: string;
   still?: boolean;
+  loop?: boolean; // the pendant's ring; a painting has none
 }) {
   const lines = symbols[symbol];
   const from = symbol === "tree" ? 42 : 0; // where the light starts, down from the centre
@@ -127,7 +129,7 @@ export function Medallion({
       <circle r={RIM} strokeWidth="1.4" />
       <circle r={FACE + 3.5} strokeWidth="0.7" opacity="0.6" />
       <circle r={FACE} strokeWidth="1" />
-      <circle cy={-RIM - 4.5} r="4.5" strokeWidth="1.2" />
+      {loop && <circle cy={-RIM - 4.5} r="4.5" strokeWidth="1.2" />}
       <g clipPath={`url(#${face})`} strokeLinecap="round">
         <g opacity={still ? 0.9 : 0.5}>
           {lines.map((l) => (

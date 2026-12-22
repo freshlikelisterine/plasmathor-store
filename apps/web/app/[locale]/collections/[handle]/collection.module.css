@@ -18,6 +18,51 @@
   color: var(--muted-light);
 }
 
+/* The category's photo: a low strip under the words on phones, beside them from 900px. */
+.headPhoto {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  margin-top: 1.5rem;
+  object-fit: cover;
+  object-position: 50% 30%;
+  border-radius: 16px;
+}
+
+@media (min-width: 900px) {
+  .withPhoto {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.8fr);
+    grid-template-rows: 1fr auto auto 1fr;
+    column-gap: clamp(2.5rem, 6vw, 6rem);
+  }
+
+  .withPhoto > * {
+    grid-column: 1;
+  }
+
+  .withPhoto .title {
+    grid-row: 2;
+  }
+
+  .withPhoto .text {
+    grid-row: 3;
+  }
+
+  .withPhoto .headPhoto {
+    grid-column: 2;
+    grid-row: 1 / -1;
+    aspect-ratio: 16 / 10;
+    margin: 0;
+  }
+
+  .withPhoto nav {
+    grid-column: 1 / -1;
+    grid-row: 5;
+  }
+}
+
 /* The category's family: one line of pills that scrolls sideways on phones, the current one filled. */
 .chips {
   display: flex;

@@ -4,6 +4,7 @@ import { useEffect, useState, type FocusEvent } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { languages } from "@/lib/i18n";
+import { inLanguage } from "@/lib/in-language";
 import type { NavContent } from "@/lib/content";
 import { Mark } from "./Mark";
 import { CartButton } from "./Cart";
@@ -29,8 +30,6 @@ export function SiteNav({ nav, locale }: { nav: NavContent; locale: string }) {
     if (!e.currentTarget.contains(e.relatedTarget as Node | null)) pillOff();
   };
 
-  // Same page in another language: swap the first path segment.
-  const inLanguage = (code: string) => pathname.replace(new RegExp(`^/${locale}(?=/|$)`), `/${code}`);
 
   useEffect(() => {
     const onScroll = () => setDocked(window.scrollY > 40);
@@ -64,7 +63,7 @@ export function SiteNav({ nav, locale }: { nav: NavContent; locale: string }) {
     languages.map((lang) => (
       <li key={lang.code}>
         <Link
-          href={inLanguage(lang.code)}
+          href={inLanguage(pathname, lang.code)}
           hrefLang={lang.code}
           lang={lang.code}
           className={short ? s.barLanguage : s.language}

@@ -3,7 +3,8 @@
 import { useEffect, useState } from "react";
 import type { ProductText } from "@/lib/content";
 import { MAX_QTY, addToCart } from "@/lib/cart";
-import { missingPick, pickText, usePicks } from "@/lib/picks";
+import { missingPick, usePicks } from "@/lib/picks";
+import { pickText } from "@/lib/picks-text";
 import { useCart } from "./Cart";
 import { Options } from "./Options";
 import s from "./BuyBox.module.css";

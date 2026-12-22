@@ -8,6 +8,8 @@ import type { Locale } from "@/lib/i18n";
 import { formatLei } from "@/lib/format";
 import { clearCart } from "@/lib/cart";
 import { validCui } from "@/lib/cui";
+import { codAllowed, COUNTIES, COUNTRIES, needsRegion } from "@/lib/places";
+import { shippingPrice } from "@/lib/shipping";
 import { useCart } from "./Cart";
 import { Formula } from "./Formula";
 import { Rich } from "./LegalText";
@@ -51,22 +53,6 @@ const STEP_KEYS: Record<StepName, Key[]> = {
 
 const tag: Record<Locale, string> = { ro: "ro-RO", en: "en-GB", it: "it-IT" };
 const SHOP_EMAIL = "contact@plasmathor.ro";
-// Countries the address form offers: Romania, its neighbours, the EU, and the other markets the store ships to most.
-const COUNTRIES = [
-  "RO", "MD", "IT", "AT", "BE", "BG", "CH", "CY", "CZ", "DE", "DK", "EE", "ES", "FI", "FR", "GB", "GR", "HR", "HU",
-  "IE", "LT", "LU", "LV", "MT", "NL", "NO", "PL", "PT", "RS", "SE", "SI", "SK", "UA", "US", "CA",
-];
-// Romania's 41 counties and Bucharest, as couriers spell them.
-const COUNTIES = [
-  "Alba", "Arad", "Argeș", "Bacău", "Bihor", "Bistrița-Năsăud", "Botoșani", "Brăila", "Brașov", "București", "Buzău",
-  "Călărași", "Caraș-Severin", "Cluj", "Constanța", "Covasna", "Dâmbovița", "Dolj", "Galați", "Giurgiu", "Gorj",
-  "Harghita", "Hunedoara", "Ialomița", "Iași", "Ilfov", "Maramureș", "Mehedinți", "Mureș", "Neamț", "Olt", "Prahova",
-  "Sălaj", "Satu Mare", "Sibiu", "Suceava", "Teleorman", "Timiș", "Tulcea", "Vâlcea", "Vaslui", "Vrancea",
-].sort((a, b) => a.localeCompare(b, "ro"));
-// Couriers need the county (Romania) or the province (Italy). Cash on delivery only works inside Romania.
-const needsRegion = (country: string) => country === "RO" || country === "IT";
-const codAllowed = (country: string) => country === "RO";
-
 const noop = () => () => {};
 
 // Card and wallet marks (payment_icons, MIT), shown by the step buttons and on the card tile.
@@ -89,6 +75,21 @@ function PayMarks({ className }: { className?: string }) {
 }
 
 // The step lives in the address (?step=payment), so the browser's back and forward buttons move between steps.
+// What was typed, kept for this tab only while the customer is on Stripe's payment page, so coming back without paying
+// does not mean filling it all in again. `request` marks the order: sending the same one again reopens its payment page.
+const DRAFT = "plasmathor-checkout";
+type Draft = { data: Data; request: { id: string; body: string } };
+
+function takeDraft(): Draft | null {
+  try {
+    const draft = JSON.parse(sessionStorage.getItem(DRAFT) ?? "null");
+    sessionStorage.removeItem(DRAFT);
+    return draft;
+  } catch {
+    return null;
+  }
+}
+
 const stepFromUrl = (): StepName => {
   const q = new URLSearchParams(window.location.search).get("step");
   return (STEPS as readonly string[]).includes(q ?? "") ? (q as StepName) : "details";
@@ -98,7 +99,8 @@ const stepFromUrl = (): StepName => {
 // it may offer), payment (method, note), review (the terms and the order button). A finished step folds to a line with
 // Edit; the next one waits below. The order sits in a white card beside them (a fold-out bar on phones), opening
 // with a big display of the dearest product. POST /api/orders takes the order (the
-// server recounts prices from the catalogue); if it cannot be reached, the order goes out as a ready-made e-mail.
+// server recounts prices from the catalogue) and, for a card, answers with Stripe's payment page; the customer comes back
+// to ?paid=<number> or ?unpaid=1. If the server cannot be reached, the order goes out as a ready-made e-mail.
 export function Checkout({ t, locale }: { t: CheckoutText; locale: Locale }) {
   const { lines, subtotal, cart, show } = useCart();
   const ready = useSyncExternalStore(noop, () => true, () => false); // the saved cart is only known in the browser
@@ -127,8 +129,10 @@ export function Checkout({ t, locale }: { t: CheckoutText; locale: Locale }) {
   });
   const [step, setStep] = useState<StepName>("details");
   const [touched, setTouched] = useState<Set<Key>>(new Set());
-  const [status, setStatus] = useState<"idle" | "sending" | "error" | "done">("idle");
+  const [status, setStatus] = useState<"idle" | "sending" | "error" | "changed" | "unpaid" | "done">("idle");
   const [sentTo, setSentTo] = useState("");
+  const [number, setNumber] = useState("");
+  const request = useRef<Draft["request"] | null>(null);
   const [summaryOpen, setSummaryOpen] = useState(false);
   const [hero, setHero] = useState<string | null>(null); // the product in the big display (default: the dearest)
   const top = useRef<HTMLDivElement>(null);
@@ -142,6 +146,8 @@ export function Checkout({ t, locale }: { t: CheckoutText; locale: Locale }) {
   }, [locale]);
   const nameOf = (code: string) => countries.find((c) => c.code === code)?.name ?? code;
   const countryName = nameOf(data.country);
+  const delivery = shippingPrice(data.country); // null: confirmed by e-mail, and nothing is paid online until then
+  const total = subtotal + (delivery ?? 0);
   const seatCountry = data.sameSeat ? data.country : data.companyCountry; // where the company is registered
 
   // What is wrong with a field right now (nothing for fields that are fine or not asked for).
@@ -213,7 +219,7 @@ export function Checkout({ t, locale }: { t: CheckoutText; locale: Locale }) {
     if (diff > 0) window.history.pushState(null, "", `?step=${name}`);
     if (diff < 0) window.history.go(diff);
     setStep(name);
-    setStatus((st) => (st === "error" ? "idle" : st));
+    setStatus((st) => (st === "sending" || st === "done" ? st : "idle"));
     toTop();
   };
 
@@ -228,15 +234,38 @@ export function Checkout({ t, locale }: { t: CheckoutText; locale: Locale }) {
   });
 
   useEffect(() => {
-    // A reloaded page starts at the beginning, with a clean address.
-    if (window.location.search.includes("step=")) window.history.replaceState(null, "", window.location.pathname);
+    // Back from the payment page, paid or not. Otherwise a reloaded page starts at the beginning. The address is cleaned.
+    const query = new URLSearchParams(window.location.search);
+    const draft = takeDraft();
+    const paid = query.get("paid");
+    if (paid && /^\d+$/.test(paid)) {
+      setSentTo(draft?.data.email.trim() ?? "");
+      setNumber(paid);
+      setStatus("done");
+      clearCart();
+    } else if (draft) {
+      setData({ ...draft.data, terms: false });
+      request.current = draft.request;
+      setStatus("unpaid");
+    }
+    if (query.size) window.history.replaceState(null, "", window.location.pathname);
+    // The browser may bring this page back exactly as it was left, still "sending".
+    const onShow = (e: PageTransitionEvent) => {
+      if (!e.persisted) return;
+      takeDraft();
+      setStatus("idle");
+    };
+    window.addEventListener("pageshow", onShow);
     const onPop = () => {
       setStep(reachableRef.current(stepFromUrl()));
-      setStatus((st) => (st === "error" ? "idle" : st));
+      setStatus((st) => (st === "sending" || st === "done" ? st : "idle"));
       top.current?.scrollIntoView({ behavior: "smooth", block: "start" });
     };
     window.addEventListener("popstate", onPop);
-    return () => window.removeEventListener("popstate", onPop);
+    return () => {
+      window.removeEventListener("popstate", onPop);
+      window.removeEventListener("pageshow", onShow);
+    };
   }, []);
 
   // Who the invoice is made out to: nothing for a person, the company with its registered office otherwise.
@@ -266,7 +295,7 @@ export function Checkout({ t, locale }: { t: CheckoutText; locale: Locale }) {
       `${t.payment}: ${data.payment === "cod" ? t.cod : t.card}`,
       data.note ? `${t.note}: ${data.note}` : "",
     ].filter(Boolean);
-    const body = `${order}\n${t.subtotal}: ${formatLei(subtotal, locale)}\n\n${who.join("\n")}`;
+    const body = `${order}\n${t.subtotal}: ${formatLei(subtotal, locale)}\n${t.shipping}: ${delivery === null ? t.shippingPending : formatLei(delivery, locale)}\n\n${who.join("\n")}`;
     return `mailto:${SHOP_EMAIL}?subject=${encodeURIComponent(t.mailSubject)}&body=${encodeURIComponent(body)}`;
   };
 
@@ -274,15 +303,30 @@ export function Checkout({ t, locale }: { t: CheckoutText; locale: Locale }) {
     setStatus("sending");
     const { email, phone, country, firstName, lastName, address, city, region, postcode, payment: method, note, terms } = data;
     const buyer = { email, phone, country, firstName, lastName, address, city, region, postcode, payment: method, note, terms };
+    const body = JSON.stringify({ ...buyer, company, locale, total, lines: lines.map(({ handle, qty, picks }) => ({ handle, qty, picks })) });
+    // The same order sent again (a lost answer, a second press) keeps its id, so the server saves it once.
+    if (request.current?.body !== body) request.current = { id: crypto.randomUUID(), body };
     try {
       const base = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
       const res = await fetch(`${base}/api/orders`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...buyer, company, locale, lines: lines.map(({ handle, qty, picks }) => ({ handle, qty, picks })) }),
+        body: JSON.stringify({ ...JSON.parse(body), requestId: request.current.id }),
       });
+      if (res.status === 409) return setStatus("changed");
       if (!res.ok) throw new Error(String(res.status));
+      const answer: { number: number; pay?: string } = await res.json();
+      if (answer.pay) {
+        try {
+          sessionStorage.setItem(DRAFT, JSON.stringify({ data, request: request.current } satisfies Draft));
+        } catch {
+          // Without storage the payment still works; only the form is empty if they come back.
+        }
+        window.location.assign(answer.pay);
+        return;
+      }
       setSentTo(data.email.trim());
+      setNumber(String(answer.number));
       clearCart();
       setStatus("done");
       toTop();
@@ -398,7 +442,8 @@ export function Checkout({ t, locale }: { t: CheckoutText; locale: Locale }) {
             </svg>
           </span>
           <h1 className={s.title}>{t.doneTitle}</h1>
-          <p className={s.lead}>{t.doneText.replace("{email}", sentTo)}</p>
+          <p className={s.lead}>{t.doneNumber.replace("{number}", number)}</p>
+          {sentTo && <p className={s.lead}>{t.doneText.replace("{email}", sentTo)}</p>}
           <Link href={`/${locale}`} className={s.button}>
             {t.doneCta}
             <Arrow />
@@ -503,6 +548,7 @@ export function Checkout({ t, locale }: { t: CheckoutText; locale: Locale }) {
             ))}
         </div>
         {!codAllowed(data.country) && <p className={s.hint}>{t.codOnlyRo}</p>}
+        {delivery === null && <p className={s.hint}>{t.quoteFirst}</p>}
       </fieldset>
       <div className={s.field}>
         <label htmlFor="c-note">
@@ -540,6 +586,15 @@ export function Checkout({ t, locale }: { t: CheckoutText; locale: Locale }) {
       <p className={s.privacy}>
         <Rich text={t.privacy} />
       </p>
+      {status === "changed" && (
+        <div className={s.alert} role="alert">
+          <p className={s.alertTitle}>{t.changedTitle}</p>
+          <p>{t.changedText}</p>
+          <button type="button" className={s.edit} onClick={() => window.location.reload()}>
+            {t.changedReload}
+          </button>
+        </div>
+      )}
       {status === "error" && (
         <div className={s.alert} role="alert">
           <p className={s.alertTitle}>{t.errorTitle}</p>
@@ -633,7 +688,7 @@ export function Checkout({ t, locale }: { t: CheckoutText; locale: Locale }) {
       >
         <span>{summaryOpen ? t.hideSummary : t.showSummary}</span>
         <Chevron className={s.summaryChevron} />
-        <span className={s.summaryToggleTotal}>{formatLei(subtotal, locale)}</span>
+        <span className={s.summaryToggleTotal}>{formatLei(total, locale)}</span>
       </button>
       <div id="checkout-summary" className={s.summaryWrap}>
         <div className={s.summaryClip}>
@@ -695,11 +750,11 @@ export function Checkout({ t, locale }: { t: CheckoutText; locale: Locale }) {
                 </div>
                 <div>
                   <dt>{t.shipping}</dt>
-                  <dd className={s.pending}>{t.shippingPending}</dd>
+                  {delivery === null ? <dd className={s.pending}>{t.shippingPending}</dd> : <dd>{formatLei(delivery, locale)}</dd>}
                 </div>
                 <div className={s.grand}>
                   <dt>{t.total}</dt>
-                  <dd>{formatLei(subtotal, locale)}</dd>
+                  <dd>{formatLei(total, locale)}</dd>
                 </div>
               </dl>
               <p className={s.vat}>{t.vat}</p>
@@ -724,6 +779,12 @@ export function Checkout({ t, locale }: { t: CheckoutText; locale: Locale }) {
         <h1 className={s.title}>{t.title}</h1>
         {summary}
         <form className={s.cards} onSubmit={next} noValidate>
+          {status === "unpaid" && (
+            <div className={s.alert} role="status">
+              <p className={s.alertTitle}>{t.unpaidTitle}</p>
+              <p>{t.unpaidText}</p>
+            </div>
+          )}
           {STEPS.map((name, i) => card(name, i))}
         </form>
       </div>

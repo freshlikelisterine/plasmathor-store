@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { isLocale, locales } from "@/lib/i18n";
@@ -41,10 +42,13 @@ export default async function CollectionPage({ params }: Props) {
 
   return (
     <main>
-      {/* Title, one line about the category, and its family as chips (parent first). */}
-      <header className={s.head}>
+      {/* Title, one line about the category, its photo, and its family as chips (parent first). */}
+      <header className={`${s.head} ${c.photo ? s.withPhoto : ""}`}>
         <h1 className={s.title}>{c.title}</h1>
         <p className={s.text}>{c.text}</p>
+        {c.photo && (
+          <Image {...c.photo} alt="" sizes="(max-width: 899px) 100vw, 36rem" className={s.headPhoto} preload />
+        )}
         {c.family.length > 0 && (
           <nav aria-label={c.t.more}>
             <ul className={s.chips}>

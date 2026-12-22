@@ -63,6 +63,10 @@ export type HomeContent = {
     href: string;
     alt: string; // describes the T6 whose light changes colour (components/CoilShow)
   };
+  // Three places a piece can go, each leading to its category; `cheapest` = the handle whose price is shown as "from".
+  places: { title: string; items: { title: string; text: string; image: string; alt: string; href: string; cheapest: string }[] };
+  // The round paintings hung on a pale wall (components/PaintingWall); each needs its cut-out in the catalogue's `round`.
+  wall: { title: string; text: string; cta: string; href: string; products: string[] };
   // One row of real products per line; `products` are handles in content/catalog.json.
   rows: { title: string; viewAll: string; href: string; products: string[] }[];
 };
@@ -98,7 +102,8 @@ type CatalogEntry = {
   gallery?: string[]; // every photo of it, the main one first; without it, just `image`
   swatch?: string; // a small square crop centred on the piece, for its swatch
   family?: string; // the same piece in other colours or finishes: each is its own product, shown as swatches
-  label?: string; // its name among its family (a model name, same in every language); else the end of `name`
+  label?: Text; // its name among its family; else the end of `name`
+  round?: string; // a round painting cut out on transparent, for the wall on the home page
   options?: string; // the choices it needs before it can be bought: a key of the file's `options`
   stage?: { image: string; ground: string; tone: string }; // home page: the cut-out photo, the ground behind it, its name's colour on it
   tone?: string; // its main colour (CSS), for highlights that take the piece's own colour
@@ -150,7 +155,7 @@ async function catalog(): Promise<[string, CatalogEntry][]> {
 function toProduct(locale: Locale, handle: string, p: CatalogEntry): Product {
   return {
     handle,
-    name: p.name[locale],
+    name: p.name[locale].replace(/(\d) (cm|mm|ml)\b/g, "$1\u00a0$2"), // a size never breaks from its unit
     price: p.price,
     image: p.image,
     size: p.size,
@@ -168,7 +173,8 @@ export async function getProducts(locale: Locale, handles: string[]): Promise<Pr
 }
 
 // Categories: one shared list (menu order, address per language, children), names and texts per language.
-type CollectionDef = { id: string; slug: Record<Locale, string>; all?: boolean; children?: string[] };
+type HeadPhoto = { src: string; width: number; height: number };
+type CollectionDef = { id: string; slug: Record<Locale, string>; photo?: HeadPhoto; all?: boolean; children?: string[] };
 export type CollectionsText = {
   count: Partial<Record<Intl.LDMLPluralRule, string>> & { other: string }; // "{n} produse"
   sort: { label: string; featured: string; priceAsc: string; priceDesc: string };
@@ -202,6 +208,7 @@ export type CollectionPage = {
   id: string;
   title: string;
   text: string;
+  photo?: HeadPhoto; // beside the title
   products: Product[];
   // The category with its parent and siblings, for the chips under the title; empty when it has none.
   family: { label: string; href: string; current: boolean }[];
@@ -234,7 +241,7 @@ export async function getCollection(locale: Locale, slug: string): Promise<Colle
       ]
     : [];
 
-  return { id: def.id, ...t.collections[def.id], products, family, t };
+  return { id: def.id, ...t.collections[def.id], photo: def.photo, products, family, t };
 }
 
 // Product pages: one per catalogue entry, at the same handle in every language.
@@ -387,6 +394,18 @@ export async function getStagePendants(locale: Locale, handles: string[]): Promi
   });
 }
 
+// The home page's wall: each painting with its cut-out, name and link.
+export type WallPainting = { handle: string; name: string; image: string; href: string };
+export async function getWall(locale: Locale, handles: string[]): Promise<WallPainting[]> {
+  const products = Object.fromEntries(await catalog());
+  return handles.flatMap((handle) => {
+    const p = products[handle];
+    if (!p?.round) return [];
+    const name = (typeof p.label === "object" ? p.label[locale] : p.label) ?? p.name[locale];
+    return [{ handle, name, image: p.round, href: `/${locale}/products/${handle}` }];
+  });
+}
+
 // A piece's photos in its light colours, from its story.
 export type StoryLights = NonNullable<StoryEntry["lights"]>;
 export async function getLights(locale: Locale, handle: string): Promise<StoryLights | undefined> {
@@ -416,7 +435,7 @@ export async function getProductPage(locale: Locale, handle: string): Promise<Pr
   const family = p.family ? entries.filter(([, e]) => e.family === p.family) : [];
   const options = family.map(([h, e]) => ({
     handle: h,
-    label: e.label ?? optionLabel(e.name[locale]),
+    label: (typeof e.label === "object" ? e.label[locale] : e.label) ?? optionLabel(e.name[locale]),
     image: e.swatch ?? e.image,
     photo: e.image,
     ...(e.tone ? { tone: e.tone } : {}),
@@ -583,6 +602,43 @@ const footer: Record<Locale, () => Promise<{ default: FooterContent }>> = {
 
 export async function getFooter(locale: Locale): Promise<FooterContent> {
   return (await footer[locale]()).default;
+}
+
+// The contact page: its labels only; the phone, address and hours come from the footer and the home page's showroom.
+export type ContactText = typeof import("@/content/ro/contact.json");
+
+const contactText: Record<Locale, () => Promise<{ default: ContactText }>> = {
+  ro: () => import("@/content/ro/contact.json"),
+  en: () => import("@/content/en/contact.json"),
+  it: () => import("@/content/it/contact.json"),
+};
+
+export async function getContact(locale: Locale): Promise<ContactText> {
+  return (await contactText[locale]()).default;
+}
+
+// The About page; its category cards take name, photo and address from content/collections.json.
+export type AboutText = typeof import("@/content/ro/about.json");
+
+const aboutText: Record<Locale, () => Promise<{ default: AboutText }>> = {
+  ro: () => import("@/content/ro/about.json"),
+  en: () => import("@/content/en/about.json"),
+  it: () => import("@/content/it/about.json"),
+};
+
+export type AboutCard = { title: string; text: string; href: string; photo?: HeadPhoto };
+export async function getAbout(locale: Locale): Promise<{ t: AboutText; cards: AboutCard[] }> {
+  const [t, defs, shop] = await Promise.all([aboutText[locale](), collectionDefs(), getShopText(locale)]);
+  const cards = t.default.range.items.map(({ collection, text }) => {
+    const def = defs.find((c) => c.id === collection)!;
+    return {
+      title: shop.collections[def.id].title,
+      text,
+      href: `/${locale}/collections/${def.slug[locale]}`,
+      photo: def.photo,
+    };
+  });
+  return { t: t.default, cards };
 }
 
 // The 404 page, in every language at once: it picks one from the address in the browser.

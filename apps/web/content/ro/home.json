@@ -101,6 +101,48 @@
       "alt": "Masa de lucru din atelier cu piramide, bobina Rodin T6 și pandantive terminate"
     }
   },
+  "places": {
+    "title": "Unde îi faci loc?",
+    "items": [
+      {
+        "title": "Porți una cu tine",
+        "text": "Pandantive Rodin, bobinate manual din fir de cupru.",
+        "image": "/photos/pendants/rodin-pendants-all-colours.webp",
+        "alt": "Zece pandantive Rodin colorate, așezate pe alb",
+        "href": "/ro/collections/pandative-plasmatice",
+        "cheapest": "pendant-magenta"
+      },
+      {
+        "title": "Pe birou sau pe noptieră",
+        "text": "Piramide Thor cu plasmă, pirită și o piatră la alegere.",
+        "image": "/photos/pyramids/pyramid-thor-amethyst-1.webp",
+        "alt": "Piramida Thor cu ametist",
+        "href": "/ro/collections/piramide-terapeutice",
+        "cheapest": "pyramid-thor-matrix"
+      },
+      {
+        "title": "În cabinet sau în sala de yoga",
+        "text": "Bobine Rodin luminate, cu sute de programe în aplicație.",
+        "image": "/photos/coils/t5-dark-angle.webp",
+        "alt": "Bobina Rodin T5 Aurum pe fundal negru",
+        "href": "/ro/collections/bobine-rodin-coil",
+        "cheapest": "rodin-coil-t5-aurum"
+      }
+    ]
+  },
+  "wall": {
+    "title": "Tablouri cu shungit",
+    "text": "Rotunde, de 58 cm, cu plasmă și un simbol auriu în relief.",
+    "cta": "Vezi tablourile",
+    "href": "/ro/collections/tablouri-plasmatice",
+    "products": [
+      "painting-triskelion-purple-blue",
+      "painting-tree-of-life-green",
+      "painting-seed-of-life-brown-copper",
+      "painting-triskelion-gold",
+      "painting-triskelion-purple-green"
+    ]
+  },
   "pendants": {
     "title": "Ce culoare porți?",
     "text": "O bobină Rodin mică, de purtat: fir de cupru bobinat manual pe un tor de 44 mm.",

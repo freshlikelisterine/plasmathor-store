@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "title": "Despre noi | PlasmaThor",
+    "description": "PlasmaThor, din București: bobine Rodin, piramide, pandantive și alte obiecte cu plasmă."
+  },
+  "title": "Despre PlasmaThor",
+  "lead": "Suntem un brand românesc, înființat în 2013, cu showroom în București. Facem obiecte cu plasmă, cupru și cristale, pentru relaxare, meditație și echilibru.",
+  "photoAlt": "Bobina Rodin T5 Aurum pe fundal negru",
+  "ideas": {
+    "title": "De unde pornim",
+    "text": [
+      "Combinăm tehnologia plasmei cu tehnologia hidrogenului, piramidologia și info-energetica.",
+      "Dispozitivele noastre sunt gândite să echilibreze energetic orice sistem viu, în armonie cu Universul. Le testăm și le validăm prin biorezonanță."
+    ],
+    "alt": "Piramida Home Silver în fum, luminată din spate"
+  },
+  "range": {
+    "title": "Ce facem",
+    "items": [
+      {
+        "collection": "rodin-coils",
+        "text": "Cupru înfășurat după modelul Rodin, peste cristale, cu lumină și aplicație."
+      },
+      {
+        "collection": "pyramids",
+        "text": "De la piramide mici, cu pietre, la modelele Home și PRO."
+      },
+      {
+        "collection": "pendants",
+        "text": "Bobine Rodin mici și simboluri vechi, de purtat la gât."
+      },
+      {
+        "collection": "paintings",
+        "text": "Shungit, plasmă și un simbol auriu, pe un cerc de 58 cm."
+      }
+    ]
+  },
+  "note": "Produsele PlasmaThor sunt pentru wellness și practici complementare. Nu sunt dispozitive medicale."
+}

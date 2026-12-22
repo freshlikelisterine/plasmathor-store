@@ -85,5 +85,12 @@
     "payment": "Scegli come pagare.",
     "review": "Controlla tutto e invia l'ordine."
   },
-  "view": "Mostra"
+  "view": "Mostra",
+  "doneNumber": "Numero dell'ordine: {number}.",
+  "quoteFirst": "Per questo Paese ti confermiamo prima il costo di consegna via e-mail. Paghi dopo.",
+  "changedTitle": "I prezzi sono cambiati",
+  "changedText": "Un prodotto nel carrello ha un nuovo prezzo o non è più disponibile. Ricarica la pagina per vedere l'ordine aggiornato.",
+  "changedReload": "Ricarica la pagina",
+  "unpaidTitle": "Il pagamento non è stato completato",
+  "unpaidText": "Non è stato addebitato nulla. I dati e il carrello sono salvati: puoi riprovare o scegliere un altro metodo di pagamento."
 }

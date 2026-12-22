@@ -31,8 +31,3 @@ export function usePicks(set: string | undefined): Picks {
 export function missingPick(groups: OptionGroup[], chosen: Picks): OptionGroup | undefined {
   return groups.find((g) => !g.values.some((v) => v.id === chosen[g.id]));
 }
-
-// "18 cm, Colagen"
-export function pickText(groups: OptionGroup[], chosen: Picks): string {
-  return groups.map((g) => g.values.find((v) => v.id === chosen[g.id])?.label ?? "").filter(Boolean).join(", ");
-}

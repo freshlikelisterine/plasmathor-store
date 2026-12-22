@@ -85,5 +85,12 @@
     "payment": "Alegi cum plătești.",
     "review": "Verifici totul și trimiți comanda."
   },
-  "view": "Arată"
+  "view": "Arată",
+  "doneNumber": "Numărul comenzii: {number}.",
+  "quoteFirst": "Pentru țara aleasă îți confirmăm întâi costul livrării pe e-mail. Plătești după aceea.",
+  "changedTitle": "Prețurile s-au schimbat",
+  "changedText": "Un produs din coș are alt preț sau nu mai e pe stoc. Reîncarcă pagina ca să vezi comanda la zi.",
+  "changedReload": "Reîncarcă pagina",
+  "unpaidTitle": "Plata nu s-a finalizat",
+  "unpaidText": "Nu s-a luat niciun ban. Datele și coșul sunt păstrate: poți încerca din nou sau alege altă metodă de plată."
 }

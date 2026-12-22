@@ -1,0 +1,61 @@
+/* Contact: white cards on the tint, one column on phones, two from 700px. */
+.page {
+  padding: 8rem var(--gutter) 5rem;
+  background: var(--tint);
+}
+
+.title {
+  font-size: clamp(2rem, 4.5vw, 3rem);
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.grid {
+  display: grid;
+  gap: 1rem;
+  margin-top: 2.5rem;
+}
+
+.card {
+  display: grid;
+  gap: 0.6rem;
+  align-content: start;
+  justify-items: start;
+  padding: 1.75rem;
+  border-radius: 16px;
+  background: var(--white);
+  box-shadow: 0 8px 24px -18px rgb(28 26 29 / 0.35);
+}
+
+.label {
+  font-size: 1rem;
+  font-weight: 450;
+}
+
+.value {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  max-width: 100%;
+  color: var(--accent);
+  font-size: clamp(1.15rem, 2.2vw, 1.5rem);
+  font-weight: 400;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+  text-decoration: none;
+}
+
+.text {
+  color: var(--muted-light);
+}
+
+@media (min-width: 700px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .wide {
+    grid-column: 1 / -1;
+  }
+}

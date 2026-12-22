@@ -40,7 +40,7 @@ export function Swatches({
       {/* Even rows: eight across for the 16 bracelets, four across when the count splits into fours but not fives (8 stones), else five (10 colours). */}
       <ul
         className={`${s.list} ${named ? s.named : ""} ${options.length > 12 ? s.many : ""}`}
-        style={{ "--cols": options.length > 12 ? 8 : options.length % 4 === 0 && options.length % 5 !== 0 ? 4 : 5 } as React.CSSProperties}
+        style={{ "--cols": options.length > 12 ? 8 : options.length === 6 ? 6 : options.length % 4 === 0 && options.length % 5 !== 0 ? 4 : 5 } as React.CSSProperties}
         onPointerLeave={() => show(null)}
       >
         {options.map((o) => {

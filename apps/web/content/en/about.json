@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "title": "About us | PlasmaThor",
+    "description": "PlasmaThor, from Bucharest: Rodin coils, pyramids, pendants and other objects with plasma."
+  },
+  "title": "About PlasmaThor",
+  "lead": "We are a Romanian brand, founded in 2013, with a showroom in Bucharest. We make objects with plasma, copper and crystals, for relaxation, meditation and balance.",
+  "photoAlt": "The Rodin T5 Aurum coil on black",
+  "ideas": {
+    "title": "Where we start from",
+    "text": [
+      "We combine plasma technology with hydrogen technology, pyramidology and info-energetics.",
+      "Our devices are designed to bring energetic balance to any living system, in harmony with the Universe. We test and validate them through bioresonance."
+    ],
+    "alt": "The Home Silver pyramid in smoke, lit from behind"
+  },
+  "range": {
+    "title": "What we make",
+    "items": [
+      {
+        "collection": "rodin-coils",
+        "text": "Copper wound in the Rodin pattern over crystals, with light and an app."
+      },
+      {
+        "collection": "pyramids",
+        "text": "From small pyramids with stones to the Home and PRO models."
+      },
+      {
+        "collection": "pendants",
+        "text": "Small Rodin coils and old symbols, worn around the neck."
+      },
+      {
+        "collection": "paintings",
+        "text": "Shungite, plasma and a golden symbol on a 58 cm circle."
+      }
+    ]
+  },
+  "note": "PlasmaThor products are for wellness and complementary practices. They are not medical devices."
+}

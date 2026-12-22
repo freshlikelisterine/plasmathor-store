@@ -68,15 +68,11 @@
     },
     {
       "label": "Chi siamo",
-      "href": "/it/chi-siamo"
-    },
-    {
-      "label": "Video e podcast",
-      "href": "/it/video"
+      "href": "/it/about"
     },
     {
       "label": "Contatti",
-      "href": "/it/contatti"
+      "href": "/it/contact"
     }
   ]
 }

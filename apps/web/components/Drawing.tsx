@@ -4,7 +4,7 @@ import { Pyramid } from "./Pyramid";
 import { Torus } from "./Torus";
 import { Water } from "./Water";
 
-export const drawings = ["torus", "pyramid", "bracelet", "seed", "flower", "tree", "jug", "cup", "cell"] as const;
+export const drawings = ["torus", "pyramid", "bracelet", "seed", "flower", "tree", "seed-painting", "tree-painting", "jug", "cup", "cell"] as const;
 export type DrawingKind = (typeof drawings)[number];
 
 // The line drawing of a piece. `still`: without its moving light, for the large faint copy behind text.
@@ -20,6 +20,9 @@ export function Drawing({ kind, className, still }: { kind: DrawingKind; classNa
     case "flower":
     case "tree":
       return <Medallion symbol={kind} className={className} still={still} />;
+    case "seed-painting":
+    case "tree-painting":
+      return <Medallion symbol={kind === "seed-painting" ? "seed" : "tree"} className={className} still={still} loop={false} />;
     default:
       return <Water shape={kind} className={className} still={still} />;
   }

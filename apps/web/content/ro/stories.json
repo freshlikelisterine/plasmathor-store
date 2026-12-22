@@ -64,6 +64,147 @@
       "pendant-magenta"
     ]
   },
+  "rodin-coil-t5-aurum": {
+    "showroom": true,
+    "summary": "Cristale naturale și foiță de aur de 24K între fire de cupru, luminate din interior. 17 cm diametru, 420 de programe.",
+    "mood": {
+      "image": "/photos/coils/t5-dark-angle.webp",
+      "width": 2000,
+      "height": 1333,
+      "alt": "Bobina Rodin T5 Aurum văzută din lateral, pe fundal negru",
+      "line": "Aur, coral roșu și opal, prinse în cupru."
+    },
+    "about": {
+      "title": "Aur de 24K între cristale",
+      "text": [
+        "Între firele de cupru stau plăcuțe cu opal, coral roșu, shungit și turmalină neagră. Foița de aur de 24 de karate se vede în plăcuțele negre.",
+        "Bobina are forma de tor a modelului Rodin și generează câmpuri electromagnetice variabile, controlate din aplicația Akasha Core.",
+        "Este gândită pentru relaxare, meditație și echilibru personal, acasă, într-un cabinet, într-un studio de yoga sau într-un centru holistic."
+      ],
+      "image": "/photos/coils/t5-close.webp",
+      "width": 1500,
+      "height": 1111,
+      "alt": "Prim-plan cu plăcuțele de opal, coral roșu și cristale negre cu foiță de aur, între fire de cupru"
+    },
+    "lights": {
+      "title": "420 de programe, și fără internet",
+      "text": "Din aplicația Akasha Core, pe telefon, tabletă sau laptop, alegi programul și durata. După instalare, aplicația se leagă direct la bobină și merge și fără internet. Găsești programe pentru relaxare, somn, meditație, concentrare și cromoterapie, frecvențe Solfeggio, Schumann și planetare și programe de inspirație Rife.",
+      "label": "Lumina",
+      "width": 1400,
+      "height": 933,
+      "dark": true,
+      "frames": [
+        {
+          "image": "/photos/coils/t5-light-on.webp",
+          "name": "Aprinsă",
+          "led": "#a45cf5"
+        },
+        {
+          "image": "/photos/coils/t5-light-off.webp",
+          "name": "Stinsă",
+          "led": "#4a4650"
+        }
+      ]
+    },
+    "closer": {
+      "title": "De aproape",
+      "text": "Cristalele se văd și cu lumina aprinsă, și cu ea stinsă.",
+      "items": [
+        {
+          "image": "/photos/coils/t5-gold.webp",
+          "alt": "Plăcuță neagră cu foiță de aur, lângă firele de cupru",
+          "title": "Aurul",
+          "text": "Foiță de 24K, prinsă în plăcuțele negre."
+        },
+        {
+          "image": "/photos/coils/t5-coral.webp",
+          "alt": "Plăcuțe cu coral roșu între fire de cupru",
+          "title": "Coralul roșu",
+          "text": "Se repetă de jur împrejur, pe linia spiralei."
+        },
+        {
+          "image": "/photos/coils/t5-opal.webp",
+          "alt": "Bobina văzută din profil, cu plăcuțele deschise luminate în albastru",
+          "title": "Opalul",
+          "text": "Plăcuțele deschise iau culoarea LED-urilor."
+        }
+      ]
+    },
+    "details": [
+      {
+        "label": "Diametru",
+        "value": "17 cm"
+      },
+      {
+        "label": "Cristale",
+        "value": "Opal, coral roșu, shungit, turmalină neagră"
+      },
+      {
+        "label": "Finisaj",
+        "value": "Foiță de aur de 24K"
+      },
+      {
+        "label": "Înfășurare",
+        "value": "Sârmă de cupru după modelul Rodin"
+      },
+      {
+        "label": "Lumină",
+        "value": "LED-uri multicolore integrate"
+      },
+      {
+        "label": "Control",
+        "value": "Aplicația Akasha Core pe telefon, tabletă sau laptop"
+      },
+      {
+        "label": "Programe",
+        "value": "420, și fără internet"
+      },
+      {
+        "label": "Impedanța bobinei",
+        "value": "8 Ω"
+      },
+      {
+        "label": "Se vând separat",
+        "value": "Trepied, valiză, Plasma Core Vial cu suport"
+      }
+    ],
+    "measure": "17 cm",
+    "idea": {
+      "title": "Ce simbolizează fiecare material",
+      "text": [
+        "Cele cinci materiale au fost alese pentru frumusețea lor și pentru semnificațiile pe care le poartă în tradițiile energetice."
+      ],
+      "people": [
+        {
+          "name": "Foița de aur",
+          "text": "Lumina solară, vitalitatea și noblețea."
+        },
+        {
+          "name": "Shungitul",
+          "text": "Protecția energetică, stabilitatea și împământarea."
+        },
+        {
+          "name": "Turmalina neagră",
+          "text": "Stabilitatea, protecția și conexiunea cu energia Pământului."
+        },
+        {
+          "name": "Coralul roșu",
+          "text": "Vitalitatea, curajul și energia primordială."
+        },
+        {
+          "name": "Opalul",
+          "text": "Inspirația, creativitatea și transformarea."
+        }
+      ],
+      "note": "Pentru wellness și practici complementare. Nu este un dispozitiv medical și nu înlocuiește evaluarea sau tratamentul medical."
+    },
+    "pairs": [
+      "plasma-core-vial",
+      "rodin-tripod",
+      "rodin-case",
+      "pendant-black"
+    ]
+  },
   "rodin-pendant": {
     "summary": "O bobină Rodin mică, de purtat: fir de cupru bobinat manual pe un tor de 44 mm, în zece culori.",
     "about": {
@@ -1255,5 +1396,327 @@
       "hydrogen-jug-h600",
       "hydrogen-cup-h800"
     ]
+  },
+  "pyramid-a-new-earth": {
+    "showroom": true,
+    "summary": "Piramidă din lemn de fag, cu simboluri gravate pe toate cele patru fețe, lumină colorată și un suport pe care pui apa, fructele sau cristalele.",
+    "about": {
+      "title": "Construită integral din lemn de fag",
+      "text": [
+        "Unghiurile piramidei urmează principiul de rezonanță gândit de PlasmaThor. În bază are un generator de semnal. Îl pornești din buton, iar fluxul bioenergetic se propagă, în două secunde, pe 500-600 m².",
+        "Înăuntru se află Camera Regelui, un spațiu gândit pentru practica radionică. Se potrivește acasă, la birou și în cabinetele de terapii alternative."
+      ],
+      "image": "/photos/pyramids/new-earth-above.webp",
+      "width": 1500,
+      "height": 1163,
+      "alt": "Piramida A New Earth 5D văzută de sus, cu simbolurile gravate pe fețe"
+    },
+    "closer": {
+      "title": "De aproape",
+      "text": "Lumina, suportul și gravurile.",
+      "wide": true,
+      "items": [
+        {
+          "image": "/photos/pyramids/new-earth-light.webp",
+          "alt": "Piramida luminată în verde, lângă un telefon cu selectorul de culori",
+          "title": "Lumina din bază",
+          "text": "Alegi culoarea de pe telefon, prin Bluetooth, din aplicația duCo Strip."
+        },
+        {
+          "image": "/photos/pyramids/new-earth-fruit.webp",
+          "alt": "O farfurie cu fructe pe suportul din vârful piramidei",
+          "title": "Suportul hexagonal",
+          "text": "Stă în vârf și ține până la 5 kg: o carafă, un bol cu fructe, cristale."
+        },
+        {
+          "image": "/photos/pyramids/new-earth-faces.webp",
+          "alt": "Fețele cu Triskelion și OM, gravate în lemn",
+          "title": "Gravurile",
+          "text": "Fiecare față are alt simbol, gravat în lemn."
+        }
+      ]
+    },
+    "details": [
+      {
+        "label": "Bază",
+        "value": "30 × 30 cm"
+      },
+      {
+        "label": "Înălțime",
+        "value": "18 cm, cu baza"
+      },
+      {
+        "label": "Greutate",
+        "value": "2,8 kg"
+      },
+      {
+        "label": "Material",
+        "value": "Lemn de fag"
+      },
+      {
+        "label": "Suport hexagonal",
+        "value": "Latura de 7 cm, ține până la 5 kg"
+      },
+      {
+        "label": "Lumină",
+        "value": "LED-uri colorate, din telefon"
+      },
+      {
+        "label": "Aplicație",
+        "value": "duCo Strip, Bluetooth"
+      },
+      {
+        "label": "Alimentare",
+        "value": "220 V"
+      },
+      {
+        "label": "Acoperire",
+        "value": "500-600 m²"
+      },
+      {
+        "label": "Garanție",
+        "value": "30 de ani, iar electronica 2 ani"
+      }
+    ],
+    "idea": {
+      "title": "Patru fețe, patru simboluri",
+      "text": [
+        "Piramida poartă semne din Egipt, India și Europa veche, alături de o hartă a stelelor."
+      ],
+      "people": [
+        {
+          "name": "Ra",
+          "text": "Soarele, cu numele zeului egiptean al luminii în mijloc."
+        },
+        {
+          "name": "OM",
+          "text": "Sunetul sacru al Indiei, rostit la începutul meditației."
+        },
+        {
+          "name": "Triskelion",
+          "text": "Trei spirale care pornesc din același centru."
+        },
+        {
+          "name": "Centaurul",
+          "text": "Constelația în care se află Alpha Centauri, cel mai apropiat sistem de stele, alături de Crucea Sudului."
+        }
+      ],
+      "note": "Pentru wellness și practici complementare. Nu este un dispozitiv medical."
+    },
+    "pairs": [
+      "pyramid-thor-amethyst",
+      "painting-triskelion-gold",
+      "statuette-ra",
+      "pendant-tree-of-life"
+    ]
+  },
+  "statuette": {
+    "option": "Statueta",
+    "choices": {
+      "title": "Alege-ți statueta",
+      "text": "Nouă figuri, de la 23 la 43 cm. Toate au plasmă PlasmaThor.",
+      "items": {
+        "statuette-archangel-michael": {
+          "made": "43 cm",
+          "text": "Căpetenia oștilor cerești. Are aripile desfăcute, crucea ridicată și scutul auriu."
+        },
+        "statuette-zeus": {
+          "made": "40 cm",
+          "text": "Zeul grec al cerului și al furtunii, cu fulgerul auriu în mână."
+        },
+        "statuette-anubis": {
+          "made": "30 cm",
+          "text": "Zeul egiptean cu cap de șacal, cu veșmânt albastru, toiag și cheia vieții."
+        },
+        "statuette-ra": {
+          "made": "27 cm",
+          "text": "Zeul egiptean al soarelui, cu cap de șoim și discul solar deasupra."
+        },
+        "statuette-virgin-mary": {
+          "made": "25 cm",
+          "text": "Cu mantie turcoaz și veșmânt alb, cu brațele deschise."
+        },
+        "statuette-archangel-uriel": {
+          "made": "25 cm",
+          "text": "Arhanghelul luminii, cu făclia ridicată și balanța în mână."
+        },
+        "statuette-archangel-metatron": {
+          "made": "25 cm",
+          "text": "Ține în brațe Cubul lui Metatron, desenat în galben auriu."
+        },
+        "statuette-jesus-christ": {
+          "made": "24 cm",
+          "text": "Cu brațele deschise și Inima Sfântă pe piept."
+        },
+        "statuette-themis": {
+          "made": "23 cm",
+          "text": "Zeița greacă a dreptății, legată la ochi, cu balanță și sabie."
+        }
+      }
+    },
+    "pairs": [
+      "pyramid-thor-amethyst",
+      "painting-triskelion-purple-blue",
+      "pendant-magenta",
+      "pyramid-thor-black-tourmaline"
+    ]
+  },
+  "statuette-archangel-michael": {
+    "summary": "Căpetenia oștilor cerești. Are aripile desfăcute, crucea ridicată și scutul auriu."
+  },
+  "statuette-zeus": {
+    "summary": "Zeul grec al cerului și al furtunii, cu fulgerul auriu în mână."
+  },
+  "statuette-anubis": {
+    "summary": "Zeul egiptean cu cap de șacal, cu veșmânt albastru, toiag și cheia vieții."
+  },
+  "statuette-ra": {
+    "summary": "Zeul egiptean al soarelui, cu cap de șoim și discul solar deasupra."
+  },
+  "statuette-virgin-mary": {
+    "summary": "Cu mantie turcoaz și veșmânt alb, cu brațele deschise."
+  },
+  "statuette-archangel-uriel": {
+    "summary": "Arhanghelul luminii, cu făclia ridicată și balanța în mână."
+  },
+  "statuette-archangel-metatron": {
+    "summary": "Ține în brațe Cubul lui Metatron, desenat în galben auriu."
+  },
+  "statuette-jesus-christ": {
+    "summary": "Cu brațele deschise și Inima Sfântă pe piept."
+  },
+  "statuette-themis": {
+    "summary": "Zeița greacă a dreptății, legată la ochi, cu balanță și sabie."
+  },
+  "painting": {
+    "option": "Modelul",
+    "about": {
+      "title": "Shungit, plasmă și un simbol",
+      "text": [
+        "Fiecare tablou este un cerc de 58 cm cu un simbol auriu în relief: Triskelion, Sămânța Vieții sau Copacul Vieții.",
+        "Pe lângă plasmă, în tablou este shungit, un carbon rar din rocile cele mai vechi de pe pământ, de peste 2 miliarde de ani."
+      ],
+      "image": "/photos/heads/paintings.webp",
+      "width": 1500,
+      "height": 1000,
+      "alt": "Tablourile Triskelion mov și albastru, Copacul Vieții și Sămânța Vieții pe un perete deschis"
+    },
+    "idea": {
+      "title": "Ce înseamnă simbolurile",
+      "text": [
+        "Trei semne vechi, pe care le găsești în culturi aflate la mii de kilometri una de alta."
+      ],
+      "people": [
+        {
+          "name": "Triskelion",
+          "text": "Trei spirale care pornesc din același centru. Apare gravat în piatră la Newgrange, în Irlanda, de acum aproximativ 5.000 de ani."
+        },
+        {
+          "name": "Sămânța Vieții",
+          "text": "Șapte cercuri interconectate, care pornesc dintr-un centru. Simbolizează începutul creației, unitatea și dezvoltarea vieții."
+        },
+        {
+          "name": "Copacul Vieții",
+          "text": "Trunchiul unește cerul cu pământul, iar ramurile și rădăcinile repetă, la scară mică, forma întregului."
+        }
+      ],
+      "note": "Un obiect pentru relaxare, meditație și echilibru. Nu este un dispozitiv medical."
+    },
+    "pairs": [
+      "pyramid-thor-matrix",
+      "statuette-zeus",
+      "pendant-tree-of-life",
+      "pendant-seed-of-life-rose-gold"
+    ]
+  },
+  "painting-seed-of-life-gold": {
+    "summary": "Sămânța Vieții în relief, auriu pe auriu. Tablou rotund de 58 cm, cu shungit și plasmă.",
+    "drawing": "seed-painting",
+    "measure": "58 cm",
+    "details": [
+      {
+        "label": "Formă",
+        "value": "Rotundă"
+      },
+      {
+        "label": "Conține",
+        "value": "Shungit și plasmă"
+      },
+      {
+        "label": "Simbol",
+        "value": "Sămânța Vieții"
+      },
+      {
+        "label": "Finisaj",
+        "value": "Auriu, în relief"
+      },
+      {
+        "label": "Dimensiune",
+        "value": "58 cm"
+      }
+    ]
+  },
+  "painting-triskelion-gold": {
+    "summary": "Trei spirale aurii pe fond negru. Tablou rotund de 58 cm, cu shungit și plasmă."
+  },
+  "painting-seed-of-life-brown-copper": {
+    "summary": "Sămânța Vieții în auriu, pe fond maro și cupru. Tablou rotund de 58 cm, cu shungit și plasmă.",
+    "drawing": "seed-painting",
+    "measure": "58 cm",
+    "details": [
+      {
+        "label": "Formă",
+        "value": "Rotundă"
+      },
+      {
+        "label": "Conține",
+        "value": "Shungit și plasmă"
+      },
+      {
+        "label": "Simbol",
+        "value": "Sămânța Vieții"
+      },
+      {
+        "label": "Finisaj",
+        "value": "Auriu, în relief"
+      },
+      {
+        "label": "Dimensiune",
+        "value": "58 cm"
+      }
+    ]
+  },
+  "painting-tree-of-life-green": {
+    "summary": "Copacul Vieții în auriu, pe fond verde cu pete mov. Tablou rotund de 58 cm, cu shungit și plasmă.",
+    "drawing": "tree-painting",
+    "measure": "58 cm",
+    "details": [
+      {
+        "label": "Formă",
+        "value": "Rotundă"
+      },
+      {
+        "label": "Conține",
+        "value": "Shungit și plasmă"
+      },
+      {
+        "label": "Simbol",
+        "value": "Copacul Vieții"
+      },
+      {
+        "label": "Finisaj",
+        "value": "Auriu, în relief"
+      },
+      {
+        "label": "Dimensiune",
+        "value": "58 cm"
+      }
+    ]
+  },
+  "painting-triskelion-purple-blue": {
+    "summary": "Trei spirale aurii pe fond mov și albastru. Tablou rotund de 58 cm, cu shungit și plasmă."
+  },
+  "painting-triskelion-purple-green": {
+    "summary": "Trei spirale aurii pe fond mov și verde. Tablou rotund de 58 cm, cu shungit și plasmă."
   }
 }

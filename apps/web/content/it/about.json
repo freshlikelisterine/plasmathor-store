@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "title": "Chi siamo | PlasmaThor",
+    "description": "PlasmaThor, da Bucarest: bobine Rodin, piramidi, ciondoli e altri oggetti al plasma."
+  },
+  "title": "Chi siamo",
+  "lead": "Siamo un marchio romeno, nato nel 2013, con uno showroom a Bucarest. Realizziamo oggetti con plasma, rame e cristalli, per il relax, la meditazione e l'equilibrio.",
+  "photoAlt": "La bobina Rodin T5 Aurum su fondo nero",
+  "ideas": {
+    "title": "Da dove partiamo",
+    "text": [
+      "Uniamo la tecnologia del plasma a quella dell'idrogeno, alla piramidologia e all'info-energetica.",
+      "I nostri dispositivi sono pensati per riequilibrare sul piano energetico ogni sistema vivente, in armonia con l'Universo. Li testiamo e li validiamo con la biorisonanza."
+    ],
+    "alt": "La piramide Home Silver nel fumo, illuminata da dietro"
+  },
+  "range": {
+    "title": "Che cosa facciamo",
+    "items": [
+      {
+        "collection": "rodin-coils",
+        "text": "Rame avvolto secondo il modello Rodin sopra i cristalli, con luce e app."
+      },
+      {
+        "collection": "pyramids",
+        "text": "Dalle piccole piramidi con pietre ai modelli Home e PRO."
+      },
+      {
+        "collection": "pendants",
+        "text": "Piccole bobine Rodin e simboli antichi, da portare al collo."
+      },
+      {
+        "collection": "paintings",
+        "text": "Shungite, plasma e un simbolo dorato, su un cerchio di 58 cm."
+      }
+    ]
+  },
+  "note": "I prodotti PlasmaThor sono per il benessere e le pratiche complementari. Non sono dispositivi medici."
+}

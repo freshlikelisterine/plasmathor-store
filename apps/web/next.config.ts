@@ -19,6 +19,10 @@ const config: NextConfig = {
       }
     : {
         images: { formats: ["image/avif", "image/webp"] },
+        // The admin is never shown inside another site's frame.
+        async headers() {
+          return [{ source: "/admin/:path*", headers: [{ key: "X-Frame-Options", value: "DENY" }, { key: "X-Robots-Tag", value: "noindex" }] }];
+        },
         // Temporary: which language sits at the root (RO or a picker) is still open.
         async redirects() {
           return [{ source: "/", destination: "/en", permanent: false }];

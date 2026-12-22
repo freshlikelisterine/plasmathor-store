@@ -64,6 +64,147 @@
       "pendant-magenta"
     ]
   },
+  "rodin-coil-t5-aurum": {
+    "showroom": true,
+    "summary": "Natural crystals and 24K gold leaf between copper wires, lit from within. 17 cm across, 420 programs.",
+    "mood": {
+      "image": "/photos/coils/t5-dark-angle.webp",
+      "width": 2000,
+      "height": 1333,
+      "alt": "Rodin Coil T5 Aurum seen from the side on a black background",
+      "line": "Gold, red coral and opal, held in copper."
+    },
+    "about": {
+      "title": "24K gold among crystals",
+      "text": [
+        "Between the copper wires sit tiles of opal, red coral, shungite and black tourmaline. The 24-karat gold leaf shows in the black tiles.",
+        "The coil has the torus shape of the Rodin pattern and generates variable electromagnetic fields, controlled from the Akasha Core app.",
+        "It is made for relaxation, meditation and personal balance, at home, in a practice, a yoga studio or a holistic centre."
+      ],
+      "image": "/photos/coils/t5-close.webp",
+      "width": 1500,
+      "height": 1111,
+      "alt": "Close-up of the opal, red coral and black crystal tiles with gold leaf, between copper wires"
+    },
+    "lights": {
+      "title": "420 programs, offline too",
+      "text": "In the Akasha Core app, on a phone, tablet or laptop, you choose the program and how long it runs. Once installed, the app connects straight to the coil and works without internet too. There are programs for relaxation, sleep, meditation, focus and chromotherapy, Solfeggio, Schumann and planetary frequencies, and Rife-inspired programs.",
+      "label": "The light",
+      "width": 1400,
+      "height": 933,
+      "dark": true,
+      "frames": [
+        {
+          "image": "/photos/coils/t5-light-on.webp",
+          "name": "On",
+          "led": "#a45cf5"
+        },
+        {
+          "image": "/photos/coils/t5-light-off.webp",
+          "name": "Off",
+          "led": "#4a4650"
+        }
+      ]
+    },
+    "closer": {
+      "title": "Up close",
+      "text": "The crystals show with the light on and with it off.",
+      "items": [
+        {
+          "image": "/photos/coils/t5-gold.webp",
+          "alt": "Black tile with gold leaf next to the copper wires",
+          "title": "The gold",
+          "text": "24K leaf, set in the black tiles."
+        },
+        {
+          "image": "/photos/coils/t5-coral.webp",
+          "alt": "Red coral tiles between copper wires",
+          "title": "The red coral",
+          "text": "It repeats all the way round, along the spiral."
+        },
+        {
+          "image": "/photos/coils/t5-opal.webp",
+          "alt": "The coil from the side, its pale tiles lit in blue",
+          "title": "The opal",
+          "text": "The pale tiles take on the colour of the LEDs."
+        }
+      ]
+    },
+    "details": [
+      {
+        "label": "Diameter",
+        "value": "17 cm"
+      },
+      {
+        "label": "Crystals",
+        "value": "Opal, red coral, shungite, black tourmaline"
+      },
+      {
+        "label": "Finish",
+        "value": "24K gold leaf"
+      },
+      {
+        "label": "Winding",
+        "value": "Copper wire in the Rodin pattern"
+      },
+      {
+        "label": "Light",
+        "value": "Built-in multicolour LEDs"
+      },
+      {
+        "label": "Control",
+        "value": "Akasha Core app on a phone, tablet or laptop"
+      },
+      {
+        "label": "Programs",
+        "value": "420, offline too"
+      },
+      {
+        "label": "Coil impedance",
+        "value": "8 Ω"
+      },
+      {
+        "label": "Sold separately",
+        "value": "Tripod, case, Plasma Core Vial with stand"
+      }
+    ],
+    "measure": "17 cm",
+    "idea": {
+      "title": "What each material stands for",
+      "text": [
+        "The five materials were chosen for their beauty and for the meanings they carry in energy traditions."
+      ],
+      "people": [
+        {
+          "name": "Gold leaf",
+          "text": "Sunlight, vitality and nobility."
+        },
+        {
+          "name": "Shungite",
+          "text": "Energetic protection, stability and grounding."
+        },
+        {
+          "name": "Black tourmaline",
+          "text": "Stability, protection and the connection with the Earth’s energy."
+        },
+        {
+          "name": "Red coral",
+          "text": "Vitality, courage and primordial energy."
+        },
+        {
+          "name": "Opal",
+          "text": "Inspiration, creativity and transformation."
+        }
+      ],
+      "note": "For wellness and complementary practices. It is not a medical device and does not replace medical assessment or treatment."
+    },
+    "pairs": [
+      "plasma-core-vial",
+      "rodin-tripod",
+      "rodin-case",
+      "pendant-black"
+    ]
+  },
   "rodin-pendant": {
     "summary": "A small Rodin coil to wear: copper wire wound by hand around a 44 mm torus, in ten colours.",
     "about": {
@@ -1255,5 +1396,327 @@
       "hydrogen-jug-h600",
       "hydrogen-cup-h800"
     ]
+  },
+  "pyramid-a-new-earth": {
+    "showroom": true,
+    "summary": "A beech-wood pyramid with symbols engraved on all four faces, coloured light and a stand for your water, fruit or crystals.",
+    "about": {
+      "title": "Built entirely from beech",
+      "text": [
+        "The pyramid's angles follow PlasmaThor's own resonance principle. In the base sits a signal generator. You start it with a button, and within two seconds the bioenergetic flow spreads over 500-600 m².",
+        "Inside is the King's Chamber, a space made for radionic practice. It suits a home, an office or an alternative therapy practice."
+      ],
+      "image": "/photos/pyramids/new-earth-above.webp",
+      "width": 1500,
+      "height": 1163,
+      "alt": "The A New Earth 5D pyramid from above, with the symbols engraved on its faces"
+    },
+    "closer": {
+      "title": "Up close",
+      "text": "The light, the stand and the engravings.",
+      "wide": true,
+      "items": [
+        {
+          "image": "/photos/pyramids/new-earth-light.webp",
+          "alt": "The pyramid lit green beside a phone showing the colour picker",
+          "title": "The light in the base",
+          "text": "Pick the colour on your phone, over Bluetooth, in the duCo Strip app."
+        },
+        {
+          "image": "/photos/pyramids/new-earth-fruit.webp",
+          "alt": "A plate of fruit on the stand at the tip of the pyramid",
+          "title": "The hexagonal stand",
+          "text": "It sits on the tip and holds up to 5 kg: a jug, a bowl of fruit, crystals."
+        },
+        {
+          "image": "/photos/pyramids/new-earth-faces.webp",
+          "alt": "The Triskelion and OM faces, engraved in the wood",
+          "title": "The engravings",
+          "text": "Each face has a different symbol, engraved in the wood."
+        }
+      ]
+    },
+    "details": [
+      {
+        "label": "Base",
+        "value": "30 × 30 cm"
+      },
+      {
+        "label": "Height",
+        "value": "18 cm, base included"
+      },
+      {
+        "label": "Weight",
+        "value": "2.8 kg"
+      },
+      {
+        "label": "Material",
+        "value": "Beech wood"
+      },
+      {
+        "label": "Hexagonal stand",
+        "value": "7 cm sides, holds up to 5 kg"
+      },
+      {
+        "label": "Light",
+        "value": "Coloured LEDs, from your phone"
+      },
+      {
+        "label": "App",
+        "value": "duCo Strip, Bluetooth"
+      },
+      {
+        "label": "Power",
+        "value": "220 V"
+      },
+      {
+        "label": "Coverage",
+        "value": "500-600 m²"
+      },
+      {
+        "label": "Guarantee",
+        "value": "30 years, electronics 2 years"
+      }
+    ],
+    "idea": {
+      "title": "Four faces, four symbols",
+      "text": [
+        "The pyramid carries signs from Egypt, India and ancient Europe, beside a map of the stars."
+      ],
+      "people": [
+        {
+          "name": "Ra",
+          "text": "The sun, with the name of the Egyptian god of light at its centre."
+        },
+        {
+          "name": "OM",
+          "text": "The sacred sound of India, spoken at the start of meditation."
+        },
+        {
+          "name": "Triskelion",
+          "text": "Three spirals from one centre."
+        },
+        {
+          "name": "Centaurus",
+          "text": "The constellation of Alpha Centauri, the nearest star system, beside the Southern Cross."
+        }
+      ],
+      "note": "For wellness and complementary practices. It is not a medical device."
+    },
+    "pairs": [
+      "pyramid-thor-amethyst",
+      "painting-triskelion-gold",
+      "statuette-ra",
+      "pendant-tree-of-life"
+    ]
+  },
+  "statuette": {
+    "option": "Statuette",
+    "choices": {
+      "title": "Choose your statuette",
+      "text": "Nine figures, from 23 to 43 cm. All of them carry PlasmaThor plasma.",
+      "items": {
+        "statuette-archangel-michael": {
+          "made": "43 cm",
+          "text": "Leader of the heavenly host. Wings spread, cross raised, golden shield."
+        },
+        "statuette-zeus": {
+          "made": "40 cm",
+          "text": "The Greek god of sky and storm, with a golden thunderbolt in his hand."
+        },
+        "statuette-anubis": {
+          "made": "30 cm",
+          "text": "The jackal-headed Egyptian god, in blue, with his staff and the key of life."
+        },
+        "statuette-ra": {
+          "made": "27 cm",
+          "text": "The Egyptian sun god, falcon-headed, with the sun disc above."
+        },
+        "statuette-virgin-mary": {
+          "made": "25 cm",
+          "text": "In a turquoise cloak over white, with open arms."
+        },
+        "statuette-archangel-uriel": {
+          "made": "25 cm",
+          "text": "The archangel of light, with a raised torch and a set of scales."
+        },
+        "statuette-archangel-metatron": {
+          "made": "25 cm",
+          "text": "Holding Metatron's Cube, drawn in golden yellow."
+        },
+        "statuette-jesus-christ": {
+          "made": "24 cm",
+          "text": "With open arms and the Sacred Heart on his chest."
+        },
+        "statuette-themis": {
+          "made": "23 cm",
+          "text": "The Greek goddess of justice, blindfolded, with scales and sword."
+        }
+      }
+    },
+    "pairs": [
+      "pyramid-thor-amethyst",
+      "painting-triskelion-purple-blue",
+      "pendant-magenta",
+      "pyramid-thor-black-tourmaline"
+    ]
+  },
+  "statuette-archangel-michael": {
+    "summary": "Leader of the heavenly host. Wings spread, cross raised, golden shield."
+  },
+  "statuette-zeus": {
+    "summary": "The Greek god of sky and storm, with a golden thunderbolt in his hand."
+  },
+  "statuette-anubis": {
+    "summary": "The jackal-headed Egyptian god, in blue, with his staff and the key of life."
+  },
+  "statuette-ra": {
+    "summary": "The Egyptian sun god, falcon-headed, with the sun disc above."
+  },
+  "statuette-virgin-mary": {
+    "summary": "In a turquoise cloak over white, with open arms."
+  },
+  "statuette-archangel-uriel": {
+    "summary": "The archangel of light, with a raised torch and a set of scales."
+  },
+  "statuette-archangel-metatron": {
+    "summary": "Holding Metatron's Cube, drawn in golden yellow."
+  },
+  "statuette-jesus-christ": {
+    "summary": "With open arms and the Sacred Heart on his chest."
+  },
+  "statuette-themis": {
+    "summary": "The Greek goddess of justice, blindfolded, with scales and sword."
+  },
+  "painting": {
+    "option": "Design",
+    "about": {
+      "title": "Shungite, plasma and a symbol",
+      "text": [
+        "Each painting is a 58 cm circle with a golden symbol in relief: the Triskelion, the Seed of Life or the Tree of Life.",
+        "Besides plasma, the painting holds shungite, a rare carbon from some of the oldest rocks on earth, over 2 billion years old."
+      ],
+      "image": "/photos/heads/paintings.webp",
+      "width": 1500,
+      "height": 1000,
+      "alt": "The purple and blue Triskelion, Tree of Life and Seed of Life paintings on a pale wall"
+    },
+    "idea": {
+      "title": "What the symbols mean",
+      "text": [
+        "Three old signs, found in cultures thousands of kilometres apart."
+      ],
+      "people": [
+        {
+          "name": "Triskelion",
+          "text": "Three spirals from one centre. It is carved in stone at Newgrange, in Ireland, from about 5,000 years ago."
+        },
+        {
+          "name": "Seed of Life",
+          "text": "Seven interlocking circles that grow from one centre. It stands for the beginning of creation, unity and the growth of life."
+        },
+        {
+          "name": "Tree of Life",
+          "text": "The trunk joins sky and earth; the branches and roots repeat, on a small scale, the shape of the whole."
+        }
+      ],
+      "note": "An object for relaxation, meditation and balance. It is not a medical device."
+    },
+    "pairs": [
+      "pyramid-thor-matrix",
+      "statuette-zeus",
+      "pendant-tree-of-life",
+      "pendant-seed-of-life-rose-gold"
+    ]
+  },
+  "painting-seed-of-life-gold": {
+    "summary": "The Seed of Life in relief, gold on gold. A round painting, 58 cm, with shungite and plasma.",
+    "drawing": "seed-painting",
+    "measure": "58 cm",
+    "details": [
+      {
+        "label": "Shape",
+        "value": "Round"
+      },
+      {
+        "label": "Contains",
+        "value": "Shungite and plasma"
+      },
+      {
+        "label": "Symbol",
+        "value": "Seed of Life"
+      },
+      {
+        "label": "Finish",
+        "value": "Golden, in relief"
+      },
+      {
+        "label": "Size",
+        "value": "58 cm"
+      }
+    ]
+  },
+  "painting-triskelion-gold": {
+    "summary": "Three golden spirals on black. A round painting, 58 cm, with shungite and plasma."
+  },
+  "painting-seed-of-life-brown-copper": {
+    "summary": "The Seed of Life in gold, on brown and copper. A round painting, 58 cm, with shungite and plasma.",
+    "drawing": "seed-painting",
+    "measure": "58 cm",
+    "details": [
+      {
+        "label": "Shape",
+        "value": "Round"
+      },
+      {
+        "label": "Contains",
+        "value": "Shungite and plasma"
+      },
+      {
+        "label": "Symbol",
+        "value": "Seed of Life"
+      },
+      {
+        "label": "Finish",
+        "value": "Golden, in relief"
+      },
+      {
+        "label": "Size",
+        "value": "58 cm"
+      }
+    ]
+  },
+  "painting-tree-of-life-green": {
+    "summary": "The Tree of Life in gold, on green with touches of purple. A round painting, 58 cm, with shungite and plasma.",
+    "drawing": "tree-painting",
+    "measure": "58 cm",
+    "details": [
+      {
+        "label": "Shape",
+        "value": "Round"
+      },
+      {
+        "label": "Contains",
+        "value": "Shungite and plasma"
+      },
+      {
+        "label": "Symbol",
+        "value": "Tree of Life"
+      },
+      {
+        "label": "Finish",
+        "value": "Golden, in relief"
+      },
+      {
+        "label": "Size",
+        "value": "58 cm"
+      }
+    ]
+  },
+  "painting-triskelion-purple-blue": {
+    "summary": "Three golden spirals on purple and blue. A round painting, 58 cm, with shungite and plasma."
+  },
+  "painting-triskelion-purple-green": {
+    "summary": "Three golden spirals on purple and green. A round painting, 58 cm, with shungite and plasma."
   }
 }

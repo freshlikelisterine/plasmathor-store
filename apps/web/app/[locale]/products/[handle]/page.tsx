@@ -169,7 +169,7 @@ export default async function ProductPage({ params }: Props) {
             </h2>
             {story.choices.text && <p className={s.lead}>{story.choices.text}</p>}
           </div>
-          <ul className={s.choiceList}>
+          <ul className={`${s.choiceList} ${story.choices.items.length % 4 === 1 ? s.byThree : ""}`}>
             {story.choices.items.map((c) => {
               const here = c.handle === p.handle;
               const body = (
@@ -417,7 +417,7 @@ export default async function ProductPage({ params }: Props) {
               </p>
             ))}
           </div>
-          <ul className={s.people}>
+          <ul className={`${s.people} ${story.idea.people.length === 4 ? s.byTwo : ""}`}>
             {story.idea.people.map((person) => (
               <li key={person.name} className={s.person}>
                 <h3 className={s.personName}>{person.name}</h3>

@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { isLocale } from "@/lib/i18n";
-import { getHome, getLights, getProducts, getShopText, getStagePendants } from "@/lib/content";
+import { getHome, getLights, getProducts, getShopText, getStagePendants, getWall } from "@/lib/content";
 import { formatLei } from "@/lib/format";
 import { SwipeRow } from "@/components/SwipeRow";
 import { CoilShow } from "@/components/CoilShow";
@@ -11,6 +11,7 @@ import { Arrow, Chat } from "@/components/Icons";
 import { ProductCard } from "@/components/ProductCard";
 import { ServiceStrip } from "@/components/ServiceStrip";
 import { CategoryTiles } from "@/components/CategoryTiles";
+import { PaintingWall } from "@/components/PaintingWall";
 import { PendantStage } from "@/components/PendantStage";
 import { RoomLight } from "@/components/RoomLight";
 import { ScrollGlow } from "@/components/ScrollGlow";
@@ -28,7 +29,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function Home({ params }: Props) {
   const { locale } = await params;
   if (!isLocale(locale)) notFound();
-  const { hero, pendants, room, feature, handmade, rows, showroom, service } = await getHome(locale);
+  const { hero, pendants, room, feature, handmade, places, wall, rows, showroom, service } = await getHome(locale);
   const shop = await getShopText(locale);
   const productRows = await Promise.all(
     rows.map(async (row) => ({
@@ -41,6 +42,8 @@ export default async function Home({ params }: Props) {
   const laterRows = productRows.slice(1);
   const roomAt = laterRows.findIndex((row) => row.products.some((h) => h.startsWith("pyramid-")));
   const stagePendants = await getStagePendants(locale, pendants.products);
+  const paintings = await getWall(locale, wall.products);
+  const placeProducts = await getProducts(locale, places.items.map((p) => p.cheapest));
   const [roomProduct] = await getProducts(locale, [room.product]);
   const roomLights = await getLights(locale, room.product);
   // The lit room: dark, right after the row that sells its pyramid.
@@ -185,11 +188,37 @@ export default async function Home({ params }: Props) {
         </SwipeRow>
       </section>
 
-      {/* The other product rows, alternating from white after the handmade tint. The dark lit room follows the pyramids;
-          the rows after it start on tint again, so the last one leads into the white showroom. */}
+      {/* Where a piece goes: worn, at home, in a practice. Three photos, each the way into its category. */}
+      <section className={s.row} data-glow aria-labelledby="places-title">
+        <div className={s.rowHead}>
+          <h2 id="places-title" className={s.rowTitle}>
+            {places.title}
+          </h2>
+        </div>
+        <SwipeRow className={s.places}>
+          {places.items.map((p, i) => (
+            <li key={p.href}>
+              <Link href={p.href} className={s.place}>
+                <Image src={p.image} alt={p.alt} width={1500} height={1000} sizes="(max-width: 899px) 80vw, 30vw" className={s.placeImg} />
+                <h3 className={s.placeTitle}>{p.title}</h3>
+                <p className={s.handItemText}>{p.text}</p>
+                <span className={s.placePrice}>
+                  {shop.from.replace("{price}", formatLei(placeProducts[i].price, locale))}
+                  <Arrow />
+                </span>
+              </Link>
+            </li>
+          ))}
+        </SwipeRow>
+      </section>
+
+      {/* The other product rows, alternating from tint after the white places. The dark lit room follows the pyramids;
+          the rows after it start on tint again, so the last one leads into the white showroom. The paintings hang
+          between the statuettes and grounding. */}
       {laterRows.flatMap((row, i) => {
-        const band = productRow(row, i + 1, i <= roomAt ? i % 2 === 1 : (i - roomAt) % 2 === 1);
-        return i === roomAt ? [band, roomBand] : [band];
+        const band = productRow(row, i + 1, i <= roomAt ? i % 2 === 0 : (i - roomAt) % 2 === 1);
+        if (i === roomAt) return [band, roomBand];
+        return i === laterRows.length - 2 ? [band, <PaintingWall key="wall" t={wall} paintings={paintings} />] : [band];
       })}
 
       {/* Showroom: seeing the lit coil in person is what sells a 9,000-lei object. Photo = placeholder until the

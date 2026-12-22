@@ -64,6 +64,147 @@
       "pendant-magenta"
     ]
   },
+  "rodin-coil-t5-aurum": {
+    "showroom": true,
+    "summary": "Cristalli naturali e foglia d’oro 24K tra fili di rame, illuminati dall’interno. 17 cm di diametro, 420 programmi.",
+    "mood": {
+      "image": "/photos/coils/t5-dark-angle.webp",
+      "width": 2000,
+      "height": 1333,
+      "alt": "Bobina Rodin T5 Aurum vista di lato su sfondo nero",
+      "line": "Oro, corallo rosso e opale, racchiusi nel rame."
+    },
+    "about": {
+      "title": "Oro 24K tra i cristalli",
+      "text": [
+        "Tra i fili di rame ci sono tessere di opale, corallo rosso, shungite e tormalina nera. La foglia d’oro a 24 carati si vede nelle tessere nere.",
+        "La bobina ha la forma toroidale dello schema Rodin e genera campi elettromagnetici variabili, controllati dall’app Akasha Core.",
+        "È pensata per il relax, la meditazione e l’equilibrio personale, a casa, in uno studio, in una sala yoga o in un centro olistico."
+      ],
+      "image": "/photos/coils/t5-close.webp",
+      "width": 1500,
+      "height": 1111,
+      "alt": "Primo piano delle tessere di opale, corallo rosso e cristalli neri con foglia d’oro, tra fili di rame"
+    },
+    "lights": {
+      "title": "420 programmi, anche senza internet",
+      "text": "Nell’app Akasha Core, su telefono, tablet o laptop, scegli il programma e la durata. Una volta installata, l’app si collega direttamente alla bobina e funziona anche senza internet. Trovi programmi per relax, sonno, meditazione, concentrazione e cromoterapia, frequenze Solfeggio, Schumann e planetarie e programmi ispirati a Rife.",
+      "label": "La luce",
+      "width": 1400,
+      "height": 933,
+      "dark": true,
+      "frames": [
+        {
+          "image": "/photos/coils/t5-light-on.webp",
+          "name": "Accesa",
+          "led": "#a45cf5"
+        },
+        {
+          "image": "/photos/coils/t5-light-off.webp",
+          "name": "Spenta",
+          "led": "#4a4650"
+        }
+      ]
+    },
+    "closer": {
+      "title": "Da vicino",
+      "text": "I cristalli si vedono con la luce accesa e con la luce spenta.",
+      "items": [
+        {
+          "image": "/photos/coils/t5-gold.webp",
+          "alt": "Tessera nera con foglia d’oro accanto ai fili di rame",
+          "title": "L’oro",
+          "text": "Foglia 24K, racchiusa nelle tessere nere."
+        },
+        {
+          "image": "/photos/coils/t5-coral.webp",
+          "alt": "Tessere di corallo rosso tra fili di rame",
+          "title": "Il corallo rosso",
+          "text": "Si ripete tutto intorno, lungo la spirale."
+        },
+        {
+          "image": "/photos/coils/t5-opal.webp",
+          "alt": "La bobina di profilo, con le tessere chiare illuminate di blu",
+          "title": "L’opale",
+          "text": "Le tessere chiare prendono il colore dei LED."
+        }
+      ]
+    },
+    "details": [
+      {
+        "label": "Diametro",
+        "value": "17 cm"
+      },
+      {
+        "label": "Cristalli",
+        "value": "Opale, corallo rosso, shungite, tormalina nera"
+      },
+      {
+        "label": "Finitura",
+        "value": "Foglia d’oro 24K"
+      },
+      {
+        "label": "Avvolgimento",
+        "value": "Filo di rame secondo lo schema Rodin"
+      },
+      {
+        "label": "Luce",
+        "value": "LED multicolore integrati"
+      },
+      {
+        "label": "Controllo",
+        "value": "App Akasha Core su telefono, tablet o laptop"
+      },
+      {
+        "label": "Programmi",
+        "value": "420, anche senza internet"
+      },
+      {
+        "label": "Impedenza della bobina",
+        "value": "8 Ω"
+      },
+      {
+        "label": "Venduti a parte",
+        "value": "Treppiede, valigetta, Plasma Core Vial con supporto"
+      }
+    ],
+    "measure": "17 cm",
+    "idea": {
+      "title": "Che cosa simboleggia ogni materiale",
+      "text": [
+        "I cinque materiali sono stati scelti per la loro bellezza e per i significati che hanno nelle tradizioni energetiche."
+      ],
+      "people": [
+        {
+          "name": "Foglia d’oro",
+          "text": "La luce del sole, la vitalità e la nobiltà."
+        },
+        {
+          "name": "Shungite",
+          "text": "La protezione energetica, la stabilità e il radicamento."
+        },
+        {
+          "name": "Tormalina nera",
+          "text": "La stabilità, la protezione e il legame con l’energia della Terra."
+        },
+        {
+          "name": "Corallo rosso",
+          "text": "La vitalità, il coraggio e l’energia primordiale."
+        },
+        {
+          "name": "Opale",
+          "text": "L’ispirazione, la creatività e la trasformazione."
+        }
+      ],
+      "note": "Per il benessere e le pratiche complementari. Non è un dispositivo medico e non sostituisce la valutazione o le cure mediche."
+    },
+    "pairs": [
+      "plasma-core-vial",
+      "rodin-tripod",
+      "rodin-case",
+      "pendant-black"
+    ]
+  },
   "rodin-pendant": {
     "summary": "Una piccola bobina Rodin da indossare: filo di rame avvolto a mano su un toro di 44 mm, in dieci colori.",
     "about": {
@@ -1255,5 +1396,327 @@
       "hydrogen-jug-h600",
       "hydrogen-cup-h800"
     ]
+  },
+  "pyramid-a-new-earth": {
+    "showroom": true,
+    "summary": "Una piramide in legno di faggio, con simboli incisi su tutte e quattro le facce, luce colorata e un supporto per acqua, frutta o cristalli.",
+    "about": {
+      "title": "Costruita interamente in faggio",
+      "text": [
+        "Gli angoli della piramide seguono il principio di risonanza ideato da PlasmaThor. Nella base c'è un generatore di segnale. Si accende con un pulsante e in due secondi il flusso bioenergetico si diffonde su 500-600 m².",
+        "All'interno si trova la Camera del Re, uno spazio pensato per la pratica radionica. È adatta alla casa, all'ufficio e agli studi di terapie alternative."
+      ],
+      "image": "/photos/pyramids/new-earth-above.webp",
+      "width": 1500,
+      "height": 1163,
+      "alt": "La piramide A New Earth 5D vista dall'alto, con i simboli incisi sulle facce"
+    },
+    "closer": {
+      "title": "Da vicino",
+      "text": "La luce, il supporto e le incisioni.",
+      "wide": true,
+      "items": [
+        {
+          "image": "/photos/pyramids/new-earth-light.webp",
+          "alt": "La piramide illuminata di verde accanto a un telefono con la scelta dei colori",
+          "title": "La luce nella base",
+          "text": "Scegli il colore dal telefono, via Bluetooth, con l'app duCo Strip."
+        },
+        {
+          "image": "/photos/pyramids/new-earth-fruit.webp",
+          "alt": "Un piatto di frutta sul supporto in cima alla piramide",
+          "title": "Il supporto esagonale",
+          "text": "Sta sulla punta e regge fino a 5 kg: una caraffa, una ciotola di frutta, cristalli."
+        },
+        {
+          "image": "/photos/pyramids/new-earth-faces.webp",
+          "alt": "Le facce con il Triskelion e OM, incise nel legno",
+          "title": "Le incisioni",
+          "text": "Ogni faccia ha un simbolo diverso, inciso nel legno."
+        }
+      ]
+    },
+    "details": [
+      {
+        "label": "Base",
+        "value": "30 × 30 cm"
+      },
+      {
+        "label": "Altezza",
+        "value": "18 cm, base inclusa"
+      },
+      {
+        "label": "Peso",
+        "value": "2,8 kg"
+      },
+      {
+        "label": "Materiale",
+        "value": "Legno di faggio"
+      },
+      {
+        "label": "Supporto esagonale",
+        "value": "Lato di 7 cm, regge fino a 5 kg"
+      },
+      {
+        "label": "Luce",
+        "value": "LED colorati, dal telefono"
+      },
+      {
+        "label": "App",
+        "value": "duCo Strip, Bluetooth"
+      },
+      {
+        "label": "Alimentazione",
+        "value": "220 V"
+      },
+      {
+        "label": "Copertura",
+        "value": "500-600 m²"
+      },
+      {
+        "label": "Garanzia",
+        "value": "30 anni, elettronica 2 anni"
+      }
+    ],
+    "idea": {
+      "title": "Quattro facce, quattro simboli",
+      "text": [
+        "La piramide porta segni dell'Egitto, dell'India e dell'Europa antica, accanto a una mappa delle stelle."
+      ],
+      "people": [
+        {
+          "name": "Ra",
+          "text": "Il sole, con al centro il nome del dio egizio della luce."
+        },
+        {
+          "name": "OM",
+          "text": "Il suono sacro dell'India, pronunciato all'inizio della meditazione."
+        },
+        {
+          "name": "Triskelion",
+          "text": "Tre spirali che partono dallo stesso centro."
+        },
+        {
+          "name": "Centauro",
+          "text": "La costellazione di Alfa Centauri, il sistema stellare più vicino, accanto alla Croce del Sud."
+        }
+      ],
+      "note": "Per il benessere e le pratiche complementari. Non è un dispositivo medico."
+    },
+    "pairs": [
+      "pyramid-thor-amethyst",
+      "painting-triskelion-gold",
+      "statuette-ra",
+      "pendant-tree-of-life"
+    ]
+  },
+  "statuette": {
+    "option": "Statuetta",
+    "choices": {
+      "title": "Scegli la tua statuetta",
+      "text": "Nove figure, da 23 a 43 cm. Tutte contengono plasma PlasmaThor.",
+      "items": {
+        "statuette-archangel-michael": {
+          "made": "43 cm",
+          "text": "Il capo delle schiere celesti, con le ali spiegate, la croce alzata e lo scudo dorato."
+        },
+        "statuette-zeus": {
+          "made": "40 cm",
+          "text": "Il dio greco del cielo e della tempesta, con il fulmine dorato in mano."
+        },
+        "statuette-anubis": {
+          "made": "30 cm",
+          "text": "Il dio egizio dalla testa di sciacallo, in blu, con il bastone e la chiave della vita."
+        },
+        "statuette-ra": {
+          "made": "27 cm",
+          "text": "Il dio egizio del sole, con la testa di falco e il disco solare."
+        },
+        "statuette-virgin-mary": {
+          "made": "25 cm",
+          "text": "Con il manto turchese sulla veste bianca e le braccia aperte."
+        },
+        "statuette-archangel-uriel": {
+          "made": "25 cm",
+          "text": "L'arcangelo della luce, con la fiaccola alzata e la bilancia."
+        },
+        "statuette-archangel-metatron": {
+          "made": "25 cm",
+          "text": "Tiene tra le mani il Cubo di Metatron, in giallo dorato."
+        },
+        "statuette-jesus-christ": {
+          "made": "24 cm",
+          "text": "Con le braccia aperte e il Sacro Cuore sul petto."
+        },
+        "statuette-themis": {
+          "made": "23 cm",
+          "text": "La dea greca della giustizia, bendata, con bilancia e spada."
+        }
+      }
+    },
+    "pairs": [
+      "pyramid-thor-amethyst",
+      "painting-triskelion-purple-blue",
+      "pendant-magenta",
+      "pyramid-thor-black-tourmaline"
+    ]
+  },
+  "statuette-archangel-michael": {
+    "summary": "Il capo delle schiere celesti, con le ali spiegate, la croce alzata e lo scudo dorato."
+  },
+  "statuette-zeus": {
+    "summary": "Il dio greco del cielo e della tempesta, con il fulmine dorato in mano."
+  },
+  "statuette-anubis": {
+    "summary": "Il dio egizio dalla testa di sciacallo, in blu, con il bastone e la chiave della vita."
+  },
+  "statuette-ra": {
+    "summary": "Il dio egizio del sole, con la testa di falco e il disco solare."
+  },
+  "statuette-virgin-mary": {
+    "summary": "Con il manto turchese sulla veste bianca e le braccia aperte."
+  },
+  "statuette-archangel-uriel": {
+    "summary": "L'arcangelo della luce, con la fiaccola alzata e la bilancia."
+  },
+  "statuette-archangel-metatron": {
+    "summary": "Tiene tra le mani il Cubo di Metatron, in giallo dorato."
+  },
+  "statuette-jesus-christ": {
+    "summary": "Con le braccia aperte e il Sacro Cuore sul petto."
+  },
+  "statuette-themis": {
+    "summary": "La dea greca della giustizia, bendata, con bilancia e spada."
+  },
+  "painting": {
+    "option": "Modello",
+    "about": {
+      "title": "Shungite, plasma e un simbolo",
+      "text": [
+        "Ogni quadro è un cerchio di 58 cm con un simbolo dorato in rilievo: il Triskelion, il Seme della Vita o l'Albero della Vita.",
+        "Oltre al plasma, il quadro contiene shungite, un carbonio raro che viene da alcune delle rocce più antiche della terra, di oltre 2 miliardi di anni."
+      ],
+      "image": "/photos/heads/paintings.webp",
+      "width": 1500,
+      "height": 1000,
+      "alt": "I quadri Triskelion viola e blu, Albero della Vita e Seme della Vita su una parete chiara"
+    },
+    "idea": {
+      "title": "Che cosa significano i simboli",
+      "text": [
+        "Tre segni antichi, presenti in culture lontane migliaia di chilometri."
+      ],
+      "people": [
+        {
+          "name": "Triskelion",
+          "text": "Tre spirali che partono dallo stesso centro. È inciso nella pietra a Newgrange, in Irlanda, da circa 5.000 anni."
+        },
+        {
+          "name": "Seme della Vita",
+          "text": "Sette cerchi intrecciati che crescono da un centro. Simboleggia l'inizio della creazione, l'unità e lo sviluppo della vita."
+        },
+        {
+          "name": "Albero della Vita",
+          "text": "Il tronco unisce cielo e terra; rami e radici ripetono, in piccolo, la forma del tutto."
+        }
+      ],
+      "note": "Un oggetto per il relax, la meditazione e l'equilibrio. Non è un dispositivo medico."
+    },
+    "pairs": [
+      "pyramid-thor-matrix",
+      "statuette-zeus",
+      "pendant-tree-of-life",
+      "pendant-seed-of-life-rose-gold"
+    ]
+  },
+  "painting-seed-of-life-gold": {
+    "summary": "Il Seme della Vita in rilievo, oro su oro. Quadro rotondo di 58 cm, con shungite e plasma.",
+    "drawing": "seed-painting",
+    "measure": "58 cm",
+    "details": [
+      {
+        "label": "Forma",
+        "value": "Rotonda"
+      },
+      {
+        "label": "Contiene",
+        "value": "Shungite e plasma"
+      },
+      {
+        "label": "Simbolo",
+        "value": "Seme della Vita"
+      },
+      {
+        "label": "Finitura",
+        "value": "Dorato, in rilievo"
+      },
+      {
+        "label": "Dimensione",
+        "value": "58 cm"
+      }
+    ]
+  },
+  "painting-triskelion-gold": {
+    "summary": "Tre spirali dorate su fondo nero. Quadro rotondo di 58 cm, con shungite e plasma."
+  },
+  "painting-seed-of-life-brown-copper": {
+    "summary": "Il Seme della Vita in oro, su fondo marrone e rame. Quadro rotondo di 58 cm, con shungite e plasma.",
+    "drawing": "seed-painting",
+    "measure": "58 cm",
+    "details": [
+      {
+        "label": "Forma",
+        "value": "Rotonda"
+      },
+      {
+        "label": "Contiene",
+        "value": "Shungite e plasma"
+      },
+      {
+        "label": "Simbolo",
+        "value": "Seme della Vita"
+      },
+      {
+        "label": "Finitura",
+        "value": "Dorato, in rilievo"
+      },
+      {
+        "label": "Dimensione",
+        "value": "58 cm"
+      }
+    ]
+  },
+  "painting-tree-of-life-green": {
+    "summary": "L'Albero della Vita in oro, su fondo verde con tocchi di viola. Quadro rotondo di 58 cm, con shungite e plasma.",
+    "drawing": "tree-painting",
+    "measure": "58 cm",
+    "details": [
+      {
+        "label": "Forma",
+        "value": "Rotonda"
+      },
+      {
+        "label": "Contiene",
+        "value": "Shungite e plasma"
+      },
+      {
+        "label": "Simbolo",
+        "value": "Albero della Vita"
+      },
+      {
+        "label": "Finitura",
+        "value": "Dorato, in rilievo"
+      },
+      {
+        "label": "Dimensione",
+        "value": "58 cm"
+      }
+    ]
+  },
+  "painting-triskelion-purple-blue": {
+    "summary": "Tre spirali dorate su fondo viola e blu. Quadro rotondo di 58 cm, con shungite e plasma."
+  },
+  "painting-triskelion-purple-green": {
+    "summary": "Tre spirali dorate su fondo viola e verde. Quadro rotondo di 58 cm, con shungite e plasma."
   }
 }

@@ -101,6 +101,48 @@
       "alt": "Il banco del laboratorio con piramidi, la Rodin Coil T6 e ciondoli finiti"
     }
   },
+  "places": {
+    "title": "Dove lo metti?",
+    "items": [
+      {
+        "title": "Addosso",
+        "text": "Ciondoli Rodin, avvolti a mano con filo di rame.",
+        "image": "/photos/pendants/rodin-pendants-all-colours.webp",
+        "alt": "Dieci ciondoli Rodin colorati su fondo bianco",
+        "href": "/it/collections/ciondoli",
+        "cheapest": "pendant-magenta"
+      },
+      {
+        "title": "Sulla scrivania o sul comodino",
+        "text": "Piramidi Thor con plasma, pirite e una pietra a scelta.",
+        "image": "/photos/pyramids/pyramid-thor-amethyst-1.webp",
+        "alt": "La piramide Thor con ametista",
+        "href": "/it/collections/piramidi-al-plasma",
+        "cheapest": "pyramid-thor-matrix"
+      },
+      {
+        "title": "In studio o nella sala yoga",
+        "text": "Bobine Rodin illuminate, con centinaia di programmi nell'app.",
+        "image": "/photos/coils/t5-dark-angle.webp",
+        "alt": "La bobina Rodin T5 Aurum su fondo nero",
+        "href": "/it/collections/bobine-rodin",
+        "cheapest": "rodin-coil-t5-aurum"
+      }
+    ]
+  },
+  "wall": {
+    "title": "Quadri con shungite",
+    "text": "Rotondi, di 58 cm, con plasma e un simbolo dorato in rilievo.",
+    "cta": "Vedi i quadri",
+    "href": "/it/collections/quadri",
+    "products": [
+      "painting-triskelion-purple-blue",
+      "painting-tree-of-life-green",
+      "painting-seed-of-life-brown-copper",
+      "painting-triskelion-gold",
+      "painting-triskelion-purple-green"
+    ]
+  },
   "pendants": {
     "title": "Che colore indossi?",
     "text": "Una piccola bobina Rodin da indossare: filo di rame avvolto a mano su un toro di 44 mm.",
