@@ -7,7 +7,9 @@
     "start": "next start",
     "typecheck": "tsc --noEmit",
     "db:setup": "node --env-file-if-exists=.env.local scripts/db-setup.mjs",
-    "admin:password": "node scripts/admin-password.mjs"
+    "admin:password": "node scripts/admin-password.mjs",
+    "sample-data": "node --env-file-if-exists=.env.local scripts/sample-data.mjs",
+    "admin:demo": "node --env-file-if-exists=.env.local scripts/admin-demo.mjs"
   },
   "dependencies": {
     "next": "16.4.6",

@@ -3,7 +3,10 @@ import type { NextConfig } from "next";
 // GITHUB_PAGES=true builds a static copy for the online preview at
 // https://freshlikelisterine.github.io/plasmathor-store/
 const pages = process.env.GITHUB_PAGES === "true";
-const basePath = pages ? "/plasmathor-store" : "";
+// ADMIN_DEMO=true builds the admin at the same address, to be saved as files (npm run admin:demo).
+const demo = process.env.ADMIN_DEMO === "true";
+const basePath = pages || demo ? "/plasmathor-store" : "";
+const images: NextConfig["images"] = { loader: "custom", loaderFile: "./lib/image-loader.ts" };
 
 const config: NextConfig = {
   poweredByHeader: false,
@@ -15,8 +18,10 @@ const config: NextConfig = {
         output: "export",
         basePath,
         trailingSlash: true,
-        images: { loader: "custom", loaderFile: "./lib/image-loader.ts" },
+        images,
       }
+    : demo
+    ? { basePath, assetPrefix: `${basePath}/admin`, distDir: ".next/demo", images }
     : {
         images: { formats: ["image/avif", "image/webp"] },
         // The admin is never shown inside another site's frame.
