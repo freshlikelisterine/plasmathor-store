@@ -1,3 +1,5 @@
+import { salePrice, type ProductState, type Sale } from "./sale";
+import { productStates } from "./server/products";
 import { formatLei } from "./format";
 import { drawings, type DrawingKind } from "@/components/Drawing";
 import type { Locale } from "./i18n";
@@ -81,12 +83,13 @@ export async function getHome(locale: Locale): Promise<HomeContent> {
   return (await home[locale]()).default;
 }
 
-// Products: one shared file with prices, photos and a category, names per language. The CMS replaces it later.
+// Products: one shared file with prices, photos and a category, names per language. Price and availability can be changed in the admin.
 // `from`: the price is the lowest of several options. `soldOut`: none of its options can be ordered.
 export type Product = {
   handle: string;
   name: string;
   price: number;
+  oldPrice?: number; // before a reduction
   image: string;
   size: number;
   from?: boolean;
@@ -108,6 +111,14 @@ type CatalogEntry = {
   stage?: { image: string; ground: string; tone: string }; // home page: the cut-out photo, the ground behind it, its name's colour on it
   tone?: string; // its main colour (CSS), for highlights that take the piece's own colour
   name: Record<Locale, string>;
+  // Not in the file: set in the admin.
+  filePrice?: number;
+  normalPrice?: number;
+  oldPrice?: number; // crossed out in the store while the product is reduced
+  sale?: Sale;
+  markedSoldOut?: boolean;
+  stock?: number;
+  hidden?: boolean;
 };
 
 // Choices that do not change the price (size, plasma): one row of pills each on the product page.
@@ -147,9 +158,72 @@ async function optionSets(locale: Locale): Promise<Record<string, OptionGroup[]>
   );
 }
 
-async function catalog(): Promise<[string, CatalogEntry][]> {
+// What is asked now, the normal price, and the old price to cross out while it is reduced.
+function prices(file: number, st: ProductState): Pick<CatalogEntry, "price" | "normalPrice" | "oldPrice" | "sale"> {
+  const normalPrice = st.price_bani === null ? file : st.price_bani / 100;
+  if (!st.sale_kind || !st.sale_value) return { price: normalPrice, normalPrice };
+  const sale = { kind: st.sale_kind, value: st.sale_value };
+  const price = salePrice(normalPrice, sale);
+  const was = (st.sale_was_bani ?? 0) / 100;
+  return { price, normalPrice, sale, ...(was > price ? { oldPrice: was } : {}) };
+}
+
+// The file, with what the admin has changed laid over it: price, stock, sold out, hidden.
+async function everyProduct(): Promise<[string, CatalogEntry][]> {
   const { products } = (await import("@/content/catalog.json")).default as { products: Record<string, CatalogEntry> };
-  return Object.entries(products);
+  const states = await productStates();
+  return Object.entries(products).map(([handle, p]) => {
+    const st = states[handle];
+    if (!st) return [handle, p];
+    return [
+      handle,
+      {
+        ...p,
+        ...prices(p.price, st),
+        filePrice: p.price,
+        ...(st.sold_out || (st.stock !== null && st.stock <= 0) ? { soldOut: true, markedSoldOut: st.sold_out } : {}),
+        ...(st.stock !== null ? { stock: st.stock } : {}),
+        ...(st.hidden ? { hidden: true } : {}),
+      },
+    ];
+  });
+}
+
+// The products on sale or sold out; the store never shows a hidden one.
+async function catalog(): Promise<[string, CatalogEntry][]> {
+  return (await everyProduct()).filter(([, p]) => !p.hidden);
+}
+
+// Every product with its category, hidden ones too, in menu order: for the admin.
+export type ShopProduct = Product & {
+  category: string;
+  categoryName: string;
+  family?: string;
+  filePrice: number;
+  normalPrice: number;
+  sale: Sale | null;
+  hidden: boolean;
+  markedSoldOut: boolean; // by hand, not because the stock ran out
+  stock: number | null;
+};
+export async function getShopProducts(locale: Locale): Promise<ShopProduct[]> {
+  const [entries, defs, text] = await Promise.all([everyProduct(), collectionDefs(), getShopText(locale)]);
+  return defs.flatMap(({ id }) =>
+    entries
+      .filter(([, p]) => p.category === id)
+      .map(([handle, p]) => ({
+        ...toProduct(locale, handle, p),
+        category: id,
+        categoryName: text.collections[id]?.title ?? id,
+        ...(p.family ? { family: p.family } : {}),
+        filePrice: p.filePrice ?? p.price,
+        normalPrice: p.normalPrice ?? p.price,
+        sale: p.sale ?? null,
+        hidden: p.hidden ?? false,
+        markedSoldOut: p.markedSoldOut ?? false,
+        stock: p.stock ?? null,
+      }))
+  );
 }
 
 function toProduct(locale: Locale, handle: string, p: CatalogEntry): Product {
@@ -159,6 +233,7 @@ function toProduct(locale: Locale, handle: string, p: CatalogEntry): Product {
     price: p.price,
     image: p.image,
     size: p.size,
+    ...(p.oldPrice ? { oldPrice: p.oldPrice } : {}),
     ...(p.from ? { from: true } : {}),
     ...(p.soldOut ? { soldOut: true } : {}),
   };
@@ -354,7 +429,7 @@ const stories: Record<Locale, () => Promise<{ default: Record<string, StoryEntry
 };
 
 export async function getProductHandles(): Promise<string[]> {
-  return (await catalog()).map(([handle]) => handle);
+  return (await everyProduct()).map(([handle]) => handle); // hidden ones too: their page is there again once they are shown
 }
 
 function optionLabel(name: string): string {
@@ -368,6 +443,7 @@ export type StagePendant = {
   name: string;
   label: string;
   price: string;
+  oldPrice?: string;
   href: string;
   image: string;
   swatch: string;
@@ -386,6 +462,7 @@ export async function getStagePendants(locale: Locale, handles: string[]): Promi
         name,
         label: optionLabel(name),
         price: formatLei(p.price, locale),
+        ...(p.oldPrice ? { oldPrice: formatLei(p.oldPrice, locale) } : {}),
         href: `/${locale}/products/${handle}`,
         swatch: p.swatch ?? p.image,
         ...p.stage,
@@ -516,7 +593,7 @@ export type CartText = {
   shipping: string;
   checkout: string;
 };
-export type CartProduct = { name: string; price: number; image: string; size: number; options?: string };
+export type CartProduct = { name: string; price: number; image: string; size: number; options?: string; stock?: number }; // stock = pieces left, when they are counted
 export type CartContent = {
   text: CartText;
   products: Record<string, CartProduct>;
@@ -549,6 +626,7 @@ export async function getCart(locale: Locale): Promise<CartContent> {
           image: p.image,
           size: p.size,
           ...(p.options ? { options: p.options } : {}),
+          ...(p.stock !== undefined ? { stock: p.stock } : {}),
         },
       ])
   );

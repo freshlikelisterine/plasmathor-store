@@ -11,6 +11,7 @@ import { Arrow, Chat } from "@/components/Icons";
 import { ProductCard } from "@/components/ProductCard";
 import { ServiceStrip } from "@/components/ServiceStrip";
 import { CategoryTiles } from "@/components/CategoryTiles";
+import { OldPrice } from "@/components/OldPrice";
 import { PaintingWall } from "@/components/PaintingWall";
 import { PendantStage } from "@/components/PendantStage";
 import { RoomLight } from "@/components/RoomLight";
@@ -43,7 +44,8 @@ export default async function Home({ params }: Props) {
   const roomAt = laterRows.findIndex((row) => row.products.some((h) => h.startsWith("pyramid-")));
   const stagePendants = await getStagePendants(locale, pendants.products);
   const paintings = await getWall(locale, wall.products);
-  const placeProducts = await getProducts(locale, places.items.map((p) => p.cheapest));
+  const cheapest = Object.fromEntries((await getProducts(locale, places.items.map((p) => p.cheapest))).map((p) => [p.handle, p.price]));
+  const [featured] = await getProducts(locale, [feature.href.split("/").pop()!]);
   const [roomProduct] = await getProducts(locale, [room.product]);
   const roomLights = await getLights(locale, room.product);
   // The lit room: dark, right after the row that sells its pyramid.
@@ -62,7 +64,10 @@ export default async function Home({ params }: Props) {
         }
         buy={
           <div className={s.buy}>
-            <span className={s.darkPrice}>{formatLei(roomProduct.price, locale)}</span>
+            <span className={s.darkPrice}>
+              {formatLei(roomProduct.price, locale)}
+              <OldPrice price={roomProduct.oldPrice ? formatLei(roomProduct.oldPrice, locale) : undefined} locale={locale} />
+            </span>
             <Link href={`/${locale}/products/${room.product}`} className={`${s.cta} ${s.ctaLight}`}>
               {room.cta}
               <Arrow />
@@ -73,7 +78,7 @@ export default async function Home({ params }: Props) {
     </section>
   );
   type Row = (typeof productRows)[number];
-  const productRow = (row: Row, i: number, tint: boolean) => (
+  const productRow = (row: Row, i: number, tint: boolean) => row.items.length > 0 && (
     <section key={row.href} className={tint ? s.rowTint : s.row} data-glow aria-labelledby={`row-${i}`}>
       <div className={s.rowHead}>
         <h2 id={`row-${i}`} className={s.rowTitle}>
@@ -127,27 +132,32 @@ export default async function Home({ params }: Props) {
       <CategoryTiles tiles={hero.categories} label={hero.rangeLabel} />
 
       {/* The bestselling pendants, one colour at a time. */}
-      <PendantStage t={pendants} pendants={stagePendants} />
+      {stagePendants.length > 0 && <PendantStage t={pendants} pendants={stagePendants} locale={locale} />}
 
       {/* Then bracelets on white, before the dark T6 band. */}
       {earlyRows.map((row, i) => productRow(row, i, i % 2 === 1))}
 
       {/* The hero product on the dark band: the lit coil, one line, price and one button. */}
-      <section aria-labelledby="feature-title">
-        <CoilShow alt={feature.alt}>
-          <h2 id="feature-title" className={s.darkTitle}>
-            {feature.title}
-          </h2>
-          <p className={s.darkText}>{feature.text}</p>
-          <div className={s.buy}>
-            <span className={s.darkPrice}>{formatLei(feature.price, locale)}</span>
-            <Link href={feature.href} className={`${s.cta} ${s.ctaLight}`}>
-              {feature.cta}
-              <Arrow />
-            </Link>
-          </div>
-        </CoilShow>
-      </section>
+      {featured && (
+        <section aria-labelledby="feature-title">
+          <CoilShow alt={feature.alt}>
+            <h2 id="feature-title" className={s.darkTitle}>
+              {feature.title}
+            </h2>
+            <p className={s.darkText}>{feature.text}</p>
+            <div className={s.buy}>
+              <span className={s.darkPrice}>
+                {formatLei(featured.price, locale)}
+                <OldPrice price={featured.oldPrice ? formatLei(featured.oldPrice, locale) : undefined} locale={locale} />
+              </span>
+              <Link href={feature.href} className={`${s.cta} ${s.ctaLight}`}>
+                {feature.cta}
+                <Arrow />
+              </Link>
+            </div>
+          </CoilShow>
+        </section>
+      )}
 
       {/* How the coil is made, on the tint right after the dark band: tiles, copper, base. Phones swipe, desktop three across. */}
       <section className={s.hand} data-glow aria-labelledby="hand-title">
@@ -196,14 +206,14 @@ export default async function Home({ params }: Props) {
           </h2>
         </div>
         <SwipeRow className={s.places}>
-          {places.items.map((p, i) => (
+          {places.items.map((p) => (
             <li key={p.href}>
               <Link href={p.href} className={s.place}>
                 <Image src={p.image} alt={p.alt} width={1500} height={1000} sizes="(max-width: 899px) 80vw, 30vw" className={s.placeImg} />
                 <h3 className={s.placeTitle}>{p.title}</h3>
                 <p className={s.handItemText}>{p.text}</p>
                 <span className={s.placePrice}>
-                  {shop.from.replace("{price}", formatLei(placeProducts[i].price, locale))}
+                  {cheapest[p.cheapest] && shop.from.replace("{price}", formatLei(cheapest[p.cheapest], locale))}
                   <Arrow />
                 </span>
               </Link>
@@ -218,7 +228,7 @@ export default async function Home({ params }: Props) {
       {laterRows.flatMap((row, i) => {
         const band = productRow(row, i + 1, i <= roomAt ? i % 2 === 0 : (i - roomAt) % 2 === 1);
         if (i === roomAt) return [band, roomBand];
-        return i === laterRows.length - 2 ? [band, <PaintingWall key="wall" t={wall} paintings={paintings} />] : [band];
+        return i === laterRows.length - 2 && paintings.length > 0 ? [band, <PaintingWall key="wall" t={wall} paintings={paintings} />] : [band];
       })}
 
       {/* Showroom: seeing the lit coil in person is what sells a 9,000-lei object. Photo = placeholder until the

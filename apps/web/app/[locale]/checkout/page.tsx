@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { isLocale } from "@/lib/i18n";
 import { getCheckout } from "@/lib/content";
+import { storeSettings } from "@/lib/server/settings";
 import { Checkout } from "@/components/Checkout";
 
 type Props = { params: Promise<{ locale: string }> };
@@ -17,5 +18,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function CheckoutPage({ params }: Props) {
   const { locale } = await params;
   if (!isLocale(locale)) notFound();
-  return <Checkout t={await getCheckout(locale)} locale={locale} />;
+  const [t, settings] = await Promise.all([getCheckout(locale), storeSettings()]);
+  return <Checkout t={t} locale={locale} settings={settings} />;
 }

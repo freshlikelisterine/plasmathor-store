@@ -9,6 +9,8 @@ import { sans } from "@/lib/fonts";
 import "../globals.css";
 
 export const dynamicParams = false;
+// Saving a product renews every page at once; this catches the rest, such as the last piece being sold.
+export const revalidate = 60;
 
 export function generateStaticParams() {
   return locales.map((locale) => ({ locale }));

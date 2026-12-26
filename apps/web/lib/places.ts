@@ -14,4 +14,4 @@ export const COUNTIES = [
 ].sort((a, b) => a.localeCompare(b, "ro"));
 // Couriers need the county (Romania) or the province (Italy). Cash on delivery only works inside Romania.
 export const needsRegion = (country: string) => country === "RO" || country === "IT";
-export const codAllowed = (country: string) => country === "RO";
+export const codCountry = (country: string) => country === "RO";

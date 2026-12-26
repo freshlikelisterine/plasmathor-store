@@ -1,6 +1,0 @@
-{
-  "_note": "Delivery price in whole lei, per country code. A country that is not here gets its price by email after the order, and no online payment is taken until then.",
-  "prices": {
-    "RO": 25
-  }
-}

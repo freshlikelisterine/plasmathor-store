@@ -17,6 +17,7 @@ import { Swatches } from "@/components/Swatches";
 import { Drawing, drawingInset } from "@/components/Drawing";
 import { Formula } from "@/components/Formula";
 import { ProductMedia } from "@/components/ProductMedia";
+import { OldPrice } from "@/components/OldPrice";
 import { PreviewProvider } from "@/components/ProductPreview";
 import { Arrow, Chat, Globe, Return, Shield } from "@/components/Icons";
 import s from "./product.module.css";
@@ -63,7 +64,10 @@ export default async function ProductPage({ params }: Props) {
         <div className={s.info}>
           <h1 className={s.title}>{p.name}</h1>
           {story.summary && <p className={s.summary}>{story.summary}</p>}
-          <p className={s.price}>{p.from ? shop.from.replace("{price}", price) : price}</p>
+          <p className={s.price}>
+            {p.from ? shop.from.replace("{price}", price) : price}
+            <OldPrice price={p.oldPrice ? formatLei(p.oldPrice, locale) : undefined} locale={locale} />
+          </p>
           {options.length > 1 && (
             <Swatches
               options={options}

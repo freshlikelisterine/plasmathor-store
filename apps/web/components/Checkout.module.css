@@ -292,6 +292,79 @@
   color: #b3261e;
 }
 
+/* ---------- The discount code: beside the order on wide screens, in the payment step on phones ---------- */
+.code {
+  display: grid;
+  justify-items: start;
+  gap: 0.4rem;
+}
+
+.code[data-where="wide"] {
+  display: none;
+}
+
+@media (min-width: 1000px) {
+  .code[data-where="wide"] {
+    display: grid;
+  }
+
+  .code[data-where="narrow"] {
+    display: none;
+  }
+}
+
+.code .field {
+  width: 100%;
+}
+
+.code .edit {
+  padding: 0.35rem 0; /* easier to press on a phone */
+}
+
+.code .hint {
+  margin-top: 0;
+}
+
+.codeRow {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.code .codeRow input {
+  flex: 1;
+  min-width: 0;
+  text-transform: uppercase;
+}
+
+.codeApply {
+  flex: none;
+  padding: 0 1.1rem;
+  border: 1px solid #dfe3ea;
+  border-radius: 0.75rem;
+  background: var(--white);
+  color: var(--accent);
+  font: inherit;
+  font-size: 0.9375rem;
+  cursor: pointer;
+}
+
+.codeApply:hover {
+  border-color: var(--accent);
+}
+
+.codeOn {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  width: 100%;
+}
+
+.codeName {
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
 /* ---------- Payment: one list, the chosen row tinted ---------- */
 .choices {
   display: grid;

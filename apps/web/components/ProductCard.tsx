@@ -4,6 +4,7 @@ import type { Product } from "@/lib/content";
 import type { Locale } from "@/lib/i18n";
 import { formatLei } from "@/lib/format";
 import { AddToCart } from "./Cart";
+import { OldPrice } from "./OldPrice";
 import s from "./ProductCard.module.css";
 
 // One product: square photo on white, name, price ("de la ..." when options cost more), and a note when sold out.
@@ -29,6 +30,7 @@ export function ProductCard({
         <span className={s.name}>{p.name}</span>
         <span className={s.price}>
           {p.from ? from.replace("{price}", price) : price}
+          <OldPrice price={p.oldPrice ? formatLei(p.oldPrice, locale) : undefined} locale={locale} />
           {p.soldOut && <span className={s.soldOut}> · {soldOut}</span>}
         </span>
       </Link>

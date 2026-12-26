@@ -7,9 +7,10 @@ import type { CheckoutText } from "@/lib/content";
 import type { Locale } from "@/lib/i18n";
 import { formatLei } from "@/lib/format";
 import { clearCart } from "@/lib/cart";
+import { codeFrom, codeOff, type Code } from "@/lib/code";
 import { validCui } from "@/lib/cui";
-import { codAllowed, COUNTIES, COUNTRIES, needsRegion } from "@/lib/places";
-import { shippingPrice } from "@/lib/shipping";
+import { codCountry, COUNTIES, COUNTRIES, needsRegion } from "@/lib/places";
+import { codAllowed, deliveryPrice, type StoreSettings } from "@/lib/settings";
 import { useCart } from "./Cart";
 import { Formula } from "./Formula";
 import { Rich } from "./LegalText";
@@ -78,7 +79,7 @@ function PayMarks({ className }: { className?: string }) {
 // What was typed, kept for this tab only while the customer is on Stripe's payment page, so coming back without paying
 // does not mean filling it all in again. `request` marks the order: sending the same one again reopens its payment page.
 const DRAFT = "plasmathor-checkout";
-type Draft = { data: Data; request: { id: string; body: string } };
+type Draft = { data: Data; code: Code | null; request: { id: string; body: string } };
 
 function takeDraft(): Draft | null {
   try {
@@ -101,7 +102,7 @@ const stepFromUrl = (): StepName => {
 // with a big display of the dearest product. POST /api/orders takes the order (the
 // server recounts prices from the catalogue) and, for a card, answers with Stripe's payment page; the customer comes back
 // to ?paid=<number> or ?unpaid=1. If the server cannot be reached, the order goes out as a ready-made e-mail.
-export function Checkout({ t, locale }: { t: CheckoutText; locale: Locale }) {
+export function Checkout({ t, locale, settings }: { t: CheckoutText; locale: Locale; settings: StoreSettings }) {
   const { lines, subtotal, cart, show } = useCart();
   const ready = useSyncExternalStore(noop, () => true, () => false); // the saved cart is only known in the browser
   const [data, setData] = useState<Data>({
@@ -129,10 +130,13 @@ export function Checkout({ t, locale }: { t: CheckoutText; locale: Locale }) {
   });
   const [step, setStep] = useState<StepName>("details");
   const [touched, setTouched] = useState<Set<Key>>(new Set());
-  const [status, setStatus] = useState<"idle" | "sending" | "error" | "changed" | "unpaid" | "done">("idle");
+  const [status, setStatus] = useState<"idle" | "sending" | "error" | "changed" | "code" | "unpaid" | "done">("idle");
   const [sentTo, setSentTo] = useState("");
   const [number, setNumber] = useState("");
   const request = useRef<Draft["request"] | null>(null);
+  const [code, setCode] = useState<Code | null>(null);
+  const [typedCode, setTypedCode] = useState<string | null>(null); // null = the field is not open
+  const [codeState, setCodeState] = useState<"idle" | "checking" | "wrong" | "failed">("idle");
   const [summaryOpen, setSummaryOpen] = useState(false);
   const [hero, setHero] = useState<string | null>(null); // the product in the big display (default: the dearest)
   const top = useRef<HTMLDivElement>(null);
@@ -146,8 +150,12 @@ export function Checkout({ t, locale }: { t: CheckoutText; locale: Locale }) {
   }, [locale]);
   const nameOf = (code: string) => countries.find((c) => c.code === code)?.name ?? code;
   const countryName = nameOf(data.country);
-  const delivery = shippingPrice(data.country); // null: confirmed by e-mail, and nothing is paid online until then
-  const total = subtotal + (delivery ?? 0);
+  const discount = codeOff(subtotal, code);
+  const delivery = deliveryPrice(settings, data.country, subtotal - discount); // null: confirmed by e-mail, and nothing is paid online until then
+  const total = subtotal - discount + (delivery ?? 0);
+  const cod = codAllowed(settings, data.country, total);
+  const method = cod ? data.payment : "card"; // cash stops being possible when the country or the total changes
+  const deliveryText = delivery === null ? t.shippingPending : delivery === 0 ? t.shippingFree : formatLei(delivery, locale);
   const seatCountry = data.sameSeat ? data.country : data.companyCountry; // where the company is registered
 
   // What is wrong with a field right now (nothing for fields that are fine or not asked for).
@@ -190,7 +198,6 @@ export function Checkout({ t, locale }: { t: CheckoutText; locale: Locale }) {
       const next = { ...d, [key]: value };
       if (key === "country") {
         next.region = "";
-        if (!codAllowed(next.country) && next.payment === "cod") next.payment = "card";
       }
       if (key === "companyCountry") next.companyRegion = "";
       return next;
@@ -245,6 +252,7 @@ export function Checkout({ t, locale }: { t: CheckoutText; locale: Locale }) {
       clearCart();
     } else if (draft) {
       setData({ ...draft.data, terms: false });
+      setCode(draft.code ?? null);
       request.current = draft.request;
       setStatus("unpaid");
     }
@@ -292,18 +300,18 @@ export function Checkout({ t, locale }: { t: CheckoutText; locale: Locale }) {
       company
         ? `${t.invoice}: ${[company.name, `${vatLabel} ${company.vatId}`, company.regNo, company.address, company.city, company.region, nameOf(company.country)].filter(Boolean).join(", ")}`
         : `${t.invoice}: ${t.person}`,
-      `${t.payment}: ${data.payment === "cod" ? t.cod : t.card}`,
+      `${t.payment}: ${method === "cod" ? t.cod : t.card}`,
       data.note ? `${t.note}: ${data.note}` : "",
     ].filter(Boolean);
-    const body = `${order}\n${t.subtotal}: ${formatLei(subtotal, locale)}\n${t.shipping}: ${delivery === null ? t.shippingPending : formatLei(delivery, locale)}\n\n${who.join("\n")}`;
+    const body = `${order}\n${t.subtotal}: ${formatLei(subtotal, locale)}${code && discount ? `\n${t.discount} (${code.code}): -${formatLei(discount, locale)}` : ""}\n${t.shipping}: ${deliveryText}\n\n${who.join("\n")}`;
     return `mailto:${SHOP_EMAIL}?subject=${encodeURIComponent(t.mailSubject)}&body=${encodeURIComponent(body)}`;
   };
 
   const send = async () => {
     setStatus("sending");
-    const { email, phone, country, firstName, lastName, address, city, region, postcode, payment: method, note, terms } = data;
+    const { email, phone, country, firstName, lastName, address, city, region, postcode, note, terms } = data;
     const buyer = { email, phone, country, firstName, lastName, address, city, region, postcode, payment: method, note, terms };
-    const body = JSON.stringify({ ...buyer, company, locale, total, lines: lines.map(({ handle, qty, picks }) => ({ handle, qty, picks })) });
+    const body = JSON.stringify({ ...buyer, company, locale, total, ...(code && discount ? { code: code.code } : {}), lines: lines.map(({ handle, qty, picks }) => ({ handle, qty, picks })) });
     // The same order sent again (a lost answer, a second press) keeps its id, so the server saves it once.
     if (request.current?.body !== body) request.current = { id: crypto.randomUUID(), body };
     try {
@@ -313,12 +321,17 @@ export function Checkout({ t, locale }: { t: CheckoutText; locale: Locale }) {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ ...JSON.parse(body), requestId: request.current.id }),
       });
-      if (res.status === 409) return setStatus("changed");
+      if (res.status === 409) {
+        const { error } = await res.json().catch(() => ({}));
+        if (error !== "code") return setStatus("changed");
+        setCode(null);
+        return setStatus("code");
+      }
       if (!res.ok) throw new Error(String(res.status));
       const answer: { number: number; pay?: string } = await res.json();
       if (answer.pay) {
         try {
-          sessionStorage.setItem(DRAFT, JSON.stringify({ data, request: request.current } satisfies Draft));
+          sessionStorage.setItem(DRAFT, JSON.stringify({ data, code, request: request.current } satisfies Draft));
         } catch {
           // Without storage the payment still works; only the form is empty if they come back.
         }
@@ -333,6 +346,87 @@ export function Checkout({ t, locale }: { t: CheckoutText; locale: Locale }) {
     } catch {
       setStatus("error");
     }
+  };
+
+  // The server says what a code is worth; the total here follows the cart, and the order is counted again when it is placed.
+  const applyCode = async () => {
+    if (!typedCode?.trim() || codeState === "checking") return;
+    setCodeState("checking");
+    try {
+      const res = await fetch(`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/api/code`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ code: typedCode }),
+      });
+      if (!res.ok) throw new Error(String(res.status));
+      const { code: found }: { code: Code | null } = await res.json();
+      if (!found) return setCodeState("wrong");
+      setCode(found);
+      setTypedCode(null);
+      setCodeState("idle");
+      setStatus((st) => (st === "code" ? "idle" : st));
+    } catch {
+      setCodeState("failed");
+    }
+  };
+
+  // Shown under the order on wide screens and in the payment step on phones, where the order is folded away.
+  const codeBox = (where: "wide" | "narrow") => {
+    const err = codeState === "wrong" ? t.codeWrong : codeState === "failed" ? t.codeFailed : undefined;
+    return (
+      <div className={s.code} data-where={where}>
+        {code ? (
+          <>
+            <p className={s.codeOn}>
+              <span className={s.codeName}>{code.code}</span>
+              <button type="button" className={s.edit} onClick={() => setCode(null)}>
+                {t.codeRemove}
+              </button>
+            </p>
+            {!discount && <p className={s.hint}>{t.codeMin.replace("{min}", formatLei(codeFrom(code), locale))}</p>}
+          </>
+        ) : typedCode === null ? (
+          <button type="button" className={s.edit} onClick={() => setTypedCode("")}>
+            {t.codeAsk}
+          </button>
+        ) : (
+          <div className={s.field}>
+            <label htmlFor={`c-code-${where}`}>{t.codeLabel}</label>
+            <span className={s.codeRow}>
+              <input
+                id={`c-code-${where}`}
+                autoFocus // the other copy of this field is not displayed, so it cannot take the focus
+                value={typedCode}
+                maxLength={30}
+                autoComplete="off"
+                autoCapitalize="characters"
+                spellCheck={false}
+                onChange={(e) => {
+                  setTypedCode(e.target.value);
+                  setCodeState("idle");
+                }}
+                onBlur={() => codeState === "idle" && applyCode()} // typed and left: nobody pays the full price for a missed button
+                onKeyDown={(e) => {
+                  if (e.key !== "Enter") return;
+                  e.preventDefault(); // not the step's own button
+                  applyCode();
+                }}
+                aria-invalid={err ? true : undefined}
+                aria-describedby={err ? `c-code-${where}-err` : undefined}
+              />
+              <button type="button" className={s.codeApply} onClick={applyCode} disabled={codeState === "checking"}>
+                {t.codeApply}
+              </button>
+            </span>
+            {err && (
+              <p id={`c-code-${where}-err`} className={s.error} role="alert">
+                {err}
+              </p>
+            )}
+          </div>
+        )}
+      </div>
+    );
   };
 
   // A text field with its label, hint and error; a small tick appears once it has been filled in correctly.
@@ -535,10 +629,10 @@ export function Checkout({ t, locale }: { t: CheckoutText; locale: Locale }) {
         <legend className={s.srOnly}>{t.payment}</legend>
         <div className={s.choices}>
           {(["card", "cod"] as const)
-            .filter((v) => v === "card" || codAllowed(data.country))
+            .filter((v) => v === "card" || cod)
             .map((v) => (
               <label key={v} className={s.choice}>
-                <input type="radio" name="payment" value={v} checked={data.payment === v} onChange={() => set("payment", v)} />
+                <input type="radio" name="payment" value={v} checked={method === v} onChange={() => set("payment", v)} />
                 <span className={s.choiceText}>
                   <span className={s.choiceTitle}>{v === "cod" ? t.cod : t.card}</span>
                   <span className={s.choiceNote}>{v === "cod" ? t.codText : t.cardText}</span>
@@ -547,7 +641,11 @@ export function Checkout({ t, locale }: { t: CheckoutText; locale: Locale }) {
               </label>
             ))}
         </div>
-        {!codAllowed(data.country) && <p className={s.hint}>{t.codOnlyRo}</p>}
+        {!cod && (
+          <p className={s.hint}>
+            {codCountry(data.country) && settings.codMax !== null ? t.codMax.replace("{max}", formatLei(settings.codMax, locale)) : t.codOnlyRo}
+          </p>
+        )}
         {delivery === null && <p className={s.hint}>{t.quoteFirst}</p>}
       </fieldset>
       <div className={s.field}>
@@ -557,6 +655,7 @@ export function Checkout({ t, locale }: { t: CheckoutText; locale: Locale }) {
         </label>
         <input id="c-note" type="text" value={data.note} onChange={(e) => set("note", e.target.value)} />
       </div>
+      {codeBox("narrow")}
     </>
   );
 
@@ -595,6 +694,12 @@ export function Checkout({ t, locale }: { t: CheckoutText; locale: Locale }) {
           </button>
         </div>
       )}
+      {status === "code" && (
+        <div className={s.alert} role="alert">
+          <p className={s.alertTitle}>{t.codeGoneTitle}</p>
+          <p>{t.codeGoneText}</p>
+        </div>
+      )}
       {status === "error" && (
         <div className={s.alert} role="alert">
           <p className={s.alertTitle}>{t.errorTitle}</p>
@@ -616,7 +721,7 @@ export function Checkout({ t, locale }: { t: CheckoutText; locale: Locale }) {
       `${t.invoice}: ${company ? `${company.name}, ${vatLabel} ${company.vatId}` : t.person}`,
     ],
     payment: [
-      data.payment === "cod" ? t.cod : t.card,
+      method === "cod" ? t.cod : t.card,
       data.note.trim() ? `${t.note}: ${data.note.trim()}` : "",
     ].filter(Boolean),
     review: [],
@@ -743,14 +848,21 @@ export function Checkout({ t, locale }: { t: CheckoutText; locale: Locale }) {
                   </li>
                 ))}
               </ul>
+              {codeBox("wide")}
               <dl className={s.totals}>
                 <div>
                   <dt>{t.subtotal}</dt>
                   <dd>{formatLei(subtotal, locale)}</dd>
                 </div>
+                {discount > 0 && (
+                  <div>
+                    <dt>{t.discount}</dt>
+                    <dd>−{formatLei(discount, locale)}</dd>
+                  </div>
+                )}
                 <div>
                   <dt>{t.shipping}</dt>
-                  {delivery === null ? <dd className={s.pending}>{t.shippingPending}</dd> : <dd>{formatLei(delivery, locale)}</dd>}
+                  <dd className={delivery === null ? s.pending : undefined}>{deliveryText}</dd>
                 </div>
                 <div className={s.grand}>
                   <dt>{t.total}</dt>

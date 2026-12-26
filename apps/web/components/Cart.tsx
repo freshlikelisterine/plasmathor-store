@@ -20,14 +20,20 @@ const CartContext = createContext<Ctx | null>(null);
 
 // Lines whose product is still in the catalogue, with name, price and photo filled in, and the picked options written out
 // (`detail`). A line without the options its product needs cannot be ordered, so it is left out.
+// Never more pieces than are left: `max` is what this line may hold.
 function useLines(cart: CartContent) {
+  const left: Record<string, number> = {};
   return useCartLines().flatMap((l) => {
     const p = cart.products[l.handle];
     if (!p) return [];
     const groups = p.options ? cart.options[p.options] : [];
     const picks = l.picks ?? {};
     if (missingPick(groups, picks)) return [];
-    return [{ ...l, ...p, key: lineKey(l), detail: pickText(groups, picks) }];
+    const max = Math.min(left[l.handle] ?? p.stock ?? MAX_QTY, MAX_QTY);
+    if (max < 1) return [];
+    const qty = Math.min(l.qty, max);
+    if (p.stock !== undefined) left[l.handle] = max - qty;
+    return [{ ...l, ...p, qty, max, key: lineKey(l), detail: pickText(groups, picks) }];
   });
 }
 
@@ -304,7 +310,7 @@ function CartDrawer({
                           type="button"
                           aria-label={t.increase}
                           onClick={() => setQty(l.key, l.qty + 1)}
-                          disabled={l.qty >= MAX_QTY}
+                          disabled={l.qty >= l.max}
                         >
                           <svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true" focusable="false">
                             <path d="M2.5 6h7M6 2.5v7" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
